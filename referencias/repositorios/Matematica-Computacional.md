@@ -1,0 +1,31 @@
+# Baldros/Matematica-Computacional
+
+- Repositório: [GitHub](https://github.com/Baldros/Matematica-Computacional)
+- Visibilidade: public; branch padrão consultada: `main`.
+- Prioridade de navegação: **P3**, estabelecida em 2026-12-09 conforme a utilidade para as buscas iniciais; ajustar conforme uso.
+- Natureza: Estudo / referência.
+- Linguagem principal nos metadados GitHub: Jupyter Notebook.
+- Último push informado: 2024-12-28T18:26:28Z.
+- Leitura geral: 2026-12-09; metadados, árvore da raiz e README (linhas 1–120 ou até o fim).
+- SHA da árvore (não é SHA de commit): `f6fdce10bf6f7a4acf43a95b09ffdcd2d2f1ed1f`.
+- README: [README.md](https://github.com/Baldros/Matematica-Computacional/blob/main/README.md); SHA do arquivo `61deb7fcec8cccb632ffc3ac9a1c47e3afe8f256`.
+
+## Finalidade e rota de consulta
+
+Estudos computacionais de álgebra linear e cálculo.
+
+## Estrutura da raiz
+
+- [Algebra Linear/](https://github.com/Baldros/Matematica-Computacional/tree/main/Algebra%20Linear)
+- [Calculo/](https://github.com/Baldros/Matematica-Computacional/tree/main/Calculo)
+- [README.md](https://github.com/Baldros/Matematica-Computacional/blob/main/README.md)
+
+## Caminhos para investigação dirigida
+
+- [README.md](https://github.com/Baldros/Matematica-Computacional/blob/main/README.md)
+
+## Limites e manutenção
+
+Esta ficha descreve o repositório, não as capacidades de André. Os caminhos foram observados na árvore; listá-los não significa auditar seus conteúdos. A leitura inicial é de navegação, não revisão integral do código. Revalidar implementação, atribuição e testes para cada oportunidade. Curso, fork, intenção documentada e código gerado não comprovam automaticamente experiência profissional.
+
+Registrar novas rotas em `referencias/descobertas/` com requisito, caminho e fonte, sem avaliação permanente da pessoa. A atualização semanal incorpora essas descobertas e ajusta a prioridade com motivo e data.

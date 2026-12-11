@@ -1,0 +1,19 @@
+# Generated previews and intermediate documents
+/tmp/
+
+# Local dependencies and Python caches
+/.venv/
+/node_modules/
+__pycache__/
+*.py[cod]
+
+# Local credentials; keep example configuration files
+.env
+.env.*
+!.env.example
+!.env.template
+
+# Operating system metadata
+.DS_Store
+Thumbs.db
+Desktop.ini

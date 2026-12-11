@@ -1,0 +1,32 @@
+# Baldros/CNPJ_Project
+
+- Repositório: [GitHub](https://github.com/Baldros/CNPJ_Project)
+- Visibilidade: public; branch padrão consultada: `main`.
+- Prioridade de navegação: **P2**, estabelecida em 2026-12-09 conforme a utilidade para as buscas iniciais; ajustar conforme uso.
+- Natureza: Projeto; verificar atribuição.
+- Linguagem principal nos metadados GitHub: Python.
+- Último push informado: 2025-08-27T18:46:13Z.
+- Leitura geral: 2026-12-09; metadados, árvore da raiz.
+- SHA da árvore (não é SHA de commit): `d410255f3f9a9c8147cd807faa271e9ed1ccbdde`.
+
+## Finalidade e rota de consulta
+
+Aplicação e funções auxiliares relacionadas a dados CNPJ.
+
+## Estrutura da raiz
+
+- [Dataframes/](https://github.com/Baldros/CNPJ_Project/tree/main/Dataframes)
+- [appV1.py](https://github.com/Baldros/CNPJ_Project/blob/main/appV1.py)
+- [requirements.txt](https://github.com/Baldros/CNPJ_Project/blob/main/requirements.txt)
+- [support_functions.py](https://github.com/Baldros/CNPJ_Project/blob/main/support_functions.py)
+
+## Caminhos para investigação dirigida
+
+- [appV1.py](https://github.com/Baldros/CNPJ_Project/blob/main/appV1.py)
+- [support_functions.py](https://github.com/Baldros/CNPJ_Project/blob/main/support_functions.py)
+
+## Limites e manutenção
+
+Esta ficha descreve o repositório, não as capacidades de André. Os caminhos foram observados na árvore; listá-los não significa auditar seus conteúdos. A leitura inicial é de navegação, não revisão integral do código. Revalidar implementação, atribuição e testes para cada oportunidade. Curso, fork, intenção documentada e código gerado não comprovam automaticamente experiência profissional.
+
+Registrar novas rotas em `referencias/descobertas/` com requisito, caminho e fonte, sem avaliação permanente da pessoa. A atualização semanal incorpora essas descobertas e ajusta a prioridade com motivo e data.

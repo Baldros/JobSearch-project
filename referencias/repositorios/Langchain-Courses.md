@@ -1,0 +1,30 @@
+# Baldros/Langchain-Courses
+
+- Repositório: [GitHub](https://github.com/Baldros/Langchain-Courses)
+- Visibilidade: public; branch padrão consultada: `main`.
+- Prioridade de navegação: **P3**, estabelecida em 2026-12-09 conforme a utilidade para as buscas iniciais; ajustar conforme uso.
+- Natureza: Estudo / referência.
+- Linguagem principal nos metadados GitHub: não informada.
+- Último push informado: 2025-08-23T21:03:19Z.
+- Leitura geral: 2026-12-09; metadados, árvore da raiz e README (linhas 1–120 ou até o fim).
+- SHA da árvore (não é SHA de commit): `33a9476db13c6b893c14bea25fabf01d722c3f7a`.
+- README: [README.md](https://github.com/Baldros/Langchain-Courses/blob/main/README.md); SHA do arquivo `5bacad9cb7535bc75c0e2ce2efe7739884495257`.
+
+## Finalidade e rota de consulta
+
+Estudos LangChain, incluindo projeto Deep Research com LangGraph.
+
+## Estrutura da raiz
+
+- [Project Deep Research with LangGraph/](https://github.com/Baldros/Langchain-Courses/tree/main/Project%20Deep%20Research%20with%20LangGraph)
+- [README.md](https://github.com/Baldros/Langchain-Courses/blob/main/README.md)
+
+## Caminhos para investigação dirigida
+
+- [README.md](https://github.com/Baldros/Langchain-Courses/blob/main/README.md)
+
+## Limites e manutenção
+
+Esta ficha descreve o repositório, não as capacidades de André. Os caminhos foram observados na árvore; listá-los não significa auditar seus conteúdos. A leitura inicial é de navegação, não revisão integral do código. Revalidar implementação, atribuição e testes para cada oportunidade. Curso, fork, intenção documentada e código gerado não comprovam automaticamente experiência profissional.
+
+Registrar novas rotas em `referencias/descobertas/` com requisito, caminho e fonte, sem avaliação permanente da pessoa. A atualização semanal incorpora essas descobertas e ajusta a prioridade com motivo e data.

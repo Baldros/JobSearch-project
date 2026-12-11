@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "timezone": "America/Sao_Paulo",
+  "prefer_posted_within_days": 14,
+  "last_completed_run_at": "2026-12-10T15:03:35Z",
+  "last_sample_test_date": "2026-12-09",
+  "note": "Primeira busca ativa diversificada concluída com limites de fonte registrados. Fichas compartilhadas prevalecem sobre listas pendentes antigas. Notificar somente descobertas ou mudanças materiais.",
+  "last_run_report": "oportunidades/execucoes/2026-12-10-busca-ativa.md",
+  "last_run": {
+    "automation_id": "5fb09260-eb82-4fa6-aeb6-3875e64dc0bf",
+    "started_at": "2026-12-10T12:59:42.502Z",
+    "completed_at": "2026-12-10T15:03:35Z",
+    "coverage_status": "completed_with_documented_source_limits",
+    "candidates_recorded": 10,
+    "new_records": 8,
+    "existing_records_updated": 2,
+    "conditional_evaluations": 5,
+    "excluded_from_open_compatible_ranking": 4,
+    "talent_pools": 1,
+    "indexed_records_after_run": 797,
+    "github_repositories_read": 6,
+    "github_files_read": 9,
+    "linkedin_authenticated_pages_read": 4,
+    "duplicates_avoided": 2,
+    "evidence_file": "oportunidades/evidencias/2026-12-10-busca-ativa.md",
+    "discoveries_file": "referencias/descobertas/2026-12-10-busca-ativa.md"
+  },
+  "pending_followups": [
+    {
+      "id": "linkedin-4493232099",
+      "reason": "Confirmar requisitos de formação, certificações, inglês e condições de contratação."
+    },
+    {
+      "id": "linkedin-4498939253",
+      "reason": "Confirmar inglês, operação em produção, evals/custos e condições de contratação."
+    },
+    {
+      "id": "greenhouse-enumerate-4471039009",
+      "reason": "Confirmar tempo profissional, inglês e contexto cloud/produção."
+    },
+    {
+      "id": "linkedin-4297221231",
+      "reason": "Confirmar formação, períodos profissionais e contexto SaaS/cloud."
+    },
+    {
+      "id": "techlumas-ai-ml-engineer",
+      "reason": "Verificar empresa contratante, contrato e requisitos de produção."
+    }
+  ],
+  "source_limits": [
+    "LatamCent: detalhes somente indexados; abertura atual não confirmada.",
+    "Ashby SearchApi e Lever: validação direta incompleta; LinkedIn autenticado confirmou anúncio SearchApi e BriteCore.",
+    "Datas relativas divergentes entre índice web e sessão atual; sem data original inferida.",
+    "MCP Social Media indisponível."
+  ]
+}

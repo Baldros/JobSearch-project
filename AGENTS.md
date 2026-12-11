@@ -1,0 +1,13 @@
+# JobSearch
+
+Leia OPERACAO.md e o fluxo correspondente em fluxos/ antes de uma execução agendada.
+
+- Este projeto pesquisa e avalia oportunidades; não envia candidaturas ou mensagens.
+- Use o MCP Gmail para a conta amorimandre2012@gmail.com e o MCP GitHub para Baldros. Não substitua GitHub MCP por gh.
+- referencias/repositorios.md é um mapa de navegação adaptativo dos repositórios. Não criar cadastro de capacidades, níveis de domínio, senioridade ou perfil pessoal congelado.
+- Avalie requisitos com evidências atuais, diferenciando código consultado, documentação declarativa, atribuição e incerteza.
+- E-mail: avaliar todas as áreas e modalidades. Busca ativa: IA e software, internacional, 100% remoto do Brasil, sem piso salarial inicial.
+- Use oportunidades/historico.md e as fichas para evitar repetições e preservar reavaliações.
+- Escreva apenas neste projeto. Não modificar os repositórios analisados nem fazer commit, push ou publicar registros.
+- Descobertas de navegação vão para referencias/descobertas/ em notas próprias. Só o fluxo de atualização consolida o mapa compartilhado.
+- Siga o protocolo global Forja se for realmente necessário criar um script suplementar. Os fluxos atuais usam ferramentas existentes e não exigem scripts.
