@@ -44,3 +44,8 @@ Biblioteca de livros, artigos e notas com catálogos por área.
 Esta ficha descreve o repositório, não as capacidades de André. Os caminhos foram observados na árvore; listá-los não significa auditar seus conteúdos. A leitura inicial é de navegação, não revisão integral do código. Revalidar implementação, atribuição e testes para cada oportunidade. Curso, fork, intenção documentada e código gerado não comprovam automaticamente experiência profissional.
 
 Registrar novas rotas em `referencias/descobertas/` com requisito, caminho e fonte, sem avaliação permanente da pessoa. A atualização semanal incorpora essas descobertas e ajusta a prioridade com motivo e data.
+## Revalidação do inventário — 2026-12-13
+
+Metadados e branch padrão `main` reconfirmados pelo MCP GitHub; público. Árvore `3adc80ddb2db5f8c3f4966a1857d352151719146` reconfirmada (SHA de árvore, não de commit); sem mudança em relação ao snapshot de09/12. Blob do README `0c9467317c608fe3f86dc3d387f0a927e19f5dc3` reconfirmado pela árvore.
+
+Último push informado: `2026-10-06T02:46:47Z`. Metadado de push sem alteração frente à referência anterior. A releitura desta rodada foi de inventário; o corpo inteiro dos arquivos não foi relido por isso. [Snapshot](../evidencias/repositorios-2026-12-13.json).

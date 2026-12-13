@@ -54,3 +54,8 @@ Portfólio Streamlit com agente Atlas, LangChain e integrações MCP.
 Esta ficha descreve o repositório, não as capacidades de André. Os caminhos foram observados na árvore; listá-los não significa auditar seus conteúdos. A leitura inicial é de navegação, não revisão integral do código. Revalidar implementação, atribuição e testes para cada oportunidade. Curso, fork, intenção documentada e código gerado não comprovam automaticamente experiência profissional.
 
 Registrar novas rotas em `referencias/descobertas/` com requisito, caminho e fonte, sem avaliação permanente da pessoa. A atualização semanal incorpora essas descobertas e ajusta a prioridade com motivo e data.
+## Revalidação do inventário — 2026-12-13
+
+Metadados e branch padrão `main` reconfirmados pelo MCP GitHub; público. Árvore `cf7be1c8c50510b2f28e0500cf1b383989d3eb9e` reconfirmada (SHA de árvore, não de commit); sem mudança em relação ao snapshot de09/12. Blob do README `6bc184ef14dd310cf4d80d0bd7213c591d7d17ac` reconfirmado pela árvore.
+
+Último push informado: `2026-05-20T23:27:15Z`. Metadado de push sem alteração frente à referência anterior. A releitura desta rodada foi de inventário; o corpo inteiro dos arquivos não foi relido por isso. [Snapshot](../evidencias/repositorios-2026-12-13.json).

@@ -50,3 +50,8 @@ Fork de implementação de sincronização labial baseada em áudio.
 Esta ficha descreve o repositório, não as capacidades de André. Os caminhos foram observados na árvore; listá-los não significa auditar seus conteúdos. A leitura inicial é de navegação, não revisão integral do código. Revalidar implementação, atribuição e testes para cada oportunidade. Curso, fork, intenção documentada e código gerado não comprovam automaticamente experiência profissional.
 
 Registrar novas rotas em `referencias/descobertas/` com requisito, caminho e fonte, sem avaliação permanente da pessoa. A atualização semanal incorpora essas descobertas e ajusta a prioridade com motivo e data.
+## Revalidação do inventário — 2026-12-13
+
+Metadados e branch padrão `master` reconfirmados pelo MCP GitHub; público. Árvore `d07fc4d8431cc5378c8c0239392485b08a976f43` reconfirmada (SHA de árvore, não de commit); sem mudança em relação ao snapshot de09/12. Blob do README `c22df253fd6ae298992a78fa66a5d6d36db591b4` reconfirmado pela árvore.
+
+Último push informado: `2025-02-10T23:28:56Z`. Metadado de push sem alteração frente à referência anterior. A releitura desta rodada foi de inventário; o corpo inteiro dos arquivos não foi relido por isso. [Snapshot](../evidencias/repositorios-2026-12-13.json).

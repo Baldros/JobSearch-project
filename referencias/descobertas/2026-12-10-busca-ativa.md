@@ -1,5 +1,8 @@
 # Descobertas para navegação — busca ativa de 2026-12-10
 
+> Consolidação semanal: incorporada em 2026-12-13. [Relatório](../../operacao/atualizacoes-mapa/2026-12-13.md). Texto original abaixo preservado como histórico.
+
+
 Motivo: vagas FullStack, SearchApi, Enumerate e BriteCore pedem integração de agentes com aplicações, MCP, execução agendada e dados. Usar os requisitos concretos para aprofundar rotas, sem reabrir todos os 114 repositórios a cada busca.
 
 Fontes: [evidências atuais e SHAs](../../oportunidades/evidencias/2026-12-10-busca-ativa.md), [relatório](../../oportunidades/execucoes/2026-12-10-busca-ativa.md).
@@ -16,3 +19,7 @@ Fontes: [evidências atuais e SHAs](../../oportunidades/evidencias/2026-12-10-bu
 Sugestão ao fluxo semanal: manter navegação prioritária destes caminhos conforme recorrência das perguntas e mudanças reais; monitoring-system merece ligação também na entrada rápida React/full-stack. Não é necessário promover repositórios por recência isolada. Continuar com raiz/README nos demais até uma vaga justificar aprofundamento. As prioridades pertencem ao mapa, nunca à pessoa.
 
 Esta nota não altera o mapa compartilhado. Não registra domínio, nível, senioridade, experiência profissional ou perfil pessoal. Autoria e produção seguem pendentes nas avaliações individuais.
+
+## Incorporação ao mapa — 2026-12-13
+
+Rotas pertinentes incorporadas às fichas e ao índice, com SHAs e limites em [evidências da consolidação](../evidencias/rotas-2026-12-13.json). Nenhuma avaliação pessoal foi convertida em perfil permanente.

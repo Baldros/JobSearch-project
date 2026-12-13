@@ -52,3 +52,8 @@ MCP de contexto urbano com fontes públicas, ingestão, localização e indicaç
 Esta ficha descreve o repositório, não as capacidades de André. Os caminhos foram observados na árvore; listá-los não significa auditar seus conteúdos. A leitura inicial é de navegação, não revisão integral do código. Revalidar implementação, atribuição e testes para cada oportunidade. Curso, fork, intenção documentada e código gerado não comprovam automaticamente experiência profissional.
 
 Registrar novas rotas em `referencias/descobertas/` com requisito, caminho e fonte, sem avaliação permanente da pessoa. A atualização semanal incorpora essas descobertas e ajusta a prioridade com motivo e data.
+## Revalidação do inventário — 2026-12-13
+
+Metadados e branch padrão `main` reconfirmados pelo MCP GitHub; público. Árvore `5cb6b184942b05c80c3ce748b120a5021bdb6567` reconfirmada (SHA de árvore, não de commit); sem mudança em relação ao snapshot de09/12. Blob do README `e35b7f8fab8da4d4f64adc919ddf02e62320a442` reconfirmado pela árvore.
+
+Último push informado: `2026-10-24T21:16:45Z`. Metadado de push sem alteração frente à referência anterior. A releitura desta rodada foi de inventário; o corpo inteiro dos arquivos não foi relido por isso. [Snapshot](../evidencias/repositorios-2026-12-13.json).

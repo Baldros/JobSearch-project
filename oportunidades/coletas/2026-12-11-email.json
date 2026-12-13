@@ -1,0 +1,2477 @@
+{
+  "version": 1,
+  "automation_id": "c5a5c8d9-8272-45fc-9ec8-73a0de427d44",
+  "account": "amorimandre2012@gmail.com",
+  "window": {
+    "start_iso": "2026-12-08T11:56:11.000Z",
+    "end_iso": "2026-12-11T11:56:30.000Z",
+    "start_epoch": 1796730971,
+    "end_epoch": 1796990190,
+    "trigger_at": "2026-12-11T11:56:30.289Z",
+    "precision": "Gmail search boundaries in integer Unix seconds"
+  },
+  "queries": [
+    {
+      "query": "after:1796730971 before:1796990190 -in:spam -in:trash -in:sent -in:drafts {vaga vagas oportunidade oportunidades recrutador recrutamento recruiter recruitment hiring interview entrevista careers \"job alert\" \"job opportunity\" \"processo seletivo\"}",
+      "pages": 1,
+      "result_count": 36,
+      "exhausted": true
+    },
+    {
+      "query": "after:1796730971 before:1796990190 -in:spam -in:trash -in:sent -in:drafts {from:linkedin.com from:indeed.com from:catho.com.br from:vagas.com.br from:gupy.com.br from:empregos.com.br from:ada.tech from:notify.rhawk.pro}",
+      "pages": 1,
+      "result_count": 41,
+      "exhausted": true
+    },
+    {
+      "query": "after:1796730971 before:1796990190 -in:spam -in:trash -in:sent -in:drafts {opportunity opportunities \"job offer\" \"interview invitation\" \"offre d'emploi\" \"opportunité professionnelle\"}",
+      "pages": 1,
+      "result_count": 3,
+      "exhausted": true
+    },
+    {
+      "query": "after:1796730971 before:1796990190 -in:spam -in:trash -in:sent -in:drafts {from:atento from:ashbyhq.com}",
+      "pages": 1,
+      "result_count": 1,
+      "exhausted": true
+    }
+  ],
+  "collection_status": "complete_for_documented_queries",
+  "assessment_status": "partial_with_persistent_backlog",
+  "counts": {
+    "messages_in_window": 48,
+    "new_messages": 17,
+    "overlap_messages": 31,
+    "linkedin_card_appearances": 162,
+    "unique_linkedin_ids": 90,
+    "repeated_card_appearances": 72,
+    "previously_indexed_linkedin_ids": 72,
+    "new_records": 18,
+    "newly_received_job_alerts": 2,
+    "application_confirmations": 2,
+    "new_non_opportunity_messages": 13,
+    "assessment_records": 7,
+    "conditional_assessments": 6,
+    "inconclusive_assessments": 1,
+    "failed_description_attempts": 1,
+    "pending_evaluations": 787,
+    "index_records": 816,
+    "github_files_read": 9,
+    "github_repositories_read": 6
+  },
+  "processed_message_ids": [
+    "1a264ed2970b3616",
+    "1a264ed01c88789b",
+    "1a26494c3c476c66",
+    "1a26237c5df099a4",
+    "1a2620fd8a613b89",
+    "1a26093cef0615c9",
+    "1a2607353a572a39",
+    "1a2600574e7c37f0",
+    "1a25f6e674a61a34",
+    "1a25e8f1ba45f201",
+    "1a25e4e045642b62",
+    "1a25de02755a369b",
+    "1a25d724f42fef26",
+    "1a25d046de548849",
+    "1a25c9691e6fddd0",
+    "1a25c28b052b64a0",
+    "1a25c0eacc4d8a82",
+    "1a25bbad6676afb2",
+    "1a25b4cfb968a04c",
+    "1a25adf1f8555de5",
+    "1a25ac7a548d1cf2",
+    "1a25a791d56ccf71",
+    "1a25a714033a6fa6",
+    "1a25a480ce409ee1",
+    "1a25a03624758a39",
+    "1a25927a4c45091c",
+    "1a258b9c9de40112",
+    "1a2584bf0d555728",
+    "1a257de162e06409",
+    "1a25770357edecef",
+    "1a257025589e65cb",
+    "1a256e7c5ceb0071",
+    "1a256947c799ec67",
+    "1a256269caaa6ac9",
+    "1a255b8c388e60c1",
+    "1a255948f2209d35",
+    "1a26400929d99061",
+    "1a2633d15e117697",
+    "1a261f454a716291",
+    "1a261f0fc6459fb6",
+    "1a261f0918956b54",
+    "1a261eeaac9c9e8d",
+    "1a2618177ae0921f",
+    "1a25b5cf478d5f8c",
+    "1a257750b83896c0",
+    "1a25695c863f1dfd",
+    "1a26397324024f21",
+    "1a260028561647cd"
+  ],
+  "messages": [
+    {
+      "message_id": "1a264ed2970b3616",
+      "thread_id": "1a264ed2970b3616",
+      "previously_collected": false,
+      "classification": "application_confirmation"
+    },
+    {
+      "message_id": "1a264ed01c88789b",
+      "thread_id": "1a264ed01c88789b",
+      "previously_collected": false,
+      "classification": "application_confirmation"
+    },
+    {
+      "message_id": "1a26494c3c476c66",
+      "thread_id": "1a26494c3c476c66",
+      "previously_collected": false,
+      "classification": "newsletter_or_marketing"
+    },
+    {
+      "message_id": "1a26237c5df099a4",
+      "thread_id": "1a26237c5df099a4",
+      "previously_collected": false,
+      "classification": "newsletter_or_marketing"
+    },
+    {
+      "message_id": "1a2620fd8a613b89",
+      "thread_id": "1a2620fd8a613b89",
+      "previously_collected": false,
+      "classification": "newsletter_or_marketing"
+    },
+    {
+      "message_id": "1a26093cef0615c9",
+      "thread_id": "1a26093cef0615c9",
+      "previously_collected": false,
+      "classification": "newsletter_or_marketing"
+    },
+    {
+      "message_id": "1a2607353a572a39",
+      "thread_id": "1a2607353a572a39",
+      "previously_collected": false,
+      "classification": "job_alert"
+    },
+    {
+      "message_id": "1a2600574e7c37f0",
+      "thread_id": "1a2600574e7c37f0",
+      "previously_collected": false,
+      "classification": "job_alert"
+    },
+    {
+      "message_id": "1a25f6e674a61a34",
+      "thread_id": "1a25f6e674a61a34",
+      "previously_collected": true,
+      "classification": "newsletter_or_marketing"
+    },
+    {
+      "message_id": "1a25e8f1ba45f201",
+      "thread_id": "1a25e8f1ba45f201",
+      "previously_collected": true,
+      "classification": "job_summary"
+    },
+    {
+      "message_id": "1a25e4e045642b62",
+      "thread_id": "1a25e4e045642b62",
+      "previously_collected": true,
+      "classification": "job_alert"
+    },
+    {
+      "message_id": "1a25de02755a369b",
+      "thread_id": "1a25de02755a369b",
+      "previously_collected": true,
+      "classification": "job_alert"
+    },
+    {
+      "message_id": "1a25d724f42fef26",
+      "thread_id": "1a25d724f42fef26",
+      "previously_collected": true,
+      "classification": "job_alert"
+    },
+    {
+      "message_id": "1a25d046de548849",
+      "thread_id": "1a25d046de548849",
+      "previously_collected": true,
+      "classification": "job_alert"
+    },
+    {
+      "message_id": "1a25c9691e6fddd0",
+      "thread_id": "1a25c9691e6fddd0",
+      "previously_collected": true,
+      "classification": "job_alert"
+    },
+    {
+      "message_id": "1a25c28b052b64a0",
+      "thread_id": "1a25c28b052b64a0",
+      "previously_collected": true,
+      "classification": "job_alert"
+    },
+    {
+      "message_id": "1a25c0eacc4d8a82",
+      "thread_id": "1a25c0eacc4d8a82",
+      "previously_collected": true,
+      "classification": "job_alert"
+    },
+    {
+      "message_id": "1a25bbad6676afb2",
+      "thread_id": "1a25bbad6676afb2",
+      "previously_collected": true,
+      "classification": "job_alert"
+    },
+    {
+      "message_id": "1a25b4cfb968a04c",
+      "thread_id": "1a25b4cfb968a04c",
+      "previously_collected": true,
+      "classification": "job_alert"
+    },
+    {
+      "message_id": "1a25adf1f8555de5",
+      "thread_id": "1a25adf1f8555de5",
+      "previously_collected": true,
+      "classification": "job_alert"
+    },
+    {
+      "message_id": "1a25ac7a548d1cf2",
+      "thread_id": "1a25ac7a548d1cf2",
+      "previously_collected": true,
+      "classification": "newsletter_or_marketing"
+    },
+    {
+      "message_id": "1a25a791d56ccf71",
+      "thread_id": "1a25a791d56ccf71",
+      "previously_collected": true,
+      "classification": "newsletter_or_marketing"
+    },
+    {
+      "message_id": "1a25a714033a6fa6",
+      "thread_id": "1a25a714033a6fa6",
+      "previously_collected": true,
+      "classification": "job_alert"
+    },
+    {
+      "message_id": "1a25a480ce409ee1",
+      "thread_id": "1a25a480ce409ee1",
+      "previously_collected": true,
+      "classification": "newsletter_or_marketing"
+    },
+    {
+      "message_id": "1a25a03624758a39",
+      "thread_id": "1a25a03624758a39",
+      "previously_collected": true,
+      "classification": "job_alert"
+    },
+    {
+      "message_id": "1a25927a4c45091c",
+      "thread_id": "1a257025589e65cb",
+      "previously_collected": true,
+      "classification": "job_alert"
+    },
+    {
+      "message_id": "1a258b9c9de40112",
+      "thread_id": "1a258b9c9de40112",
+      "previously_collected": true,
+      "classification": "job_alert"
+    },
+    {
+      "message_id": "1a2584bf0d555728",
+      "thread_id": "1a2584bf0d555728",
+      "previously_collected": true,
+      "classification": "job_alert"
+    },
+    {
+      "message_id": "1a257de162e06409",
+      "thread_id": "1a257de162e06409",
+      "previously_collected": true,
+      "classification": "job_alert"
+    },
+    {
+      "message_id": "1a25770357edecef",
+      "thread_id": "1a25770357edecef",
+      "previously_collected": true,
+      "classification": "job_alert"
+    },
+    {
+      "message_id": "1a257025589e65cb",
+      "thread_id": "1a257025589e65cb",
+      "previously_collected": true,
+      "classification": "job_alert"
+    },
+    {
+      "message_id": "1a256e7c5ceb0071",
+      "thread_id": "1a256e7c5ceb0071",
+      "previously_collected": true,
+      "classification": "job_alert"
+    },
+    {
+      "message_id": "1a256947c799ec67",
+      "thread_id": "1a254dd03ac9ae7c",
+      "previously_collected": true,
+      "classification": "job_alert"
+    },
+    {
+      "message_id": "1a256269caaa6ac9",
+      "thread_id": "1a256269caaa6ac9",
+      "previously_collected": true,
+      "classification": "job_alert"
+    },
+    {
+      "message_id": "1a255b8c388e60c1",
+      "thread_id": "1a255b8c388e60c1",
+      "previously_collected": true,
+      "classification": "job_alert"
+    },
+    {
+      "message_id": "1a255948f2209d35",
+      "thread_id": "1a255948f2209d35",
+      "previously_collected": true,
+      "classification": "job_summary"
+    },
+    {
+      "message_id": "1a26400929d99061",
+      "thread_id": "1a26400929d99061",
+      "previously_collected": false,
+      "classification": "newsletter_or_marketing"
+    },
+    {
+      "message_id": "1a2633d15e117697",
+      "thread_id": "1a2633d15e117697",
+      "previously_collected": false,
+      "classification": "newsletter_or_marketing"
+    },
+    {
+      "message_id": "1a261f454a716291",
+      "thread_id": "1a2618177ae0921f",
+      "previously_collected": false,
+      "classification": "authentication_notice"
+    },
+    {
+      "message_id": "1a261f0fc6459fb6",
+      "thread_id": "1a261f0918956b54",
+      "previously_collected": false,
+      "classification": "authentication_notice"
+    },
+    {
+      "message_id": "1a261f0918956b54",
+      "thread_id": "1a261f0918956b54",
+      "previously_collected": false,
+      "classification": "authentication_notice"
+    },
+    {
+      "message_id": "1a261eeaac9c9e8d",
+      "thread_id": "1a2618177ae0921f",
+      "previously_collected": false,
+      "classification": "authentication_notice"
+    },
+    {
+      "message_id": "1a2618177ae0921f",
+      "thread_id": "1a2618177ae0921f",
+      "previously_collected": false,
+      "classification": "authentication_notice"
+    },
+    {
+      "message_id": "1a25b5cf478d5f8c",
+      "thread_id": "1a25b5cf478d5f8c",
+      "previously_collected": true,
+      "classification": "newsletter_or_marketing"
+    },
+    {
+      "message_id": "1a257750b83896c0",
+      "thread_id": "1a257750b83896c0",
+      "previously_collected": true,
+      "classification": "newsletter_or_marketing"
+    },
+    {
+      "message_id": "1a25695c863f1dfd",
+      "thread_id": "1a25695c863f1dfd",
+      "previously_collected": true,
+      "classification": "network_digest"
+    },
+    {
+      "message_id": "1a26397324024f21",
+      "thread_id": "1a26397324024f21",
+      "previously_collected": false,
+      "classification": "newsletter_or_marketing"
+    },
+    {
+      "message_id": "1a260028561647cd",
+      "thread_id": "1a260028561647cd",
+      "previously_collected": false,
+      "classification": "newsletter_or_marketing"
+    }
+  ],
+  "ads": [
+    {
+      "id": "linkedin-4297221231",
+      "company": "BriteCore",
+      "title": "Senior Python Backend Engineer",
+      "location_in_alert": "Brasil",
+      "url": "https://www.linkedin.com/jobs/view/4297221231/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a264ed01c88789b",
+          "thread_id": "1a264ed01c88789b",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a264ed01c88789b",
+          "date": "Fri, 11 Dec 2026 11:46:23 +0000 (GMT)",
+          "new_message": true
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4447200628",
+      "company": "SYNC",
+      "title": "AI Solutions Developer",
+      "location_in_alert": "Brasil",
+      "url": "https://www.linkedin.com/jobs/view/4447200628/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a264ed01c88789b",
+          "thread_id": "1a264ed01c88789b",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a264ed01c88789b",
+          "date": "Fri, 11 Dec 2026 11:46:23 +0000 (GMT)",
+          "new_message": true
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4499600270",
+      "company": "Google",
+      "title": "Forward Deployed Engineer, Gen AI, Google Cloud (English, Portuguese)",
+      "location_in_alert": "Brasil",
+      "url": "https://www.linkedin.com/jobs/view/4499600270/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a264ed01c88789b",
+          "thread_id": "1a264ed01c88789b",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a264ed01c88789b",
+          "date": "Fri, 11 Dec 2026 11:46:23 +0000 (GMT)",
+          "new_message": true
+        },
+        {
+          "message_id": "1a2600574e7c37f0",
+          "thread_id": "1a2600574e7c37f0",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a2600574e7c37f0",
+          "date": "Thu, 10 Dec 2026 12:54:59 +0000 (GMT)",
+          "new_message": true
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4481966750",
+      "company": "OpenAI",
+      "title": "Applied AI Engineer, Digital Natives",
+      "location_in_alert": "São Paulo e Região",
+      "url": "https://www.linkedin.com/jobs/view/4481966750/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a264ed01c88789b",
+          "thread_id": "1a264ed01c88789b",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a264ed01c88789b",
+          "date": "Fri, 11 Dec 2026 11:46:23 +0000 (GMT)",
+          "new_message": true
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4484276094",
+      "company": "Contabilizei",
+      "title": "[Tecnologia] Especialista de Tecnologia IA",
+      "location_in_alert": "Brasil",
+      "url": "https://www.linkedin.com/jobs/view/4484276094/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a2607353a572a39",
+          "thread_id": "1a2607353a572a39",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a2607353a572a39",
+          "date": "Thu, 10 Dec 2026 14:54:59 +0000 (GMT)",
+          "new_message": true
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4500427126",
+      "company": "Jobbol",
+      "title": "Técnico de Informática",
+      "location_in_alert": "Rio de Janeiro, RJ",
+      "url": "https://www.linkedin.com/jobs/view/4500427126/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a2607353a572a39",
+          "thread_id": "1a2607353a572a39",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a2607353a572a39",
+          "date": "Thu, 10 Dec 2026 14:54:59 +0000 (GMT)",
+          "new_message": true
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4497910888",
+      "company": "Wingify",
+      "title": "Techical Support Engineer (Portuguese fluent)",
+      "location_in_alert": "Brasil",
+      "url": "https://www.linkedin.com/jobs/view/4497910888/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a2607353a572a39",
+          "thread_id": "1a2607353a572a39",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a2607353a572a39",
+          "date": "Thu, 10 Dec 2026 14:54:59 +0000 (GMT)",
+          "new_message": true
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4500216647",
+      "company": "Jobbol",
+      "title": "Analista de Infraestrutura",
+      "location_in_alert": "Rio de Janeiro, RJ",
+      "url": "https://www.linkedin.com/jobs/view/4500216647/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a2607353a572a39",
+          "thread_id": "1a2607353a572a39",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a2607353a572a39",
+          "date": "Thu, 10 Dec 2026 14:54:59 +0000 (GMT)",
+          "new_message": true
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4500488724",
+      "company": "Deloitte",
+      "title": "Especialista em Implantação e Adoção de IA Generativa (Claude AI) | São Paulo ou Rio de Janeiro",
+      "location_in_alert": "São Paulo, SP",
+      "url": "https://www.linkedin.com/jobs/view/4500488724/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a2607353a572a39",
+          "thread_id": "1a2607353a572a39",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a2607353a572a39",
+          "date": "Thu, 10 Dec 2026 14:54:59 +0000 (GMT)",
+          "new_message": true
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4498308200",
+      "company": "Libbs Farmacêutica",
+      "title": "Consultor de Infraestrutura de TI",
+      "location_in_alert": "Brasil",
+      "url": "https://www.linkedin.com/jobs/view/4498308200/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a2607353a572a39",
+          "thread_id": "1a2607353a572a39",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a2607353a572a39",
+          "date": "Thu, 10 Dec 2026 14:54:59 +0000 (GMT)",
+          "new_message": true
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4498846367",
+      "company": "Amazon",
+      "title": "Amazon Internship Program 2027 | Operations Rio de Janeiro",
+      "location_in_alert": "Rio de Janeiro e Região",
+      "url": "https://www.linkedin.com/jobs/view/4498846367/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a2607353a572a39",
+          "thread_id": "1a2607353a572a39",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a2607353a572a39",
+          "date": "Thu, 10 Dec 2026 14:54:59 +0000 (GMT)",
+          "new_message": true
+        },
+        {
+          "message_id": "1a2600574e7c37f0",
+          "thread_id": "1a2600574e7c37f0",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a2600574e7c37f0",
+          "date": "Thu, 10 Dec 2026 12:54:59 +0000 (GMT)",
+          "new_message": true
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4498355211",
+      "company": "Alignerr",
+      "title": "Engenheiro de Software (Treinamento de IA)",
+      "location_in_alert": "São Paulo, SP",
+      "url": "https://www.linkedin.com/jobs/view/4498355211/",
+      "alert_conditions": [
+        "US$ 20-US$ 100 por hora"
+      ],
+      "sources": [
+        {
+          "message_id": "1a2607353a572a39",
+          "thread_id": "1a2607353a572a39",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a2607353a572a39",
+          "date": "Thu, 10 Dec 2026 14:54:59 +0000 (GMT)",
+          "new_message": true
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4499397716",
+      "company": "Flash",
+      "title": "Especialista de Data Science",
+      "location_in_alert": "Brasil",
+      "url": "https://www.linkedin.com/jobs/view/4499397716/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a2607353a572a39",
+          "thread_id": "1a2607353a572a39",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a2607353a572a39",
+          "date": "Thu, 10 Dec 2026 14:54:59 +0000 (GMT)",
+          "new_message": true
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4500229925",
+      "company": "THS Tecnologia",
+      "title": "CIENTISTA DE DADOS JÚNIOR - 100% HOME OFFICE",
+      "location_in_alert": "Brasília, DF",
+      "url": "https://www.linkedin.com/jobs/view/4500229925/",
+      "alert_conditions": [
+        "R$ 10 mil-R$ 15 mil por mês"
+      ],
+      "sources": [
+        {
+          "message_id": "1a2607353a572a39",
+          "thread_id": "1a2607353a572a39",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a2607353a572a39",
+          "date": "Thu, 10 Dec 2026 14:54:59 +0000 (GMT)",
+          "new_message": true
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4475239822",
+      "company": "DNV",
+      "title": "Engineering Intern – Technical Advisory",
+      "location_in_alert": "Rio de Janeiro, RJ",
+      "url": "https://www.linkedin.com/jobs/view/4475239822/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a2600574e7c37f0",
+          "thread_id": "1a2600574e7c37f0",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a2600574e7c37f0",
+          "date": "Thu, 10 Dec 2026 12:54:59 +0000 (GMT)",
+          "new_message": true
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4500474630",
+      "company": "Jobbol",
+      "title": "Jovem Aprendiz na área de TI",
+      "location_in_alert": "Rio de Janeiro, RJ",
+      "url": "https://www.linkedin.com/jobs/view/4500474630/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a2600574e7c37f0",
+          "thread_id": "1a2600574e7c37f0",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a2600574e7c37f0",
+          "date": "Thu, 10 Dec 2026 12:54:59 +0000 (GMT)",
+          "new_message": true
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4498329244",
+      "company": "KPMG Brasil",
+      "title": "Jovem Aprendiz",
+      "location_in_alert": "Rio de Janeiro, RJ",
+      "url": "https://www.linkedin.com/jobs/view/4498329244/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a2600574e7c37f0",
+          "thread_id": "1a2600574e7c37f0",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a2600574e7c37f0",
+          "date": "Thu, 10 Dec 2026 12:54:59 +0000 (GMT)",
+          "new_message": true
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4499340451",
+      "company": "Crossing Hurdles",
+      "title": "Machine Learning Engineer | Remote",
+      "location_in_alert": "Brasil",
+      "url": "https://www.linkedin.com/jobs/view/4499340451/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a2600574e7c37f0",
+          "thread_id": "1a2600574e7c37f0",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a2600574e7c37f0",
+          "date": "Thu, 10 Dec 2026 12:54:59 +0000 (GMT)",
+          "new_message": true
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4500612811",
+      "company": "Grupo Águas do Brasil",
+      "title": "Programa de Estágio 2027.1 - Grupo Águas do Brasil e Águas de Niterói",
+      "location_in_alert": "Niterói, RJ",
+      "url": "https://www.linkedin.com/jobs/view/4500612811/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a2600574e7c37f0",
+          "thread_id": "1a2600574e7c37f0",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a2600574e7c37f0",
+          "date": "Thu, 10 Dec 2026 12:54:59 +0000 (GMT)",
+          "new_message": true
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4500600751",
+      "company": "TÜV Rheinland Group",
+      "title": "Estagiário",
+      "location_in_alert": "São Paulo e Região",
+      "url": "https://www.linkedin.com/jobs/view/4500600751/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a2600574e7c37f0",
+          "thread_id": "1a2600574e7c37f0",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a2600574e7c37f0",
+          "date": "Thu, 10 Dec 2026 12:54:59 +0000 (GMT)",
+          "new_message": true
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4497984002",
+      "company": "TWRT",
+      "title": "Estágio - Projetos e Serviços",
+      "location_in_alert": "São Paulo, SP",
+      "url": "https://www.linkedin.com/jobs/view/4497984002/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a2600574e7c37f0",
+          "thread_id": "1a2600574e7c37f0",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a2600574e7c37f0",
+          "date": "Thu, 10 Dec 2026 12:54:59 +0000 (GMT)",
+          "new_message": true
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4500263978",
+      "company": "INDI Staffing Services",
+      "title": "AI Engineer - Remote Work",
+      "location_in_alert": "Rio de Janeiro, Brasil",
+      "url": "https://www.linkedin.com/jobs/view/4500263978/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a2600574e7c37f0",
+          "thread_id": "1a2600574e7c37f0",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a2600574e7c37f0",
+          "date": "Thu, 10 Dec 2026 12:54:59 +0000 (GMT)",
+          "new_message": true
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4480187153",
+      "company": "Bradesco",
+      "title": "Data Scientist Specialist",
+      "location_in_alert": "Osasco, SP",
+      "url": "https://www.linkedin.com/jobs/view/4480187153/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a25e4e045642b62",
+          "thread_id": "1a25e4e045642b62",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25e4e045642b62",
+          "date": "Thu, 10 Dec 2026 04:55:01 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a25d724f42fef26",
+          "thread_id": "1a25d724f42fef26",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25d724f42fef26",
+          "date": "Thu, 10 Dec 2026 00:55:02 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a25c28b052b64a0",
+          "thread_id": "1a25c28b052b64a0",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25c28b052b64a0",
+          "date": "Wed, 9 Dec 2026 18:54:59 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a25b4cfb968a04c",
+          "thread_id": "1a25b4cfb968a04c",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25b4cfb968a04c",
+          "date": "Wed, 9 Dec 2026 14:55:01 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4198283063",
+      "company": "XP Inc.",
+      "title": "Cientista de Dados",
+      "location_in_alert": "São Paulo, SP",
+      "url": "https://www.linkedin.com/jobs/view/4198283063/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a25e4e045642b62",
+          "thread_id": "1a25e4e045642b62",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25e4e045642b62",
+          "date": "Thu, 10 Dec 2026 04:55:01 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a25d724f42fef26",
+          "thread_id": "1a25d724f42fef26",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25d724f42fef26",
+          "date": "Thu, 10 Dec 2026 00:55:02 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a25c28b052b64a0",
+          "thread_id": "1a25c28b052b64a0",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25c28b052b64a0",
+          "date": "Wed, 9 Dec 2026 18:54:59 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a25b4cfb968a04c",
+          "thread_id": "1a25b4cfb968a04c",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25b4cfb968a04c",
+          "date": "Wed, 9 Dec 2026 14:55:01 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4499872959",
+      "company": "Minsait",
+      "title": "Cientista de Dados Sênior",
+      "location_in_alert": "Brasil",
+      "url": "https://www.linkedin.com/jobs/view/4499872959/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a25e4e045642b62",
+          "thread_id": "1a25e4e045642b62",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25e4e045642b62",
+          "date": "Thu, 10 Dec 2026 04:55:01 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a25d724f42fef26",
+          "thread_id": "1a25d724f42fef26",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25d724f42fef26",
+          "date": "Thu, 10 Dec 2026 00:55:02 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a25c28b052b64a0",
+          "thread_id": "1a25c28b052b64a0",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25c28b052b64a0",
+          "date": "Wed, 9 Dec 2026 18:54:59 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a25b4cfb968a04c",
+          "thread_id": "1a25b4cfb968a04c",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25b4cfb968a04c",
+          "date": "Wed, 9 Dec 2026 14:55:01 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4457065850",
+      "company": "Brex",
+      "title": "Data Scientist II, Applied ML",
+      "location_in_alert": "São Paulo, SP",
+      "url": "https://www.linkedin.com/jobs/view/4457065850/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a25e4e045642b62",
+          "thread_id": "1a25e4e045642b62",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25e4e045642b62",
+          "date": "Thu, 10 Dec 2026 04:55:01 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a25d724f42fef26",
+          "thread_id": "1a25d724f42fef26",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25d724f42fef26",
+          "date": "Thu, 10 Dec 2026 00:55:02 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a25c28b052b64a0",
+          "thread_id": "1a25c28b052b64a0",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25c28b052b64a0",
+          "date": "Wed, 9 Dec 2026 18:54:59 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a25b4cfb968a04c",
+          "thread_id": "1a25b4cfb968a04c",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25b4cfb968a04c",
+          "date": "Wed, 9 Dec 2026 14:55:01 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4500077035",
+      "company": "CNH",
+      "title": "Cientista de Dados",
+      "location_in_alert": "Curitiba, PR",
+      "url": "https://www.linkedin.com/jobs/view/4500077035/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a25e4e045642b62",
+          "thread_id": "1a25e4e045642b62",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25e4e045642b62",
+          "date": "Thu, 10 Dec 2026 04:55:01 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a25d724f42fef26",
+          "thread_id": "1a25d724f42fef26",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25d724f42fef26",
+          "date": "Thu, 10 Dec 2026 00:55:02 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a25c28b052b64a0",
+          "thread_id": "1a25c28b052b64a0",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25c28b052b64a0",
+          "date": "Wed, 9 Dec 2026 18:54:59 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a25b4cfb968a04c",
+          "thread_id": "1a25b4cfb968a04c",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25b4cfb968a04c",
+          "date": "Wed, 9 Dec 2026 14:55:01 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4498697386",
+      "company": "Aurora Energy Research",
+      "title": "Energy Modelling Analyst",
+      "location_in_alert": "São Paulo, SP",
+      "url": "https://www.linkedin.com/jobs/view/4498697386/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a25e4e045642b62",
+          "thread_id": "1a25e4e045642b62",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25e4e045642b62",
+          "date": "Thu, 10 Dec 2026 04:55:01 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a25d724f42fef26",
+          "thread_id": "1a25d724f42fef26",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25d724f42fef26",
+          "date": "Thu, 10 Dec 2026 00:55:02 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a25c28b052b64a0",
+          "thread_id": "1a25c28b052b64a0",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25c28b052b64a0",
+          "date": "Wed, 9 Dec 2026 18:54:59 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a25b4cfb968a04c",
+          "thread_id": "1a25b4cfb968a04c",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25b4cfb968a04c",
+          "date": "Wed, 9 Dec 2026 14:55:01 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4496836195",
+      "company": "Preditiva Inteligência Artificial",
+      "title": "Estágio em Desenvolvimento Back-end (Python & AI Agents)",
+      "location_in_alert": "Brasil",
+      "url": "https://www.linkedin.com/jobs/view/4496836195/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a25de02755a369b",
+          "thread_id": "1a25de02755a369b",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25de02755a369b",
+          "date": "Thu, 10 Dec 2026 02:55:00 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a25d046de548849",
+          "thread_id": "1a25d046de548849",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25d046de548849",
+          "date": "Wed, 9 Dec 2026 22:55:00 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a25c9691e6fddd0",
+          "thread_id": "1a25c9691e6fddd0",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25c9691e6fddd0",
+          "date": "Wed, 9 Dec 2026 20:55:00 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4496889117",
+      "company": "Pés Sem Dor",
+      "title": "Estágio em Inteligência Artificial",
+      "location_in_alert": "São Paulo e Região",
+      "url": "https://www.linkedin.com/jobs/view/4496889117/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a25de02755a369b",
+          "thread_id": "1a25de02755a369b",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25de02755a369b",
+          "date": "Thu, 10 Dec 2026 02:55:00 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4500206766",
+      "company": "Alignerr",
+      "title": "AI Chatbot Tester",
+      "location_in_alert": "Brasil",
+      "url": "https://www.linkedin.com/jobs/view/4500206766/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a25de02755a369b",
+          "thread_id": "1a25de02755a369b",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25de02755a369b",
+          "date": "Thu, 10 Dec 2026 02:55:00 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a25c9691e6fddd0",
+          "thread_id": "1a25c9691e6fddd0",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25c9691e6fddd0",
+          "date": "Wed, 9 Dec 2026 20:55:00 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4497482456",
+      "company": "Akartos Contabilidade",
+      "title": "ESTÁGIO EM AUTOMAÇÃO DE PROCESSOS E INTELIGÊNCIA ARTIFICIAL",
+      "location_in_alert": "Manaus, AM",
+      "url": "https://www.linkedin.com/jobs/view/4497482456/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a25de02755a369b",
+          "thread_id": "1a25de02755a369b",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25de02755a369b",
+          "date": "Thu, 10 Dec 2026 02:55:00 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4365589177",
+      "company": "Google",
+      "title": "Software Engineer (For Women in Tech Candidates)",
+      "location_in_alert": "Belo Horizonte, MG",
+      "url": "https://www.linkedin.com/jobs/view/4365589177/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a25de02755a369b",
+          "thread_id": "1a25de02755a369b",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25de02755a369b",
+          "date": "Thu, 10 Dec 2026 02:55:00 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4490927021",
+      "company": "Samsung Brasil",
+      "title": "Estágio em Engenharia de Software",
+      "location_in_alert": "Campinas e Região",
+      "url": "https://www.linkedin.com/jobs/view/4490927021/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a25de02755a369b",
+          "thread_id": "1a25de02755a369b",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25de02755a369b",
+          "date": "Thu, 10 Dec 2026 02:55:00 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4499819863",
+      "company": "Kodly",
+      "title": "Junior Software Engineer - IEFP Internship",
+      "location_in_alert": "Outro Lado, PI",
+      "url": "https://www.linkedin.com/jobs/view/4499819863/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a25d046de548849",
+          "thread_id": "1a25d046de548849",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25d046de548849",
+          "date": "Wed, 9 Dec 2026 22:55:00 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4499297399",
+      "company": "Hewlett Packard Enterprise",
+      "title": "Estágio em Business Intelligence",
+      "location_in_alert": "São Paulo, SP",
+      "url": "https://www.linkedin.com/jobs/view/4499297399/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a25d046de548849",
+          "thread_id": "1a25d046de548849",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25d046de548849",
+          "date": "Wed, 9 Dec 2026 22:55:00 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a2584bf0d555728",
+          "thread_id": "1a2584bf0d555728",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a2584bf0d555728",
+          "date": "Wed, 9 Dec 2026 00:55:01 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4497416207",
+      "company": "LinkedIn",
+      "title": "Intern, Sales Operations (EMEA Markets)",
+      "location_in_alert": "São Paulo e Região",
+      "url": "https://www.linkedin.com/jobs/view/4497416207/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a25d046de548849",
+          "thread_id": "1a25d046de548849",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25d046de548849",
+          "date": "Wed, 9 Dec 2026 22:55:00 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4483571990",
+      "company": "BTG Pactual",
+      "title": "Short Job 1.2027 | Automation em Finance",
+      "location_in_alert": "São Paulo, SP",
+      "url": "https://www.linkedin.com/jobs/view/4483571990/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a25d046de548849",
+          "thread_id": "1a25d046de548849",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25d046de548849",
+          "date": "Wed, 9 Dec 2026 22:55:00 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4496819425",
+      "company": "Colaborar",
+      "title": "Estagiário de engenharia",
+      "location_in_alert": "São Paulo e Região",
+      "url": "https://www.linkedin.com/jobs/view/4496819425/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a25d046de548849",
+          "thread_id": "1a25d046de548849",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25d046de548849",
+          "date": "Wed, 9 Dec 2026 22:55:00 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4499035858",
+      "company": "Bahia Asset Management",
+      "title": "Estágio em Ciência de Dados",
+      "location_in_alert": "Rio de Janeiro, RJ",
+      "url": "https://www.linkedin.com/jobs/view/4499035858/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a25c9691e6fddd0",
+          "thread_id": "1a25c9691e6fddd0",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25c9691e6fddd0",
+          "date": "Wed, 9 Dec 2026 20:55:00 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4500224088",
+      "company": "Alignerr",
+      "title": "AI Training Specialist",
+      "location_in_alert": "Brasil",
+      "url": "https://www.linkedin.com/jobs/view/4500224088/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a25c9691e6fddd0",
+          "thread_id": "1a25c9691e6fddd0",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25c9691e6fddd0",
+          "date": "Wed, 9 Dec 2026 20:55:00 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4490106573",
+      "company": "American Bureau of Shipping (ABS)",
+      "title": "Intern / Estagiário",
+      "location_in_alert": "Rio de Janeiro e Região",
+      "url": "https://www.linkedin.com/jobs/view/4490106573/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a25c9691e6fddd0",
+          "thread_id": "1a25c9691e6fddd0",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25c9691e6fddd0",
+          "date": "Wed, 9 Dec 2026 20:55:00 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4483598572",
+      "company": "PRIO",
+      "title": "Engenheiro(a) de Dados Júnior (PJ)",
+      "location_in_alert": "Rio de Janeiro, RJ",
+      "url": "https://www.linkedin.com/jobs/view/4483598572/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a25c9691e6fddd0",
+          "thread_id": "1a25c9691e6fddd0",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25c9691e6fddd0",
+          "date": "Wed, 9 Dec 2026 20:55:00 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4499880981",
+      "company": "nstech",
+      "title": "AI Engineer",
+      "location_in_alert": "Brasil",
+      "url": "https://www.linkedin.com/jobs/view/4499880981/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a25c0eacc4d8a82",
+          "thread_id": "1a25c0eacc4d8a82",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25c0eacc4d8a82",
+          "date": "Wed, 9 Dec 2026 18:26:35 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a25bbad6676afb2",
+          "thread_id": "1a25bbad6676afb2",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25bbad6676afb2",
+          "date": "Wed, 9 Dec 2026 16:55:00 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a25adf1f8555de5",
+          "thread_id": "1a25adf1f8555de5",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25adf1f8555de5",
+          "date": "Wed, 9 Dec 2026 12:55:01 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a25a03624758a39",
+          "thread_id": "1a25a03624758a39",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25a03624758a39",
+          "date": "Wed, 9 Dec 2026 08:55:00 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4500095205",
+      "company": "BairesDev",
+      "title": "Agentic AI Engineer - Remote Work | REF#312374",
+      "location_in_alert": "Brasil",
+      "url": "https://www.linkedin.com/jobs/view/4500095205/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a25c0eacc4d8a82",
+          "thread_id": "1a25c0eacc4d8a82",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25c0eacc4d8a82",
+          "date": "Wed, 9 Dec 2026 18:26:35 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a25bbad6676afb2",
+          "thread_id": "1a25bbad6676afb2",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25bbad6676afb2",
+          "date": "Wed, 9 Dec 2026 16:55:00 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a25adf1f8555de5",
+          "thread_id": "1a25adf1f8555de5",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25adf1f8555de5",
+          "date": "Wed, 9 Dec 2026 12:55:01 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a25a03624758a39",
+          "thread_id": "1a25a03624758a39",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25a03624758a39",
+          "date": "Wed, 9 Dec 2026 08:55:00 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4497036509",
+      "company": "BairesDev",
+      "title": "AI Engineer (RAG) - Remote Work | REF#299954",
+      "location_in_alert": "Brasil",
+      "url": "https://www.linkedin.com/jobs/view/4497036509/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a25c0eacc4d8a82",
+          "thread_id": "1a25c0eacc4d8a82",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25c0eacc4d8a82",
+          "date": "Wed, 9 Dec 2026 18:26:35 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a25bbad6676afb2",
+          "thread_id": "1a25bbad6676afb2",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25bbad6676afb2",
+          "date": "Wed, 9 Dec 2026 16:55:00 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a25adf1f8555de5",
+          "thread_id": "1a25adf1f8555de5",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25adf1f8555de5",
+          "date": "Wed, 9 Dec 2026 12:55:01 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a25a03624758a39",
+          "thread_id": "1a25a03624758a39",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25a03624758a39",
+          "date": "Wed, 9 Dec 2026 08:55:00 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4500039599",
+      "company": "Joom",
+      "title": "AI Automation Engineer (Growth) at JoomPulse",
+      "location_in_alert": "São Paulo, SP",
+      "url": "https://www.linkedin.com/jobs/view/4500039599/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a25c0eacc4d8a82",
+          "thread_id": "1a25c0eacc4d8a82",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25c0eacc4d8a82",
+          "date": "Wed, 9 Dec 2026 18:26:35 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a25bbad6676afb2",
+          "thread_id": "1a25bbad6676afb2",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25bbad6676afb2",
+          "date": "Wed, 9 Dec 2026 16:55:00 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a25adf1f8555de5",
+          "thread_id": "1a25adf1f8555de5",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25adf1f8555de5",
+          "date": "Wed, 9 Dec 2026 12:55:01 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a25a03624758a39",
+          "thread_id": "1a25a03624758a39",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25a03624758a39",
+          "date": "Wed, 9 Dec 2026 08:55:00 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4500224315",
+      "company": "Nubank",
+      "title": "Staff Engineer, AI Agents",
+      "location_in_alert": "São Paulo, SP",
+      "url": "https://www.linkedin.com/jobs/view/4500224315/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a25c0eacc4d8a82",
+          "thread_id": "1a25c0eacc4d8a82",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25c0eacc4d8a82",
+          "date": "Wed, 9 Dec 2026 18:26:35 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a25bbad6676afb2",
+          "thread_id": "1a25bbad6676afb2",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25bbad6676afb2",
+          "date": "Wed, 9 Dec 2026 16:55:00 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a25adf1f8555de5",
+          "thread_id": "1a25adf1f8555de5",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25adf1f8555de5",
+          "date": "Wed, 9 Dec 2026 12:55:01 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a25a03624758a39",
+          "thread_id": "1a25a03624758a39",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25a03624758a39",
+          "date": "Wed, 9 Dec 2026 08:55:00 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4499079745",
+      "company": "Sycomp",
+      "title": "AI Solutions Architect",
+      "location_in_alert": "Brasil",
+      "url": "https://www.linkedin.com/jobs/view/4499079745/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a25c0eacc4d8a82",
+          "thread_id": "1a25c0eacc4d8a82",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25c0eacc4d8a82",
+          "date": "Wed, 9 Dec 2026 18:26:35 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a25bbad6676afb2",
+          "thread_id": "1a25bbad6676afb2",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25bbad6676afb2",
+          "date": "Wed, 9 Dec 2026 16:55:00 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a25adf1f8555de5",
+          "thread_id": "1a25adf1f8555de5",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25adf1f8555de5",
+          "date": "Wed, 9 Dec 2026 12:55:01 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a25a03624758a39",
+          "thread_id": "1a25a03624758a39",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25a03624758a39",
+          "date": "Wed, 9 Dec 2026 08:55:00 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4462833889",
+      "company": "Thales",
+      "title": "Lead AI Engineer F/H",
+      "location_in_alert": "Meudon",
+      "url": "https://www.linkedin.com/jobs/view/4462833889/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a25ac7a548d1cf2",
+          "thread_id": "1a25ac7a548d1cf2",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25ac7a548d1cf2",
+          "date": "Wed, 9 Dec 2026 12:29:22 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4441973511",
+      "company": "MaiaSpace",
+      "title": "First Stage Software and Ground operations Engineer",
+      "location_in_alert": "Paris",
+      "url": "https://www.linkedin.com/jobs/view/4441973511/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a25ac7a548d1cf2",
+          "thread_id": "1a25ac7a548d1cf2",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25ac7a548d1cf2",
+          "date": "Wed, 9 Dec 2026 12:29:22 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4498523172",
+      "company": "Sia",
+      "title": "Forward Deployed Engineer",
+      "location_in_alert": "Paris",
+      "url": "https://www.linkedin.com/jobs/view/4498523172/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a25ac7a548d1cf2",
+          "thread_id": "1a25ac7a548d1cf2",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25ac7a548d1cf2",
+          "date": "Wed, 9 Dec 2026 12:29:22 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4497396037",
+      "company": "Voltalis",
+      "title": "Ingénieur Software Backend C++ / Python — Plateforme IoT H/F",
+      "location_in_alert": "Paris",
+      "url": "https://www.linkedin.com/jobs/view/4497396037/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a25ac7a548d1cf2",
+          "thread_id": "1a25ac7a548d1cf2",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25ac7a548d1cf2",
+          "date": "Wed, 9 Dec 2026 12:29:22 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4485332843",
+      "company": "Doctolib",
+      "title": "Senior Software Engineer - Python (x/f/m)",
+      "location_in_alert": "Levallois-Perret",
+      "url": "https://www.linkedin.com/jobs/view/4485332843/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a25ac7a548d1cf2",
+          "thread_id": "1a25ac7a548d1cf2",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25ac7a548d1cf2",
+          "date": "Wed, 9 Dec 2026 12:29:22 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4481927015",
+      "company": "Murex",
+      "title": "Software Engineer C++",
+      "location_in_alert": "Paris",
+      "url": "https://www.linkedin.com/jobs/view/4481927015/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a25ac7a548d1cf2",
+          "thread_id": "1a25ac7a548d1cf2",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25ac7a548d1cf2",
+          "date": "Wed, 9 Dec 2026 12:29:22 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4500068976",
+      "company": "Jobbol",
+      "title": "Analista de TI",
+      "location_in_alert": "Brasil",
+      "url": "https://www.linkedin.com/jobs/view/4500068976/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a25a714033a6fa6",
+          "thread_id": "1a25a714033a6fa6",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25a714033a6fa6",
+          "date": "Wed, 9 Dec 2026 10:55:01 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4497472639",
+      "company": "Wareclouds",
+      "title": "Analista de TI",
+      "location_in_alert": "São Paulo, SP",
+      "url": "https://www.linkedin.com/jobs/view/4497472639/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a25a714033a6fa6",
+          "thread_id": "1a25a714033a6fa6",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25a714033a6fa6",
+          "date": "Wed, 9 Dec 2026 10:55:01 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4497479382",
+      "company": "Starbridge Talent",
+      "title": "IT Architect & Administrator",
+      "location_in_alert": "Brasil",
+      "url": "https://www.linkedin.com/jobs/view/4497479382/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a25a714033a6fa6",
+          "thread_id": "1a25a714033a6fa6",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25a714033a6fa6",
+          "date": "Wed, 9 Dec 2026 10:55:01 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4500212063",
+      "company": "Gold Credit Capital",
+      "title": "Analista de desenvolvimento de Sistemas",
+      "location_in_alert": "Brasil",
+      "url": "https://www.linkedin.com/jobs/view/4500212063/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a25a714033a6fa6",
+          "thread_id": "1a25a714033a6fa6",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25a714033a6fa6",
+          "date": "Wed, 9 Dec 2026 10:55:01 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4497472783",
+      "company": "AVANGIS",
+      "title": "Especialista em infraestrutura",
+      "location_in_alert": "Brasil",
+      "url": "https://www.linkedin.com/jobs/view/4497472783/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a25a714033a6fa6",
+          "thread_id": "1a25a714033a6fa6",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25a714033a6fa6",
+          "date": "Wed, 9 Dec 2026 10:55:01 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4497436109",
+      "company": "Porto Itapoá",
+      "title": "Especialista de Projetos de TI",
+      "location_in_alert": "Itapoá, SC",
+      "url": "https://www.linkedin.com/jobs/view/4497436109/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a25a714033a6fa6",
+          "thread_id": "1a25a714033a6fa6",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25a714033a6fa6",
+          "date": "Wed, 9 Dec 2026 10:55:01 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4497322176",
+      "company": "Vindler",
+      "title": "AI Engineer (Brazil)",
+      "location_in_alert": "Brasil",
+      "url": "https://www.linkedin.com/jobs/view/4497322176/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a25927a4c45091c",
+          "thread_id": "1a257025589e65cb",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25927a4c45091c",
+          "date": "Wed, 9 Dec 2026 04:54:59 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a258b9c9de40112",
+          "thread_id": "1a258b9c9de40112",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a258b9c9de40112",
+          "date": "Wed, 9 Dec 2026 02:55:00 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a257de162e06409",
+          "thread_id": "1a257de162e06409",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a257de162e06409",
+          "date": "Tue, 8 Dec 2026 22:55:02 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a257025589e65cb",
+          "thread_id": "1a257025589e65cb",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a257025589e65cb",
+          "date": "Tue, 8 Dec 2026 18:55:00 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a256269caaa6ac9",
+          "thread_id": "1a256269caaa6ac9",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a256269caaa6ac9",
+          "date": "Tue, 8 Dec 2026 14:55:00 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a255b8c388e60c1",
+          "thread_id": "1a255b8c388e60c1",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a255b8c388e60c1",
+          "date": "Tue, 8 Dec 2026 12:55:01 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4498624715",
+      "company": "BairesDev",
+      "title": "ML Engineer - Remote Work",
+      "location_in_alert": "Brasil",
+      "url": "https://www.linkedin.com/jobs/view/4498624715/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a25927a4c45091c",
+          "thread_id": "1a257025589e65cb",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25927a4c45091c",
+          "date": "Wed, 9 Dec 2026 04:54:59 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a258b9c9de40112",
+          "thread_id": "1a258b9c9de40112",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a258b9c9de40112",
+          "date": "Wed, 9 Dec 2026 02:55:00 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a257025589e65cb",
+          "thread_id": "1a257025589e65cb",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a257025589e65cb",
+          "date": "Tue, 8 Dec 2026 18:55:00 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a256269caaa6ac9",
+          "thread_id": "1a256269caaa6ac9",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a256269caaa6ac9",
+          "date": "Tue, 8 Dec 2026 14:55:00 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4447534369",
+      "company": "iFood",
+      "title": "Senior Staff AI/ ML Engineer",
+      "location_in_alert": "Brasil",
+      "url": "https://www.linkedin.com/jobs/view/4447534369/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a25927a4c45091c",
+          "thread_id": "1a257025589e65cb",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25927a4c45091c",
+          "date": "Wed, 9 Dec 2026 04:54:59 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a258b9c9de40112",
+          "thread_id": "1a258b9c9de40112",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a258b9c9de40112",
+          "date": "Wed, 9 Dec 2026 02:55:00 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a257025589e65cb",
+          "thread_id": "1a257025589e65cb",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a257025589e65cb",
+          "date": "Tue, 8 Dec 2026 18:55:00 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a256269caaa6ac9",
+          "thread_id": "1a256269caaa6ac9",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a256269caaa6ac9",
+          "date": "Tue, 8 Dec 2026 14:55:00 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4498601001",
+      "company": "BairesDev",
+      "title": "Python AI Engineer - Remote Work",
+      "location_in_alert": "Brasil",
+      "url": "https://www.linkedin.com/jobs/view/4498601001/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a25927a4c45091c",
+          "thread_id": "1a257025589e65cb",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25927a4c45091c",
+          "date": "Wed, 9 Dec 2026 04:54:59 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a258b9c9de40112",
+          "thread_id": "1a258b9c9de40112",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a258b9c9de40112",
+          "date": "Wed, 9 Dec 2026 02:55:00 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a257025589e65cb",
+          "thread_id": "1a257025589e65cb",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a257025589e65cb",
+          "date": "Tue, 8 Dec 2026 18:55:00 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a256269caaa6ac9",
+          "thread_id": "1a256269caaa6ac9",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a256269caaa6ac9",
+          "date": "Tue, 8 Dec 2026 14:55:00 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4496848399",
+      "company": "Tradeview Markets",
+      "title": "AI Lead - AI Agents & Automation",
+      "location_in_alert": "Brasil",
+      "url": "https://www.linkedin.com/jobs/view/4496848399/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a25927a4c45091c",
+          "thread_id": "1a257025589e65cb",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25927a4c45091c",
+          "date": "Wed, 9 Dec 2026 04:54:59 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a258b9c9de40112",
+          "thread_id": "1a258b9c9de40112",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a258b9c9de40112",
+          "date": "Wed, 9 Dec 2026 02:55:00 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a257025589e65cb",
+          "thread_id": "1a257025589e65cb",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a257025589e65cb",
+          "date": "Tue, 8 Dec 2026 18:55:00 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a256269caaa6ac9",
+          "thread_id": "1a256269caaa6ac9",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a256269caaa6ac9",
+          "date": "Tue, 8 Dec 2026 14:55:00 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4475034760",
+      "company": "FullStack",
+      "title": "AI Machine Learning Engineer - Remote - Latin America",
+      "location_in_alert": "Fortaleza, CE",
+      "url": "https://www.linkedin.com/jobs/view/4475034760/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a25927a4c45091c",
+          "thread_id": "1a257025589e65cb",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25927a4c45091c",
+          "date": "Wed, 9 Dec 2026 04:54:59 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a258b9c9de40112",
+          "thread_id": "1a258b9c9de40112",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a258b9c9de40112",
+          "date": "Wed, 9 Dec 2026 02:55:00 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a257025589e65cb",
+          "thread_id": "1a257025589e65cb",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a257025589e65cb",
+          "date": "Tue, 8 Dec 2026 18:55:00 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a256269caaa6ac9",
+          "thread_id": "1a256269caaa6ac9",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a256269caaa6ac9",
+          "date": "Tue, 8 Dec 2026 14:55:00 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4496804102",
+      "company": "Pés Sem Dor",
+      "title": "Estágio em Inteligência Artificial",
+      "location_in_alert": "São Paulo, SP",
+      "url": "https://www.linkedin.com/jobs/view/4496804102/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a2584bf0d555728",
+          "thread_id": "1a2584bf0d555728",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a2584bf0d555728",
+          "date": "Wed, 9 Dec 2026 00:55:01 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a255b8c388e60c1",
+          "thread_id": "1a255b8c388e60c1",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a255b8c388e60c1",
+          "date": "Tue, 8 Dec 2026 12:55:01 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4499483446",
+      "company": "Digisystem",
+      "title": "Estagiário",
+      "location_in_alert": "Brasil",
+      "url": "https://www.linkedin.com/jobs/view/4499483446/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a2584bf0d555728",
+          "thread_id": "1a2584bf0d555728",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a2584bf0d555728",
+          "date": "Wed, 9 Dec 2026 00:55:01 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a257de162e06409",
+          "thread_id": "1a257de162e06409",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a257de162e06409",
+          "date": "Tue, 8 Dec 2026 22:55:02 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a255b8c388e60c1",
+          "thread_id": "1a255b8c388e60c1",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a255b8c388e60c1",
+          "date": "Tue, 8 Dec 2026 12:55:01 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4497871001",
+      "company": "Universia Brasil",
+      "title": "Vaga de Estágio - Sistemas de Informação - MG2026002005",
+      "location_in_alert": "Belo Horizonte e Região",
+      "url": "https://www.linkedin.com/jobs/view/4497871001/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a2584bf0d555728",
+          "thread_id": "1a2584bf0d555728",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a2584bf0d555728",
+          "date": "Wed, 9 Dec 2026 00:55:01 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4499454684",
+      "company": "Mondelēz International",
+      "title": "Apprentice",
+      "location_in_alert": "Brasil",
+      "url": "https://www.linkedin.com/jobs/view/4499454684/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a2584bf0d555728",
+          "thread_id": "1a2584bf0d555728",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a2584bf0d555728",
+          "date": "Wed, 9 Dec 2026 00:55:01 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4496824287",
+      "company": "NetCarreiras",
+      "title": "ESTAGIÁRIO",
+      "location_in_alert": "São Paulo e Região",
+      "url": "https://www.linkedin.com/jobs/view/4496824287/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a2584bf0d555728",
+          "thread_id": "1a2584bf0d555728",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a2584bf0d555728",
+          "date": "Wed, 9 Dec 2026 00:55:01 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4484493351",
+      "company": "Right Balance ®",
+      "title": "AI-Native Software Engineer",
+      "location_in_alert": "Brasil",
+      "url": "https://www.linkedin.com/jobs/view/4484493351/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a257de162e06409",
+          "thread_id": "1a257de162e06409",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a257de162e06409",
+          "date": "Tue, 8 Dec 2026 22:55:02 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a255b8c388e60c1",
+          "thread_id": "1a255b8c388e60c1",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a255b8c388e60c1",
+          "date": "Tue, 8 Dec 2026 12:55:01 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4419804368",
+      "company": "Nissan Motor Corporation",
+      "title": "Internship Program - Talent Pipeline",
+      "location_in_alert": "Rio de Janeiro e Região",
+      "url": "https://www.linkedin.com/jobs/view/4419804368/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a257de162e06409",
+          "thread_id": "1a257de162e06409",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a257de162e06409",
+          "date": "Tue, 8 Dec 2026 22:55:02 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4475048148",
+      "company": "FullStack",
+      "title": "AI Machine Learning Engineer - Remote - Latin America",
+      "location_in_alert": "Rio de Janeiro e Região",
+      "url": "https://www.linkedin.com/jobs/view/4475048148/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a257de162e06409",
+          "thread_id": "1a257de162e06409",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a257de162e06409",
+          "date": "Tue, 8 Dec 2026 22:55:02 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4498607225",
+      "company": "BairesDev",
+      "title": "Python AI Engineer - Remote Work",
+      "location_in_alert": "Rio de Janeiro, Brasil",
+      "url": "https://www.linkedin.com/jobs/view/4498607225/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a257de162e06409",
+          "thread_id": "1a257de162e06409",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a257de162e06409",
+          "date": "Tue, 8 Dec 2026 22:55:02 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4498635540",
+      "company": "Fiesp - Federação das Indústrias do Estado de São Paulo",
+      "title": "Especialista em Inteligência Artificial",
+      "location_in_alert": "São Paulo, SP",
+      "url": "https://www.linkedin.com/jobs/view/4498635540/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a25770357edecef",
+          "thread_id": "1a25770357edecef",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25770357edecef",
+          "date": "Tue, 8 Dec 2026 20:55:00 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4499252603",
+      "company": "CAST",
+      "title": "ELAS IN TECH | ESPECIALISTA DE TECNOLOGIA",
+      "location_in_alert": "Brasil",
+      "url": "https://www.linkedin.com/jobs/view/4499252603/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a25770357edecef",
+          "thread_id": "1a25770357edecef",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25770357edecef",
+          "date": "Tue, 8 Dec 2026 20:55:00 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4499436535",
+      "company": "Sicredi",
+      "title": "CAS | Especialista de Governança de Inteligência Artificial",
+      "location_in_alert": "Porto Alegre e Região",
+      "url": "https://www.linkedin.com/jobs/view/4499436535/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a25770357edecef",
+          "thread_id": "1a25770357edecef",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25770357edecef",
+          "date": "Tue, 8 Dec 2026 20:55:00 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4499283776",
+      "company": "ELG Soluções Inteligentes",
+      "title": "Especialista em Inteligência Artificial",
+      "location_in_alert": "Joinville, SC",
+      "url": "https://www.linkedin.com/jobs/view/4499283776/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a25770357edecef",
+          "thread_id": "1a25770357edecef",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25770357edecef",
+          "date": "Tue, 8 Dec 2026 20:55:00 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4496472300",
+      "company": "São Martinho",
+      "title": "Especialista IA Aplicada",
+      "location_in_alert": "Ribeirão Preto, SP",
+      "url": "https://www.linkedin.com/jobs/view/4496472300/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a25770357edecef",
+          "thread_id": "1a25770357edecef",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25770357edecef",
+          "date": "Tue, 8 Dec 2026 20:55:00 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4496495541",
+      "company": "Macke Consultoria",
+      "title": "Analista Pleno de Tecnologia, IA e Automação",
+      "location_in_alert": "Curitiba, PR",
+      "url": "https://www.linkedin.com/jobs/view/4496495541/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a25770357edecef",
+          "thread_id": "1a25770357edecef",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a25770357edecef",
+          "date": "Tue, 8 Dec 2026 20:55:00 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4499271974",
+      "company": "iFood",
+      "title": "Data Scientist — Segmentação e Modelagem Comportamental",
+      "location_in_alert": "Brasil",
+      "url": "https://www.linkedin.com/jobs/view/4499271974/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a256e7c5ceb0071",
+          "thread_id": "1a256e7c5ceb0071",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a256e7c5ceb0071",
+          "date": "Tue, 8 Dec 2026 18:25:59 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a256947c799ec67",
+          "thread_id": "1a254dd03ac9ae7c",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a256947c799ec67",
+          "date": "Tue, 8 Dec 2026 16:55:00 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4499483074",
+      "company": "Bradesco",
+      "title": "Data Scientist III",
+      "location_in_alert": "Osasco, SP",
+      "url": "https://www.linkedin.com/jobs/view/4499483074/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a256e7c5ceb0071",
+          "thread_id": "1a256e7c5ceb0071",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a256e7c5ceb0071",
+          "date": "Tue, 8 Dec 2026 18:25:59 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a256947c799ec67",
+          "thread_id": "1a254dd03ac9ae7c",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a256947c799ec67",
+          "date": "Tue, 8 Dec 2026 16:55:00 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4499424972",
+      "company": "Compass UOL",
+      "title": "AI Data Scientist | Senior (Remote)",
+      "location_in_alert": "Brasil",
+      "url": "https://www.linkedin.com/jobs/view/4499424972/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a256e7c5ceb0071",
+          "thread_id": "1a256e7c5ceb0071",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a256e7c5ceb0071",
+          "date": "Tue, 8 Dec 2026 18:25:59 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a256947c799ec67",
+          "thread_id": "1a254dd03ac9ae7c",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a256947c799ec67",
+          "date": "Tue, 8 Dec 2026 16:55:00 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4499450447",
+      "company": "AI/R",
+      "title": "AI Data Scientist | Senior (Remote)",
+      "location_in_alert": "Brasil",
+      "url": "https://www.linkedin.com/jobs/view/4499450447/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a256e7c5ceb0071",
+          "thread_id": "1a256e7c5ceb0071",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a256e7c5ceb0071",
+          "date": "Tue, 8 Dec 2026 18:25:59 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a256947c799ec67",
+          "thread_id": "1a254dd03ac9ae7c",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a256947c799ec67",
+          "date": "Tue, 8 Dec 2026 16:55:00 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4499269402",
+      "company": "TotalPass Brasil",
+      "title": "Cientista de Dados Pleno | Prevenção a Fraudes (Afirmativa para mulheres)",
+      "location_in_alert": "Brasil",
+      "url": "https://www.linkedin.com/jobs/view/4499269402/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a256e7c5ceb0071",
+          "thread_id": "1a256e7c5ceb0071",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a256e7c5ceb0071",
+          "date": "Tue, 8 Dec 2026 18:25:59 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a256947c799ec67",
+          "thread_id": "1a254dd03ac9ae7c",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a256947c799ec67",
+          "date": "Tue, 8 Dec 2026 16:55:00 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4496850777",
+      "company": "TotalPass Brasil",
+      "title": "Cientista de Dados Pleno | Prevenção a Fraudes",
+      "location_in_alert": "São Paulo, SP",
+      "url": "https://www.linkedin.com/jobs/view/4496850777/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a256e7c5ceb0071",
+          "thread_id": "1a256e7c5ceb0071",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a256e7c5ceb0071",
+          "date": "Tue, 8 Dec 2026 18:25:59 +0000 (GMT)",
+          "new_message": false
+        },
+        {
+          "message_id": "1a256947c799ec67",
+          "thread_id": "1a254dd03ac9ae7c",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a256947c799ec67",
+          "date": "Tue, 8 Dec 2026 16:55:00 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4496809874",
+      "company": "Nestlé",
+      "title": "Estagiário",
+      "location_in_alert": "São Paulo, SP",
+      "url": "https://www.linkedin.com/jobs/view/4496809874/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a255b8c388e60c1",
+          "thread_id": "1a255b8c388e60c1",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a255b8c388e60c1",
+          "date": "Tue, 8 Dec 2026 12:55:01 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4365581345",
+      "company": "Google",
+      "title": "Software Engineer (For Women in Tech Candidates)",
+      "location_in_alert": "São Paulo e Região",
+      "url": "https://www.linkedin.com/jobs/view/4365581345/",
+      "alert_conditions": [],
+      "sources": [
+        {
+          "message_id": "1a255b8c388e60c1",
+          "thread_id": "1a255b8c388e60c1",
+          "url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a255b8c388e60c1",
+          "date": "Tue, 8 Dec 2026 12:55:01 +0000 (GMT)",
+          "new_message": false
+        }
+      ]
+    }
+  ],
+  "additional_existing_records": [
+    "mail-1a25e8f1ba45f201",
+    "mail-1a255948f2209d35",
+    "linkedin-4498939253"
+  ],
+  "backlog_message_reads": [
+    {
+      "message_id": "1a249fe7940d757a",
+      "purpose": "Confirmar identidade e destino Catho da ficha VINIL"
+    }
+  ],
+  "assessed_ids": [
+    "linkedin-4500229925",
+    "linkedin-4484276094",
+    "linkedin-4500488724",
+    "linkedin-4498846367",
+    "mail-1a249fe7940d757a",
+    "mail-1a25e8f1ba45f201",
+    "linkedin-4488442328"
+  ],
+  "source_validation_pending_ids": [
+    "linkedin-4498846367",
+    "mail-1a25e8f1ba45f201",
+    "linkedin-4488442328"
+  ],
+  "failed_description_ids": [
+    "linkedin-4497036509"
+  ],
+  "notes": [
+    "Google já havia sido incluída e avaliada por outro chat em 11/12; adicionada somente a origem Gmail.",
+    "Recibos SearchApi/BriteCore corroboram candidaturas já registradas; nenhum envio neste fluxo.",
+    "Navegador interno iab indisponível; sem acesso à sessão autenticada LinkedIn nesta rodada.",
+    "Detalhes de fontes somente indexadas foram separados de abertura atual confirmada.",
+    "Não foram persistidos corpos completos, links de tracking/login, tokens ou avisos de segurança pessoais."
+  ]
+}

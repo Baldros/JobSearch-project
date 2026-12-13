@@ -1,6 +1,6 @@
 # Mapa dos repositórios
 
-Leitura geral: 2026-12-09 (America/Sao_Paulo). **114 repositórios** acessíveis de Baldros. MCP GitHub: páginas 0, 1 e 2 (vazia).
+Leitura geral inicial: 2026-12-09. Inventário revalidado em **2026-12-13** (America/Sao_Paulo): **114 repositórios**, 89 públicos e 25 privados, via MCP GitHub. Páginas 0, 1 e 2: 100, 14 e 0 resultados. [Snapshot atual](evidencias/repositorios-2026-12-13.json); [snapshot anterior preservado](evidencias/repositorios-2026-12-09.json).
 
 Mapa de navegação, sem inventário de capacidades, níveis pessoais ou senioridade. Cada avaliação consulta evidências atuais. README descreve o projeto, não comprova sua implementação.
 
@@ -23,9 +23,35 @@ Prioridades medem utilidade de navegação, nunca domínio pessoal. Evoluem conf
 | MCP, contratos, APIs, cache | mcp-bacen, mcp-sidra, whatsapp-reader, social-media-agent |
 | Backend, streaming e protocolos | Atlas-Desktop-Agent, mobile-app, codex-mobile-app, gate-app |
 | Dados, ETL, SQL e dashboards | monitoring-system, iplanrio-desafio-data-eng, CALIPSO, ProjetoExtensao_PrefeituraPopRua |
-| React, TypeScript e desktop | codex-mobile-app, Ingestion-App, gate-app, Personal-Site-Professional |
+| React web, TypeScript e desktop | monitoring-system (frontend/app/page.tsx + backend/app.py), codex-mobile-app, Ingestion-App, gate-app, Personal-Site-Professional |
 | Áudio, transcrição e vídeo | transcriptor, Video-Translator, Capture-System, editor-app, Music-Transcriptor |
 | PPO, quantização e inferência local | Models, Proximal-Policy-Optimization, Google-TurboQuant-Algorithm, note-llm |
+| R, regressão e inferência (estudos) | Bacharelado-UFRJ → Análise de Regressão - UFRJ/Laboratórios/Laboratório4.ipynb |
+| Testes de contrato / casos extremos | mcp-bacen → tests/client.test.ts; TeamLeader → tests/test_tools.py |
+| Avaliação de recuperação (sem avaliação de geração LLM) | RagSystem → scripts/run_eval.py + eval/python_docs.json |
+
+## Consolidação de 2026-12-13
+
+Sete notas de descobertas incorporadas. Vinte e sete rotas foram verificadas em onze projetos; os demais continuam com a visão geral. Nenhuma mudança de árvore, README, branch padrão ou visibilidade em relação a 09/12. Em codex-mobile-app, o push passou de 07/12 para 10/12, mas a árvore padrão e o README mantiveram os SHAs; não inferir mudança de código a partir do push.
+
+| Pergunta concreta | Ficha / caminho inicial | Limite da rota |
+|---|---|---|
+| Agentes, delegação e falhas | [TeamLeader](repositorios/TeamLeader.md): agent.py, tools.py, tests/test_tools.py | Testes com host falso; não são evals de qualidade LLM. |
+| Memória e estado de conversas | [Summarizer](repositorios/Summarizer.md): agent.py | Fluxo fold/compress; distinguir definição do agente e transporte. |
+| RAG híbrido e PostgreSQL | [RagSystem](repositorios/RagSystem.md): retrieval/hybrid.py, db/connection.py | Não comprova PostGIS, tuning ou cloud. |
+| Métrica de recuperação | [RagSystem](repositorios/RagSystem.md): scripts/run_eval.py, eval/python_docs.json | Executor chama Recall@K, mas calcula fração de consultas com alguma URL esperada; não mede respostas LLM. |
+| PDF, citações e FTS5 | [Rag-Project](repositorios/Rag-Project.md): kb/retrieval/search.py | Consultar recuperação sem reler toda a CLI. |
+| ETL, SQL, API e React web | [monitoring-system](repositorios/monitoring-system.md): ETL/pipeline.py, ETL/analytics.py, backend/app.py, frontend/app/page.tsx | Ficha contém faixas de rotas; SQL/React não demonstram Qlik, Power BI, Excel ou jQuery. |
+| Contratos MCP e casos extremos | [mcp-bacen](repositorios/mcp-bacen.md): src/mcp/tools.ts, src/bacen/client.ts, tests/client.test.ts | Testes estáticos não foram executados. |
+| Execução agendada e qualidade | [Atlas-Desktop-Agent](repositorios/Atlas-Desktop-Agent.md): dispatcher.go e .github/workflows/ci.yml | Configuração CI não prova runs ou deploy; scheduler não resume toda a arquitetura. |
+| Aprovações e workspaces | [codex-mobile-app](repositorios/codex-mobile-app.md): pathPolicy.ts e AppServerBridgeService.ts 200–250 | Allowlist específica; README declara ausência de autenticação HTTP. |
+| Áudio/ASR | [transcriptor](repositorios/transcriptor.md): src/transcriptor/transcriber.py | Automação ASR não comprova transcrição humana. |
+| Qualidade de dados científicos | [CALIPSO](repositorios/CALIPSO.md): processamento_dados.py | README declara código legado adaptado; verificar atribuição dirigida. |
+| R e regressão como estudo | [Bacharelado-UFRJ](repositorios/Bacharelado-UFRJ.md): Laboratórios/Laboratório4.ipynb | P3 → P2 por consulta real na avaliação de dados, não por diploma ou experiência. Caminho .r corrigido na ficha; começar pelo notebook. |
+
+**Prioridades após revisão:** P1:20, P2:53, P3:41. P1 mantido por recorrência de perguntas reais de agentes/RAG, contratos, dados e full stack; CALIPSO permanece P2 sob demanda. A promoção do estudo Bacharelado-UFRJ preserva sua natureza. GoogleAssistant continua vazio (409), com metadados acessíveis.
+
+[Relatório e critérios](../operacao/atualizacoes-mapa/2026-12-13.md), [rotas, SHAs e extensão das leituras](evidencias/rotas-2026-12-13.json). Revalidar evidências atuais a cada oportunidade; não há registro permanente de capacidades, domínio ou senioridade da pessoa.
 
 ## Agentes, MCP, integrações e automação
 
@@ -154,7 +180,7 @@ Prioridades medem utilidade de navegação, nunca domínio pessoal. Evoluem conf
 | [Computer-Vision](repositorios/Computer-Vision.md) | P3 | Estudo / referência / Jupyter Notebook | Estudos de visão computacional, aulas e Visual Transformer. |
 | [Neural-Networks](repositorios/Neural-Networks.md) | P3 | Estudo / referência / Jupyter Notebook | Estudos de redes neurais, PyTorch e TensorFlow. |
 | [book-based-learning](repositorios/book-based-learning.md) | P3 | Estudo / referência / Jupyter Notebook | Implementações, exercícios e notas organizados por livro. |
-| [Bacharelado-UFRJ](repositorios/Bacharelado-UFRJ.md) | P3 | Estudo / referência / Jupyter Notebook | Materiais e códigos da graduação, incluindo regressão e inferência estatística. |
+| [Bacharelado-UFRJ](repositorios/Bacharelado-UFRJ.md) | P2 | Estudo / referência / Jupyter Notebook | Materiais e códigos da graduação, incluindo regressão e inferência estatística. |
 | [Natural-Language-Processing-NLP](repositorios/Natural-Language-Processing-NLP.md) | P3 | Estudo / referência / Jupyter Notebook | Estudos de NLP; raiz com área de modelagem de tópicos. |
 | [deepseek-r1-LocalHost](repositorios/deepseek-r1-LocalHost.md) | P3 | Estudo / referência / Python | Scripts locais de modelos DeepSeek; o README inclui conteúdo de upstream, a verificar contra o código. |
 | [Huggingface-Course-Agent](repositorios/Huggingface-Course-Agent.md) | P3 | Estudo / referência / — | Referência ao curso de agentes Hugging Face; somente README na raiz consultada. |

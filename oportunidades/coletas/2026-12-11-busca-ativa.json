@@ -1,0 +1,170 @@
+{
+  "version": 1,
+  "automation_id": "5fb09260-eb82-4fa6-aeb6-3875e64dc0bf",
+  "started_at": "2026-12-11T12:58:31.478Z",
+  "timezone": "America/Sao_Paulo",
+  "prefer_posted_within_days": 14,
+  "queries": [
+    "\"AI Engineer\" \"Latin America\" \"remote\" \"December\" \"2026\"",
+    "\"LLM\" \"Brazil\" \"remote\" site:jobs.ashbyhq.com",
+    "\"Python\" \"Backend\" \"Brazil\" \"remote\" site:job-boards.greenhouse.io",
+    "\"AI\" \"worldwide\" \"remote\" site:apply.workable.com",
+    "\"AI\" \"Engineer\" \"Latin America\" \"1+\" remote",
+    "\"AI\" \"Engineer\" \"Brazil\" \"2+ years\" remote site:job-boards.greenhouse.io",
+    "\"Python\" \"Engineer\" \"LATAM\" \"3+\" \"Remote\" site:jobs.ashbyhq.com",
+    "\"BEON.tech\" \"AI Engineer\" \"Workable\"",
+    "\"Ruvixx\" \"Jr Solutions Developer\"",
+    "\"AI-Augmented Software Engineer\" Azumo",
+    "\"Azumo\" \"Forward Deployed Engineer\"",
+    "Deel employer of record Brazil site:deel.com",
+    "\"AI-Native Game Dev or Artist\" site:jobs.ashbyhq.com",
+    "\"AI Automation Engineer (Claude Code)\" Applaudo remote Brazil",
+    "\"Azumo\" \"AI Engineer - Generative AI and Agents\" site:apply.workable.com",
+    "\"AI Engineer\" \"BEON.tech\" December 2026",
+    "\"AI Automation Engineer\" \"Applaudo\" \"Claude Code\"",
+    "\"Senior AI Engineer\" \"Somnio\" careers",
+    "\"AI Engineer\" \"BEON.tech\" site:jobs.ashbyhq.com",
+    "\"AI Engineer\" \"BEON.tech\" site:apply.workable.com"
+  ],
+  "query_batches": 6,
+  "coverage_status": "completed_with_documented_source_limits",
+  "counts": {
+    "retained_candidates": 12,
+    "new_records": 12,
+    "conditional_assessments": 7,
+    "pending_primary_validation": 1,
+    "outside_ranking": 4,
+    "primary_pages_available": 8,
+    "official_urls_not_found": 3,
+    "primary_requires_javascript_unverified": 1,
+    "browser_primary_pages_checked": 7,
+    "github_files_read": 9,
+    "github_repositories_read": 6,
+    "index_records_before": 816,
+    "index_records_expected_after": 828
+  },
+  "candidates": [
+    {
+      "id": "breezy-ruvixx-51b217d7eb04",
+      "company": "Ruvixx",
+      "title": "LATAM — Jr Solutions Developer",
+      "url": "https://ruvixx.breezy.hr/p/51b217d7eb04-latam-jr-solutions-developer-argentina-listed-for-platform-purposes",
+      "status": "avaliada; condicional",
+      "priority": "alta para investigação",
+      "observed": "Breezy oficial: descrição e formulário lidos; formulário conferido no navegador em 11/12."
+    },
+    {
+      "id": "workable-azumo-37A90941C3",
+      "company": "Azumo",
+      "title": "AI Engineer — Generative AI and Agents",
+      "url": "https://apply.workable.com/azumo/j/37A90941C3",
+      "status": "avaliada; condicional",
+      "priority": "média",
+      "observed": "Workable oficial: descrição completa, Brasil e botão Apply observados no navegador; a ferramenta web sem JavaScript retornara página vazia."
+    },
+    {
+      "id": "workable-azumo-95E09FC57F",
+      "company": "Azumo",
+      "title": "AI-Augmented Software Engineer",
+      "url": "https://apply.workable.com/azumo/j/95E09FC57F",
+      "status": "avaliada; condicional",
+      "priority": "média-baixa",
+      "observed": "Página Workable oficial e requisitos lidos no navegador; link descoberto na própria vaga de AI Engineer."
+    },
+    {
+      "id": "recruitee-somnio-senior-go-developer",
+      "company": "Somnio Software",
+      "title": "Senior Go Developer",
+      "url": "https://somniosoftware.recruitee.com/o/senior-go-developer?lang=en",
+      "status": "avaliada; condicional",
+      "priority": "média-baixa",
+      "observed": "Recruitee oficial: descrição e formulário acessíveis; o antigo slug senior-ai-engineer-1 redirecionou para esta página específica."
+    },
+    {
+      "id": "greenhouse-enveritas-4006514008",
+      "company": "Enveritas",
+      "title": "Backend Software Engineer — Python/Postgres",
+      "url": "https://job-boards.greenhouse.io/enveritas/jobs/4006514008",
+      "status": "avaliada; condicional",
+      "priority": "baixa até conferir requisitos essenciais",
+      "observed": "Greenhouse oficial: listado no board atual, descrição e formulário específicos acessíveis em 11/12."
+    },
+    {
+      "id": "smartrecruiters-applaudo-744000159937799",
+      "company": "Applaudo Studios",
+      "title": "AI Automation Engineer — Claude Code",
+      "url": "https://jobs.smartrecruiters.com/applaudostudios/744000159937799-ai-automation-engineer-claude-code-",
+      "status": "avaliada; condicional por modalidade",
+      "priority": "baixa até confirmar remoto",
+      "observed": "SmartRecruiters oficial: descrição específica acessível. Agregadores divergem entre remoto, presencial e CLT; o texto primário informa contractor."
+    },
+    {
+      "id": "workable-beon-6H4jRC28Pn1KyccGVvoE2F",
+      "company": "BEON.tech",
+      "title": "AI Engineer",
+      "url": "https://jobs.workable.com/view/6H4jRC28Pn1KyccGVvoE2F/remote-ai-engineer-in-venezuela%2C-bolivarian-republic-of-at-beon.tech",
+      "status": "avaliada; condicional por país",
+      "priority": "baixa até confirmar Brasil",
+      "observed": "Workable Jobs: descrição e Apply now observados no navegador após seguir a fonte do agregador."
+    },
+    {
+      "id": "greenhouse-enveritas-5498672008",
+      "company": "Enveritas",
+      "title": "Junior Data Analyst — Latin America",
+      "url": "https://job-boards.greenhouse.io/enveritas/jobs/5498672008",
+      "status": "fora da busca 100% remota; campo frequente",
+      "priority": "fora do ranking",
+      "observed": "Greenhouse oficial: board, descrição e formulário acessíveis."
+    },
+    {
+      "id": "ashby-truelogic-f19ebab4-9502-482e-8052-c02e6435c564",
+      "company": "Truelogic",
+      "title": "Junior/SemiSenior Back-End Python Engineer",
+      "url": "https://jobs.ashbyhq.com/truelogic/f19ebab4-9502-482e-8052-c02e6435c564",
+      "status": "anúncio não encontrado na fonte",
+      "priority": "fora do ranking",
+      "observed": "Ashby renderizado no navegador em 11/12: Job not found / The job you requested was not found."
+    },
+    {
+      "id": "ashby-scalearmy-c67d3d36-7757-40b6-97ae-725513491a42",
+      "company": "Scale Army Careers",
+      "title": "AI Engineer — Python",
+      "url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/c67d3d36-7757-40b6-97ae-725513491a42",
+      "status": "anúncio não encontrado na fonte",
+      "priority": "fora do ranking",
+      "observed": "Ashby renderizado no navegador em 11/12: Job not found."
+    },
+    {
+      "id": "ashby-optery-d87200e8-2ec1-4bdb-8b17-f64453cb3684",
+      "company": "Optery",
+      "title": "Senior Backend Engineer — LATAM",
+      "url": "https://jobs.ashbyhq.com/optery/d87200e8-2ec1-4bdb-8b17-f64453cb3684",
+      "status": "anúncio não encontrado na fonte",
+      "priority": "fora do ranking",
+      "observed": "Ashby renderizado no navegador em 11/12: Job not found."
+    },
+    {
+      "id": "ashby-fal-753e484e-64ed-498e-85eb-263319827da3",
+      "company": "fal",
+      "title": "AI-Native Game Dev or Artist",
+      "url": "https://jobs.ashbyhq.com/fal-ai/753e484e-64ed-498e-85eb-263319827da3",
+      "status": "pendente; abertura não confirmada",
+      "priority": "sem ranking",
+      "observed": "Texto indexado da fonte Ashby e descoberta em Remotide; abertura direta exigiu JavaScript e não confirmou vaga ativa."
+    }
+  ],
+  "evidence": "oportunidades/evidencias/2026-12-11-busca-ativa.md",
+  "new_navigation": "referencias/descobertas/2026-12-11-busca-ativa.md",
+  "already_submitted_not_repeated": [
+    "linkedin-4493232099",
+    "linkedin-4498939253",
+    "greenhouse-enumerate-4471039009",
+    "linkedin-4297221231"
+  ],
+  "limits": [
+    "Publicações originais não confirmadas; datas de agregadores separadas.",
+    "Sem perfil pessoal de capacidades e sem herança de avaliações anteriores.",
+    "MCP Social Media/LinkedIn indisponível.",
+    "Abertura primária fal não confirmada; BEON Brasil e Applaudo remoto integral pendentes."
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "observed_at": "2026-12-13T13:26:01Z",
+  "automation_id": "cd40ea90-be9c-47da-af53-ff5813eca3a9",
+  "trigger_at": "2026-12-13T13:21:07.845Z",
+  "scope": "repository_navigation_only",
+  "map_read_calls": 25,
+  "map_successful_calls": 24,
+  "unique_map_files": 20,
+  "reused_email_read_files": 8,
+  "unique_combined_files": 27,
+  "failed_route_resolved": {
+    "repository": "Baldros/Bacharelado-UFRJ",
+    "attempted_path": "Teste_Padronização.r",
+    "error_status": 404,
+    "resolved_path": "Análise de Regressão - UFRJ/Teste_Padronização.r"
+  },
+  "notes_incorporated": [
+    "referencias/descobertas/2026-12-09-implantacao.md",
+    "referencias/descobertas/2026-12-10-busca-ativa.md",
+    "referencias/descobertas/2026-12-10-email.md",
+    "referencias/descobertas/2026-12-11-busca-ativa.md",
+    "referencias/descobertas/2026-12-11-email.md",
+    "referencias/descobertas/2026-12-12-email.md",
+    "referencias/descobertas/2026-12-13-email.md"
+  ],
+  "routes": [
+    {
+      "repository": "Baldros/Atlas-Desktop-Agent",
+      "path": "Core-Desktop-Agent/internal/scheduler/dispatcher.go",
+      "sha": "58be2523ba640229822ea360310fadd20b0c5bd5",
+      "requested_lines": "1–200",
+      "source": "mapa13",
+      "description": "Execução de job por broker, eventos, falhas e resumo; começar aqui antes da documentação extensa de scheduler."
+    },
+    {
+      "repository": "Baldros/Atlas-Desktop-Agent",
+      "path": ".github/workflows/ci.yml",
+      "sha": "5d38c1dbc73ca8a24d27e2494dc8098daf202e45",
+      "requested_lines": "1–180",
+      "source": "email13",
+      "description": "Configuração de build/testes Go/UI/Flutter; não prova sucesso dos runs nem deploy contínuo."
+    },
+    {
+      "repository": "Baldros/TeamLeader",
+      "path": "agent.py",
+      "sha": "bbadfd18087cd5c0605f9d5d58c8080e0f50ba62",
+      "requested_lines": "1–170",
+      "source": "mapa13",
+      "description": "Montagem do agente, modelo/ferramentas injetados e middleware; não é uma lista de modelos fixos."
+    },
+    {
+      "repository": "Baldros/TeamLeader",
+      "path": "tools.py",
+      "sha": "33095d667938e6f48fb64efc8fe0a40007a4e9ab",
+      "requested_lines": "1–180",
+      "source": "email13",
+      "description": "Delegação, roster e status estruturado de falha no limite com o host."
+    },
+    {
+      "repository": "Baldros/TeamLeader",
+      "path": "tests/test_tools.py",
+      "sha": "afc7954a6b9137efb9e8f77c6e2186b2aa615941",
+      "requested_lines": "1–180",
+      "source": "mapa13",
+      "description": "Testes com host falso; podem ser pulados sem LangChain. Não equivalem a evals de LLM."
+    },
+    {
+      "repository": "Baldros/TeamLeader",
+      "path": "tests/test_seam.py",
+      "sha": "ab0ad5c378b633d9713e4868d7a446e5b3c0f98e",
+      "requested_lines": null,
+      "source": "arvore13",
+      "description": "Rota indicada pela avaliação de 10/12; existência e SHA reconfirmados na árvore. Conteúdo não relido nesta rodada."
+    },
+    {
+      "repository": "Baldros/Summarizer",
+      "path": "agent.py",
+      "sha": "0f4f83daafa22cb87a743c960c56f8c5bcea541b",
+      "requested_lines": "1–180",
+      "source": "mapa13",
+      "description": "Estado e fluxo LangGraph de fold/compress para resumo limitado; ler esta entrada para memória de conversas."
+    },
+    {
+      "repository": "Baldros/RagSystem",
+      "path": "src/rag_project/retrieval/hybrid.py",
+      "sha": "d62e172c3ae64222e6d19f1153ab2d8e35b333e2",
+      "requested_lines": "1–160",
+      "source": "email13",
+      "description": "Lexical + vetorial + RRF e trace de recuperação."
+    },
+    {
+      "repository": "Baldros/RagSystem",
+      "path": "src/rag_project/db/connection.py",
+      "sha": "baf8a6e8ca5a26beb22ab0e3d831c11d7faacd4f",
+      "requested_lines": "1–150",
+      "source": "email13",
+      "description": "psycopg/PostgreSQL e registro pgvector; não prova PostGIS, tuning ou operação cloud."
+    },
+    {
+      "repository": "Baldros/RagSystem",
+      "path": "scripts/run_eval.py",
+      "sha": "f2b0c9926f719970a4ef539f943cc70c5be35815",
+      "requested_lines": "1–220",
+      "source": "mapa13",
+      "description": "Executor rotulado Recall@K; calcula fração de consultas com ao menos uma URL esperada recuperada. Não avalia geração de LLM."
+    },
+    {
+      "repository": "Baldros/RagSystem",
+      "path": "eval/python_docs.json",
+      "sha": "ab4140bf0d8f4898e18131997cf9ebb72a280875",
+      "requested_lines": "1–160",
+      "source": "mapa13",
+      "description": "Fixture de três consultas e URLs esperadas; não constitui suíte geral de qualidade de LLM."
+    },
+    {
+      "repository": "Baldros/Rag-Project",
+      "path": "kb/retrieval/search.py",
+      "sha": "49b299c464787b533b3cf5603c12d4bd5f751aef",
+      "requested_lines": "1–200",
+      "source": "mapa13",
+      "description": "Citações por página, SQLite FTS5/BM25, canal vetorial e RRF; começar por esta rota para recuperação de PDFs."
+    },
+    {
+      "repository": "Baldros/monitoring-system",
+      "path": "ETL/pipeline.py",
+      "sha": "c2c60156dd157539a4b75b45caa3b2aecd591b06",
+      "requested_lines": "1–150",
+      "source": "mapa13",
+      "description": "Orquestração do ETL mensal e seleção/validação de pacotes; não executar para inspecionar."
+    },
+    {
+      "repository": "Baldros/monitoring-system",
+      "path": "ETL/analytics.py",
+      "sha": "94795231ecf2482e1749a9f327f249e83cc95aa9",
+      "requested_lines": "1–180",
+      "source": "mapa13",
+      "description": "Materialização de agregações SQL por níveis geográficos/dimensões."
+    },
+    {
+      "repository": "Baldros/monitoring-system",
+      "path": "backend/app.py",
+      "sha": "d0538a478237b66f7554a517c915028cff10e661",
+      "requested_lines": "300–330; 470–505; 610–640; 760–825",
+      "source": "mapa13",
+      "description": "Rotas health, busca de empresas, dashboard estatístico, localizações e detalhes; acesso DuckDB em 1–160 relido pelo e-mail13."
+    },
+    {
+      "repository": "Baldros/monitoring-system",
+      "path": "frontend/app/page.tsx",
+      "sha": "ae36dd83c5d56c8328c962531096a823580471a4",
+      "requested_lines": "250–350",
+      "source": "email13",
+      "description": "UI web React/TS: fetch, AbortController, paginação e falhas; não confundir com React Native ou jQuery."
+    },
+    {
+      "repository": "Baldros/mcp-bacen",
+      "path": "src/mcp/tools.ts",
+      "sha": "3c49ff11279f79066ec6ac8339bc1c0c05f64b1b",
+      "requested_lines": "1–170",
+      "source": "mapa13",
+      "description": "Schemas/handlers e contratos de ferramentas MCP, além do README."
+    },
+    {
+      "repository": "Baldros/mcp-bacen",
+      "path": "src/bacen/client.ts",
+      "sha": "63fffe6806f19b911b6008f62811dc98bb3f48d8",
+      "requested_lines": "1–160",
+      "source": "email13",
+      "description": "Cliente HTTP, limites, validação, cache e paginação."
+    },
+    {
+      "repository": "Baldros/mcp-bacen",
+      "path": "tests/client.test.ts",
+      "sha": "d71695dab5e1a723d11a2fb1089366d29570192a",
+      "requested_lines": "1–160",
+      "source": "email13",
+      "description": "Testes de overflow, cache, páginas e contratos MCP; úteis para casos extremos de revisão de código, sem execução."
+    },
+    {
+      "repository": "Baldros/transcriptor",
+      "path": "src/transcriptor/transcriber.py",
+      "sha": "4ecdd3d24ffac1be9b089835ce1300eb6d5b3df6",
+      "requested_lines": "1–160",
+      "source": "mapa13",
+      "description": "ASR Hugging Face/Whisper, segmentos e gestão de recursos; não comprova escuta, digitação ou anotação humana."
+    },
+    {
+      "repository": "Baldros/codex-mobile-app",
+      "path": "README.md",
+      "sha": "533f7a1c23a0e9745f6a2e04ea495bd459e9c2d6",
+      "requested_lines": "1–165",
+      "source": "mapa13",
+      "description": "Premissas de bridge local, WireGuard e fronteira de confiança; declara ausência de autenticação HTTP. Leitura operacional, sem executar comandos."
+    },
+    {
+      "repository": "Baldros/codex-mobile-app",
+      "path": "backend/src/pathPolicy.ts",
+      "sha": "dbc64ddcba784d4ff49865a98c066584bad7ee73",
+      "requested_lines": "1–180",
+      "source": "mapa13",
+      "description": "Allowlist de workspaces por resolução de caminhos; escopo específico, não auditoria empresarial de segurança."
+    },
+    {
+      "repository": "Baldros/codex-mobile-app",
+      "path": "backend/src/appServer/AppServerBridgeService.ts",
+      "sha": "5d7b100f1dcdf61025c686afb3e3d9dea54f86ed",
+      "requested_lines": "200–250",
+      "source": "mapa13",
+      "description": "Validação de workspace, fila, aprovações pendentes, cancelamento e início de turnos."
+    },
+    {
+      "repository": "Baldros/CALIPSO",
+      "path": "processamento_dados.py",
+      "sha": "7137b5665b5522c135df208a748648f0b4de19f1",
+      "requested_lines": "1–130",
+      "source": "mapa13",
+      "description": "NumPy/pandas/HDF, máscara de qualidade, cortes espaciais e dados faltantes."
+    },
+    {
+      "repository": "Baldros/CALIPSO",
+      "path": "README.md",
+      "sha": "10457f45bded89116fcbf3ec86741ca263456b3b",
+      "requested_lines": "1–120",
+      "source": "mapa13",
+      "description": "Declara adaptações de código legado e atribuição; verificar trechos/commits antes de associar contribuições individuais."
+    },
+    {
+      "repository": "Baldros/Bacharelado-UFRJ",
+      "path": "Análise de Regressão - UFRJ/Laboratórios/Laboratório4.ipynb",
+      "sha": "c086dbe6af7ba31e918eda902e329c40fd066a30",
+      "requested_lines": null,
+      "source": "mapa13",
+      "description": "Notebook completo (22 células), kernel R; células lm, summary e anova. Estudo, sem execução ou inferência de diploma/experiência."
+    },
+    {
+      "repository": "Baldros/Bacharelado-UFRJ",
+      "path": "Análise de Regressão - UFRJ/Teste_Padronização.r",
+      "sha": "bd55e3f524f29ec4d420ddaacd7cf430aba03583",
+      "requested_lines": "1–160",
+      "source": "mapa13",
+      "description": "Contém delimitadores de string triplos no arquivo .r, incompatíveis com script R direto; não presumir execução pelo sufixo. Para R, começar pelo notebook."
+    }
+  ],
+  "limits": [
+    "Tree SHA is not a commit SHA; no branch head commit was inferred.",
+    "Current tree blob SHAs validate reused reads from email2026-12-13; they were not passed off as fresh map reads.",
+    "No tests, project code, models or services executed; no repository changes.",
+    "Snapshots store prior recursive/root scope; Bacharelado-UFRJ now has recursive entries for its promoted navigation priority.",
+    "GoogleAssistant returned known empty-tree409; metadata accessible, not an authentication failure.",
+    "RagSystem recall_at_k is per-query any-match hit fraction, not general LLM evaluation; no result score was produced.",
+    "No individual authorship, years of experience, mastery, seniority or fixed profile inferred."
+  ]
+}

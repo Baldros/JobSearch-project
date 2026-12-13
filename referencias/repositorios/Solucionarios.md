@@ -32,3 +32,8 @@ Resoluções autorais de exercícios matemáticos, organizadas como vault de est
 Esta ficha descreve o repositório, não as capacidades de André. Os caminhos foram observados na árvore; listá-los não significa auditar seus conteúdos. A leitura inicial é de navegação, não revisão integral do código. Revalidar implementação, atribuição e testes para cada oportunidade. Curso, fork, intenção documentada e código gerado não comprovam automaticamente experiência profissional.
 
 Registrar novas rotas em `referencias/descobertas/` com requisito, caminho e fonte, sem avaliação permanente da pessoa. A atualização semanal incorpora essas descobertas e ajusta a prioridade com motivo e data.
+## Revalidação do inventário — 2026-12-13
+
+Metadados e branch padrão `main` reconfirmados pelo MCP GitHub; público. Árvore `2a060ebc5ebc502e1e2da738ed208fdac91e6383` reconfirmada (SHA de árvore, não de commit); sem mudança em relação ao snapshot de09/12. Blob do README `062f3498c0626bb5b5d4c30051b2b8db0c73ff01` reconfirmado pela árvore.
+
+Último push informado: `2026-11-29T22:37:57Z`. Metadado de push sem alteração frente à referência anterior. A releitura desta rodada foi de inventário; o corpo inteiro dos arquivos não foi relido por isso. [Snapshot](../evidencias/repositorios-2026-12-13.json).

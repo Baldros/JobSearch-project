@@ -20,3 +20,7 @@ Condições declaradas na mensagem, sem validação de abertura atual; descriç�
 ## Situação após coleta de 2026-12-10
 
 Pendente de leitura integral do anúncio e pareamento de evidências atuais. Nenhuma nota de capacidade ou ranking técnico foi atribuída a partir do título. Retomar pelo backlog de avaliações, preservando eventuais candidatos a duplicata entre fontes.
+## Identidade confirmada — 2026-12-12
+
+Thread relida pelo MCP Gmail; destino aponta ao **Catho 38954606**. Mesma vaga da [ficha canônica mail-1a23d4a3b3ce21bb](mail-1a23d4a3b3ce21bb.md), não apenas título semelhante. Preservar esta ficha como alias/histórico e acompanhar somente pela canônica, cuja descrição/abertura ainda não foi recuperada. Retirada a duplicação na fila de avaliação.
+

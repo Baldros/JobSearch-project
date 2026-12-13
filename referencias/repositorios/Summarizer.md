@@ -54,3 +54,18 @@ Agente de compactação de histórico do Atlas, com pipeline LangGraph e saída 
 Esta ficha descreve o repositório, não as capacidades de André. Os caminhos foram observados na árvore; listá-los não significa auditar seus conteúdos. A leitura inicial é de navegação, não revisão integral do código. Revalidar implementação, atribuição e testes para cada oportunidade. Curso, fork, intenção documentada e código gerado não comprovam automaticamente experiência profissional.
 
 Registrar novas rotas em `referencias/descobertas/` com requisito, caminho e fonte, sem avaliação permanente da pessoa. A atualização semanal incorpora essas descobertas e ajusta a prioridade com motivo e data.
+## Revalidação do inventário — 2026-12-13
+
+Metadados e branch padrão `main` reconfirmados pelo MCP GitHub; privado. Árvore `30e91dd739cc66c9a1bdd46f1e36485766ef44db` reconfirmada (SHA de árvore, não de commit); sem mudança em relação ao snapshot de09/12. Blob do README `ba3f86b8e9cd23242b7e894043e6ca2781742793` reconfirmado pela árvore.
+
+Último push informado: `2026-09-09T10:47:00Z`. Metadado de push sem alteração frente à referência anterior. A releitura desta rodada foi de inventário; o corpo inteiro dos arquivos não foi relido por isso. [Snapshot](../evidencias/repositorios-2026-12-13.json).
+
+### Rotas consolidadas das oportunidades
+
+| Caminho | Leitura dirigida / alcance | Por que abrir / limite |
+|---|---|---|
+| [agent.py](https://github.com/Baldros/Summarizer/blob/main/agent.py) | 1–180; leitura mapa13 | Estado e fluxo LangGraph de fold/compress para resumo limitado; ler esta entrada para memória de conversas. |
+
+Presente em 1 das sete notas incorporadas (contagem de notas, não de vagas nem pessoas). Prioridade de navegação P1 mantida pela pertinência das rotas aos requisitos observados, sem nota pessoal de capacidade.
+
+[Rotas e SHAs por arquivo](../evidencias/rotas-2026-12-13.json). Testes e código não executados; autoria, produção e experiência continuam questões de cada oportunidade.
