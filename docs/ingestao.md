@@ -2,7 +2,8 @@
 
 A ingestão é manutenção explícita. A CLI `python -m jobsearch` permanece CRUD;
 `python -m jobsearch.legacy` prepara ou carrega entradas, sem coletar fontes novas.
-Os schedulers existentes continuam escrevendo no legado até sua reescrita.
+Os schedulers de e-mail e busca ativa gravam novas rodadas pelo CRUD, seguindo
+`fluxos/registro-relatorios.md`; esta manutenção atende apenas a assimilação do legado.
 
 ## Preparação do legado conhecido
 

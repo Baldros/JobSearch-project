@@ -17,3 +17,20 @@ Acesse **Scheduled / Agendados** neste dispositivo para gerenciar os três agend
 Não é necessário um serviço ou script de scheduler próprio. As rotinas locais requerem computador ligado, aplicativo aberto, projeto acessível e conexões disponíveis. Se uma conexão faltar, os fluxos devem registrar coleta incompleta sem avançar indevidamente o checkpoint.
 
 A coleta integral inicial dos e-mails e a primeira busca diversificada serão realizadas pelos agendamentos; os testes da implantação foram amostrais.
+
+## Adaptação do armazenamento — 14/12/2026
+
+Os prompts de e-mail e busca ativa foram adaptados para gravar novas rodadas pela
+CLI CRUD em `E:\Bancos\JobSearch\jobsearch.sqlite3`, seguindo
+`fluxos/registro-relatorios.md`. Identificadores, horários, estado ACTIVE e chat
+de destino são preservados. Não há novos agendamentos.
+
+O scheduler GitHub e `fluxos/repositorios.md` permanecem intactos. Notas para o mapa
+continuam em `referencias/descobertas/`. Checkpoints de busca continuam nos JSONs
+existentes e não foram avançados durante esta adaptação. Novas execuções apontam
+para `last_database_report` após leitura de confirmação pela CLI.
+
+O exemplo completo de lote foi validado via CLI numa base temporária, inclusive
+retry idempotente e consulta da cobertura. Isso valida o caminho de gravação;
+a primeira execução automática com coleta real permanece por confirmar.
+O acervo legado e os PDFs continuam preservados; não houve descarte.

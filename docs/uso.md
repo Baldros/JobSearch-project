@@ -1,5 +1,8 @@
 # Operação da base de relatórios
 
+A mesma CLI também opera a expansão de [sites, candidaturas e propostas](candidaturas.md).
+O guia abaixo conserva o contrato comum de CRUD e manutenção.
+
 Base operacional: `E:\Bancos\JobSearch\jobsearch.sqlite3`. Python 3.13, biblioteca
 padrão, sem servidor ou dependências de terceiros. O ambiente `.venv` já está pronto.
 Para recriá-lo nesta máquina, use o executável real do Python 3.13 ou `py -V:3.13`

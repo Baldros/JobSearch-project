@@ -1,5 +1,9 @@
 # Schema físico — fase 1
 
+A expansão acrescenta oito tabelas e uma FK de site na oportunidade. Consulte
+[modelo de candidaturas](modelo-candidaturas.md); esta listagem registra o recorte
+original de relatórios, que permanece preservado.
+
 27 tabelas de domínio e duas tabelas técnicas. Migrações numeradas em `migrations/` são a definição executável: colunas STRICT, CHECKs, FKs, índices UNIQUE e triggers. O [modelo lógico e seus diagramas](../planejamento/modelo-logico.md) explicam as relações.
 
 ## Convenções
