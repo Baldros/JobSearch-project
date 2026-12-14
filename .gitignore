@@ -17,3 +17,12 @@ __pycache__/
 .DS_Store
 Thumbs.db
 Desktop.ini
+
+# Local database configuration and data (the operational base lives in E:\Bancos)
+/jobsearch.local.toml
+*.sqlite3
+*.sqlite3-*
+*.sqlite
+*.db
+/backups/
+/importacoes/
