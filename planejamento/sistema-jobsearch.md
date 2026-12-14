@@ -458,14 +458,14 @@ O sistema de armazenamento pode ser preparado e validado antes dessa troca. Exem
 
 A [pesquisa do acervo](pesquisa-acervo.md) documenta as relações e divergências encontradas. As contagens antigas são referência da inspeção e deverão ser atualizadas no inventário final.
 
-A proposta lógica está em revisão. Nenhum banco, schema SQL, CLI, importador ou migração de dados foi implementado.
+As etapas 1 a 6 foram implementadas em 14/12/2026: schema SQL, CLI CRUD, ingestão incremental e base operacional em `E:\Bancos\JobSearch\jobsearch.sqlite3`. A [validação da entrega](../docs/validacao-fase1.md) registra o acervo, os testes e as limitações de estruturação do legado. A etapa 7 continua pendente da integração dos schedulers.
 
 ## Revisão final
 
-Não há questões funcionais pendentes para detalhar a fase 1. O plano, o modelo lógico e o contrato de implementação estão apresentados para revisão do usuário; ajustes solicitados serão incorporados antes da execução.
+O plano e o modelo lógico permanecem como referência da implementação autorizada. O [guia de uso](../docs/uso.md) e o [contrato de ingestão](../docs/ingestao.md) descrevem as interfaces entregues.
 
 O contrato proposto do CRUD restringe exclusão a registros sem dependentes, permite arquivamento e usa novas versões para preservar revisões/avaliações históricas. A CLI de dados continua fazendo somente CRUD; migrações de schema, backup e importação são manutenção separada.
 
 Dados legados ambíguos serão registrados como divergências, com os valores e suas origens. A importação não depende de decidir antecipadamente qual declaração vence; consultas precisam mostrar a pendência quando ela afetar o resultado. Essa é uma regra da proposta de migração, não autorização para resolver conflitos por suposição.
 
-A implementação depende de um pedido explícito do usuário. Até aqui foram editados somente os documentos e diagramas do planejamento.
+O usuário aprovou explicitamente a implementação da fase 1 em 14/12/2026, com ingestão incremental sem duplicações, banco em E:\Bancos e preservação dos PDFs e schedulers. A execução segue as etapas 1 a 6; transição e descarte continuam condicionados à integração posterior.

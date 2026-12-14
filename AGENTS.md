@@ -9,5 +9,8 @@ Leia OPERACAO.md e o fluxo correspondente em fluxos/ antes de uma execução age
 - E-mail: avaliar todas as áreas e modalidades. Busca ativa: IA e software, internacional, 100% remoto do Brasil, sem piso salarial inicial.
 - Use oportunidades/historico.md e as fichas para evitar repetições e preservar reavaliações.
 - Escreva apenas neste projeto. Não modificar os repositórios analisados nem fazer commit, push ou publicar registros.
+- Exceção autorizada para o armazenamento da fase 1: banco, backups, homologação e entradas normalizadas em `E:\Bancos\JobSearch\`. Código e instruções permanecem neste projeto. Leia `docs/uso.md` e `docs/ingestao.md` antes de operar a base.
+- A CLI `python -m jobsearch` faz somente CRUD. Identidades confirmadas e versões históricas evitam duplicações; não fundir por semelhança de título. Não gravar PDFs, currículos, inventário de conhecimentos ou eventos de seleção nesta base da fase 1.
+- Os schedulers e controles existentes ainda não foram migrados. Até a reescrita explícita pelo usuário, preserve seus arquivos e os registros legados; não descarte fontes nem altere checkpoints para concluir uma importação.
 - Descobertas de navegação vão para referencias/descobertas/ em notas próprias. Só o fluxo de atualização consolida o mapa compartilhado.
 - Siga o protocolo global Forja se for realmente necessário criar um script suplementar. Os fluxos atuais usam ferramentas existentes e não exigem scripts.

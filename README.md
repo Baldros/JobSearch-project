@@ -2,6 +2,21 @@
 
 Projeto para acompanhar oportunidades recebidas por e-mail e buscar vagas internacionais 100% remotas a partir do Brasil.
 
+O armazenamento da fase 1 usa SQLite em `E:\Bancos\JobSearch\jobsearch.sqlite3`.
+Código, migrações e testes ficam neste projeto. A CLI compartilhada faz somente CRUD.
+Consulte o [guia de uso](docs/uso.md), o [contrato de ingestão](docs/ingestao.md),
+o [schema físico](docs/schema.md) e a [validação da entrega](docs/validacao-fase1.md).
+O [modelo lógico com diagramas](planejamento/modelo-logico.md) continua disponível.
+
+```powershell
+.\.venv\Scripts\python.exe -m jobsearch --json list relatorio
+.\.venv\Scripts\python.exe -m jobsearch --json list v_cobertura_novas
+```
+
+Os schedulers e seus controles continuam usando os fluxos existentes até a reescrita
+pelo usuário. Os arquivos legados permanecem preservados para essa transição.
+PDFs, currículos e o inventário de conhecimentos estão fora da ingestão atual.
+
 - [Mapa dos repositórios](referencias/repositorios.md): navegação para encontrar os projetos e arquivos relevantes, com profundidade adaptativa.
 - [Histórico de oportunidades](oportunidades/historico.md): índice compartilhado, fontes e avaliações datadas.
 - [Operação](OPERACAO.md): critérios comuns e regras de registro.

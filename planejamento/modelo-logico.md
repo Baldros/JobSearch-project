@@ -2,6 +2,8 @@
 
 Proposta revisada em 14/12/2026 para o [plano do JobSearch](sistema-jobsearch.md). O objetivo desta fase é armazenar os relatórios e os dados que permitem analisar a busca. O desenho amplo anterior foi substituído pelo recorte abaixo.
 
+Implementação da fase 1 entregue em 14/12/2026. As 27 tabelas estão nas migrações SQL; o [schema físico](../docs/schema.md) detalha as colunas e a [validação](../docs/validacao-fase1.md) registra o resultado da carga.
+
 ## Escopo e leitura dos diagramas
 
 O modelo possui **27 tabelas em quatro vistas**. A CLI fará somente CRUD; a coleta, a análise e os fluxos permanecem no Codex. A base SQLite ficará em `E:\Bancos`, separada do código versionado.

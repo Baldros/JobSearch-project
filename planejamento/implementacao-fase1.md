@@ -1,6 +1,6 @@
 # Implementação da fase 1 — relatórios do JobSearch
 
-Detalhamento proposto para o [plano principal](sistema-jobsearch.md), com o [modelo lógico](modelo-logico.md) como referência. Esta etapa continua sendo planejamento; os comandos e caminhos abaixo descrevem entregas futuras.
+Detalhamento do [plano principal](sistema-jobsearch.md), com o [modelo lógico](modelo-logico.md) como referência. As etapas 1–6 foram implementadas em 14/12/2026; consulte a [validação da entrega](../docs/validacao-fase1.md) e o [guia de uso](../docs/uso.md). As especificações abaixo preservam os critérios de aceitação. A etapa 7 permanece condicionada à reescrita dos schedulers pelo usuário.
 
 ## Resultado esperado
 
@@ -286,4 +286,4 @@ A entrega de armazenamento é concluída pelas etapas 1 a 6. A etapa 7 será exe
 
 O recorte funcional está definido. Este detalhamento, o contrato de CRUD e a política de preservação histórica são propostas para a revisão final do usuário. Não há necessidade de decidir antecipadamente todos os valores conflitantes do legado.
 
-A implementação começa somente após o usuário solicitar sua execução.
+A implementação foi autorizada e executada em 14/12/2026. O banco operacional, a homologação, as entradas normalizadas e o backup restaurado estão em `E:\Bancos\JobSearch\`. Arquivos legados permanecem preservados para a transição.
