@@ -8,6 +8,7 @@ from typing import Any
 
 from jobsearch.core import Conflict, IntegrityError, InvalidInput, NotFound, canonical, digest, dumps, identifier, now
 from jobsearch.db.connection import transaction
+from jobsearch.applications import rules as application_rules
 
 TABLES = frozenset('rodada resumo_rodada relatorio item_relatorio fonte observacao_fonte oportunidade identificador_oportunidade ocorrencia_oportunidade revisao_anuncio restricao_geografica remuneracao grupo_requisito requisito tema requisito_tema avaliacao resultado_requisito evidencia avaliacao_evidencia resultado_evidencia sugestao_melhoria relatorio_sugestao lote_importacao item_importacao divergencia_importacao declaracao_divergente'.split())
 VIEWS = frozenset('v_relatorio_participantes v_cobertura_novas v_requisitos_relatorio v_frequencia_requisitos v_resultados_requisitos v_sugestoes_relatorio v_condicoes_relatorio'.split())
@@ -40,6 +41,11 @@ HASH_IGNORE = {
 }
 REUSE_METADATA = {'item_importacao': {'lote_id','caminho_original'},
                   'divergencia_importacao': {'lote_id'}}
+
+TABLES = TABLES | application_rules.TABLES
+VIEWS = VIEWS | application_rules.VIEWS
+NATURAL.update(application_rules.NATURAL)
+VERSION_GROUP['proposta'] = ('candidatura_id','chave_proposta')
 
 
 class Store:
@@ -99,7 +105,7 @@ class Store:
     def _prepare(self, entity: str, incoming: dict[str, Any]) -> dict[str, Any]:
         if not isinstance(incoming, dict):
             raise InvalidInput("data deve ser um objeto JSON.")
-        data = canonical(incoming)
+        data = application_rules.prepare(entity,canonical(incoming))
         content = data.pop('_conteudo', None)
         columns = {r['name']: r for r in self.spec(entity, write=True)}
         if not set(data) <= columns.keys():
@@ -167,9 +173,11 @@ class Store:
                 return {'action':'reused', 'row':existing}
         if entity in VERSION_GROUP and 'versao' not in data:
             group = VERSION_GROUP[entity]
-            if group not in data:
-                raise InvalidInput(f"Campo obrigatório: {group}")
-            data['versao'] = self.con.execute(f'SELECT coalesce(max(versao),0)+1 FROM "{entity}" WHERE "{group}"=?', (data[group],)).fetchone()[0]
+            groups=(group,) if isinstance(group,str) else group
+            if any(g not in data for g in groups):
+                raise InvalidInput(f"Campos obrigatórios: {groups}")
+            clause,values=self.where(entity,{g:data[g] for g in groups})
+            data['versao'] = self.con.execute(f'SELECT coalesce(max(versao),0)+1 FROM "{entity}" WHERE {clause}', values).fetchone()[0]
         names = list(data)
         statement = (f'INSERT INTO "{entity}" ({",".join(names)}) VALUES ({",".join("?" for _ in names)})'
                      if names else f'INSERT INTO "{entity}" DEFAULT VALUES')
@@ -190,7 +198,7 @@ class Store:
         if not incoming:
             return {'action':'unchanged','row':row}
         # Hashes of snapshots are never silently changed in place.
-        data = canonical(incoming)
+        data = application_rules.prepare(entity,canonical(incoming))
         columns = {r['name'] for r in self.spec(entity)}
         if not set(data) <= columns:
             raise InvalidInput("Campo desconhecido na atualização.")
@@ -211,6 +219,10 @@ class Store:
         return {'action':'updated','row':self.get(entity,key)}
 
     def validate(self) -> None:
+        if self.con.execute('SELECT 1 FROM candidatura c JOIN evento_candidatura r ON r.retifica_evento_id=c.evento_atual_id WHERE r.consolidado=1 LIMIT 1').fetchone():
+            raise IntegrityError('Retificação do estado atual exige adotar um estado consistente no mesmo lote.')
+        if self.con.execute("SELECT 1 FROM observacao_candidatura o WHERE o.situacao_associacao='resolvido' AND NOT EXISTS(SELECT 1 FROM evento_observacao v WHERE v.observacao_id=o.id) LIMIT 1").fetchone():
+            raise IntegrityError('Observação resolvida exige vínculo com evento.')
         if self.con.execute('SELECT 1 FROM oportunidade o WHERE NOT EXISTS(SELECT 1 FROM identificador_oportunidade i WHERE i.oportunidade_id=o.id) LIMIT 1').fetchone():
             raise IntegrityError("Oportunidade sem identificador estável; a transação foi desfeita.")
         if self.con.execute('SELECT 1 FROM grupo_requisito g JOIN revisao_anuncio r ON r.id=g.revisao_id WHERE r.consolidado=1 AND NOT EXISTS(SELECT 1 FROM requisito q WHERE q.grupo_id=g.id) LIMIT 1').fetchone():

@@ -45,7 +45,7 @@ def error(exc: Exception) -> int:
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser=argparse.ArgumentParser(description='CRUD local dos relatórios JobSearch. Não coleta nem avalia fontes.')
+    parser=argparse.ArgumentParser(description='CRUD local de relatórios, sites e candidaturas JobSearch. Não coleta nem envia candidaturas.')
     parser.add_argument('--db',help='Caminho absoluto de uma base já inicializada')
     parser.add_argument('--json',action='store_true',help='Saída JSON compacta para programas')
     sub=parser.add_subparsers(dest='command',required=True)
