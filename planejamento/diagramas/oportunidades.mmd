@@ -1,0 +1,87 @@
+erDiagram
+    direction LR
+    OPORTUNIDADE {
+        int id PK
+        text criada_em
+        text arquivada_em
+        int canonica_id FK
+    }
+    IDENTIFICADOR_OPORTUNIDADE {
+        int id PK
+        int oportunidade_id FK
+        text provedor___escopo
+        text valor
+        text confirmado_em
+    }
+    RELACAO_DUPLICIDADE {
+        int id PK
+        int oportunidade_a_id FK
+        int oportunidade_b_id FK
+        int observacao_fonte_id FK
+        text estado___motivo
+        text decidida_em
+    }
+    REVISAO_ANUNCIO {
+        int id PK
+        int oportunidade_id FK
+        int observacao_principal_id FK
+        text observada_em
+        text titulo___empresa_declarada
+        text modalidade___vinculo
+        text jornada___sobreposicao_fuso
+        text publicada_em___prazo
+        text situacao_anuncio___resumo
+    }
+    REVISAO_FONTE {
+        int revisao_id PK, FK
+        int observacao_fonte_id PK, FK
+        text papel
+    }
+    RESTRICAO_GEOGRAFICA {
+        int id PK
+        int revisao_id FK
+        int observacao_fonte_id FK
+        text regra___abrangencia
+        text pais_iso
+        text regiao___local_declarado
+        text texto_fonte
+    }
+    REMUNERACAO {
+        int id PK
+        int revisao_id FK
+        int observacao_fonte_id FK
+        text moeda___periodicidade
+        text valor_minimo___maximo
+        text natureza___texto_fonte
+    }
+    GRUPO_REQUISITO {
+        int id PK
+        int revisao_id FK
+        text ordem___operador
+        text importancia
+    }
+    REQUISITO {
+        int id PK
+        int grupo_id FK
+        int observacao_fonte_id FK
+        text ordem___categoria
+        text enunciado
+    }
+    OBSERVACAO_FONTE {
+        int id PK
+    }
+    OPORTUNIDADE ||..o{ IDENTIFICADOR_OPORTUNIDADE : "identificada"
+    OPORTUNIDADE ||..o{ RELACAO_DUPLICIDADE : "compara A/B"
+    OPORTUNIDADE ||..o{ REVISAO_ANUNCIO : "versionada"
+    REVISAO_ANUNCIO ||--|{ REVISAO_FONTE : "sustentada"
+    OBSERVACAO_FONTE ||--o{ REVISAO_FONTE : "documenta"
+    REVISAO_ANUNCIO ||..o{ RESTRICAO_GEOGRAFICA : "restringe"
+    REVISAO_ANUNCIO ||..o{ REMUNERACAO : "declara"
+    REVISAO_ANUNCIO ||..o{ GRUPO_REQUISITO : "exige"
+    GRUPO_REQUISITO ||..|{ REQUISITO : "agrupa"
+    OPORTUNIDADE |o..o{ OPORTUNIDADE : "canônica"
+    OBSERVACAO_FONTE ||..o{ RELACAO_DUPLICIDADE : "fundamenta"
+    OBSERVACAO_FONTE ||..o{ REMUNERACAO : "declara"
+    OBSERVACAO_FONTE ||..o{ REVISAO_ANUNCIO : "declara principal"
+    OBSERVACAO_FONTE ||..o{ RESTRICAO_GEOGRAFICA : "declara"
+    OBSERVACAO_FONTE ||..o{ REQUISITO : "declara"

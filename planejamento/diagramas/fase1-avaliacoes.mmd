@@ -1,0 +1,87 @@
+erDiagram
+    direction LR
+    AVALIACAO {
+        int id PK
+        text chave_avaliacao___versao
+        text hash_conteudo
+        int oportunidade_id FK
+        int revisao_id FK
+        int rodada_id____avaliada_em FK
+        text estado___elegibilidade
+        text prioridade___confianca
+        text justificativa___proximo_passo
+    }
+    RESULTADO_REQUISITO {
+        int id PK
+        int avaliacao_id FK
+        int requisito_id FK
+        text conclusao___fundamentacao
+        text lacuna_ou_desconhecido
+    }
+    EVIDENCIA {
+        int id PK
+        int observacao_fonte_id FK
+        text tipo___descricao_observada
+        text trecho_relevante___limites
+        text arquivo_citado___sha_tipo___sha
+        text intervalo_linhas
+        text hash_conteudo
+    }
+    AVALIACAO_EVIDENCIA {
+        int avaliacao_id PK, FK
+        int evidencia_id PK, FK
+        text papel___justificativa
+    }
+    RESULTADO_EVIDENCIA {
+        int resultado_id PK, FK
+        int evidencia_id PK, FK
+        text papel___justificativa
+    }
+    SUGESTAO_MELHORIA {
+        int id PK
+        text chave_sugestao___versao
+        int rodada_id FK
+        int avaliacao_id FK
+        int resultado_requisito_id FK
+        int tema_id FK
+        text tipo___acao_sugerida
+        text motivo___prioridade
+        text hash_conteudo
+    }
+    RELATORIO_SUGESTAO {
+        int relatorio_id PK, FK
+        int sugestao_id PK, FK
+        text ordem___contexto_apresentacao
+    }
+    REQUISITO {
+        int id PK
+    }
+    OBSERVACAO_FONTE {
+        int id PK
+    }
+    TEMA {
+        int id PK
+    }
+    RODADA {
+        int id PK
+    }
+    RELATORIO {
+        int id PK
+    }
+    RODADA ||..o{ RELATORIO : "origina"
+    RODADA ||..o{ OBSERVACAO_FONTE : "contextualiza"
+    OBSERVACAO_FONTE ||..o{ REQUISITO : "origem"
+    RODADA ||..o{ AVALIACAO : "registra"
+    AVALIACAO ||..o{ RESULTADO_REQUISITO : "detalha"
+    REQUISITO ||..o{ RESULTADO_REQUISITO : "avaliado"
+    OBSERVACAO_FONTE ||..o{ EVIDENCIA : "fundamenta"
+    AVALIACAO ||--o{ AVALIACAO_EVIDENCIA : "sustentada"
+    EVIDENCIA ||--o{ AVALIACAO_EVIDENCIA : "apoia"
+    RESULTADO_REQUISITO ||--o{ RESULTADO_EVIDENCIA : "sustentado"
+    EVIDENCIA ||--o{ RESULTADO_EVIDENCIA : "apoia"
+    RODADA ||..o{ SUGESTAO_MELHORIA : "contextualiza"
+    AVALIACAO |o..o{ SUGESTAO_MELHORIA : "motiva"
+    RESULTADO_REQUISITO |o..o{ SUGESTAO_MELHORIA : "origina"
+    TEMA |o..o{ SUGESTAO_MELHORIA : "classifica"
+    RELATORIO ||..o{ RELATORIO_SUGESTAO : "apresenta"
+    SUGESTAO_MELHORIA ||..o{ RELATORIO_SUGESTAO : "reutilizada"

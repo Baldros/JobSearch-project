@@ -1,0 +1,65 @@
+erDiagram
+    direction LR
+    REPOSITORIO {
+        int id PK
+        text github_id UK
+        text registrado_em
+    }
+    OBSERVACAO_REPOSITORIO {
+        int id PK
+        int repositorio_id FK
+        int observacao_fonte_id FK, UK
+        text owner___nome___branch
+        text descricao_original___finalidade
+        text natureza___visibilidade___linguagem
+        int fork___origem_fork_id FK
+        text origem_fork_declarada___pushed_at
+        text prioridade___motivo
+        text tree_sha___readme_sha
+        text escopo_arvore___truncada___estado
+    }
+    ENTRADA_ARVORE {
+        int id PK
+        int observacao_repositorio_id FK
+        text caminho___tipo
+        text sha___sha_tipo
+    }
+    LEITURA_ARQUIVO_GITHUB {
+        int observacao_fonte_id PK, FK
+        int repositorio_id FK
+        text caminho___ref_consultada
+        text blob_sha___commit_sha
+        text linhas_solicitadas___obtidas
+        text tipo_inspecao
+        int reaproveitada_observacao_id FK
+    }
+    ROTA_NAVEGACAO {
+        int id PK
+        int repositorio_id FK
+        int evidencia_origem_id FK
+        int consolidada_execucao_id FK
+        text pergunta___caminho___motivo
+        text descoberta_em___consolidada_em
+        text estado
+    }
+    OBSERVACAO_FONTE {
+        int id PK
+    }
+    EVIDENCIA {
+        int id PK
+    }
+    EXECUCAO {
+        int id PK
+    }
+    EXECUCAO ||..o{ OBSERVACAO_FONTE : "consulta"
+    OBSERVACAO_FONTE ||..o{ EVIDENCIA : "sustenta"
+    REPOSITORIO ||..o{ OBSERVACAO_REPOSITORIO : "observado"
+    OBSERVACAO_FONTE ||..o| OBSERVACAO_REPOSITORIO : "especializa"
+    OBSERVACAO_REPOSITORIO ||..o{ ENTRADA_ARVORE : "lista"
+    REPOSITORIO ||..o{ LEITURA_ARQUIVO_GITHUB : "inspecionado"
+    OBSERVACAO_FONTE ||--o| LEITURA_ARQUIVO_GITHUB : "especializa"
+    REPOSITORIO ||..o{ ROTA_NAVEGACAO : "mapeado"
+    EVIDENCIA ||..o{ ROTA_NAVEGACAO : "motiva"
+    EXECUCAO |o..o{ ROTA_NAVEGACAO : "consolida"
+    REPOSITORIO |o..o{ OBSERVACAO_REPOSITORIO : "origem do fork"
+    LEITURA_ARQUIVO_GITHUB |o..o{ LEITURA_ARQUIVO_GITHUB : "reaproveitada"

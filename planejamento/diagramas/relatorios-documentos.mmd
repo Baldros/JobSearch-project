@@ -1,0 +1,66 @@
+erDiagram
+    direction LR
+    RELATORIO {
+        int id PK
+        int execucao_id FK
+        int resumo_execucao_id FK
+        text versao___titulo
+        text produzido_em
+        text sintese___conclusoes
+        text limitacoes
+    }
+    DESTAQUE_RELATORIO {
+        int relatorio_id PK, FK
+        int avaliacao_id PK, FK
+        text ordem___grupo
+        text justificativa_destaque
+    }
+    DOCUMENTO {
+        int fonte_id PK, FK
+        text tipo___nome_original
+        text mime___sha256
+        text texto_assimilado
+        text conteudo_original
+    }
+    EVENTO_DOCUMENTO {
+        int evento_id PK, FK
+        int documento_fonte_id PK, FK
+        text papel___descricao_uso
+    }
+    RESUMO_EXECUCAO {
+        int id PK
+        int execucao_id FK
+        text versao___origem_declaracao
+        text mensagens_lidas___repetidas
+        text vagas_novas___conhecidas
+        text duplicatas___avaliacoes
+        text indice_antes___indice_depois
+        text pendencias___limites
+        text repositorios___publicos___privados
+        text arvores_disponiveis___vazias___erros
+        text rotas___notas_incorporadas
+        text leituras_solicitadas___bem_sucedidas
+        text arquivos_distintos___reaproveitados
+    }
+    EXECUCAO {
+        int id PK
+    }
+    AVALIACAO {
+        int id PK
+    }
+    FONTE {
+        int id PK
+    }
+    EVENTO_CANDIDATURA {
+        int id PK
+    }
+    EXECUCAO ||..o{ AVALIACAO : "registra"
+    EXECUCAO ||..o{ RELATORIO : "relatada"
+    RELATORIO ||--o{ DESTAQUE_RELATORIO : "seleciona"
+    AVALIACAO ||--o{ DESTAQUE_RELATORIO : "destacada"
+    FONTE ||--o| DOCUMENTO : "especializa"
+    EXECUCAO ||..o{ EVENTO_CANDIDATURA : "registra"
+    EVENTO_CANDIDATURA ||--o{ EVENTO_DOCUMENTO : "usou"
+    DOCUMENTO ||--o{ EVENTO_DOCUMENTO : "anexado"
+    EXECUCAO ||..o{ RESUMO_EXECUCAO : "declara contagens"
+    RESUMO_EXECUCAO |o..o{ RELATORIO : "publica contagens"

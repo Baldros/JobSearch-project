@@ -1,0 +1,44 @@
+erDiagram
+    direction LR
+    LOTE_IMPORTACAO {
+        int id PK
+        text iniciado_em___finalizado_em
+        text versao_importador___estado
+        text recorte_importado___conclusao
+    }
+    ITEM_IMPORTACAO {
+        int id PK
+        int lote_id FK
+        text caminho_original___sha256
+        text secoes_incluidas___formato_detectado
+        text estado___resultado_assimilacao
+        text validado_em___descarte_liberado_em
+    }
+    DIVERGENCIA_IMPORTACAO {
+        int id PK
+        text chave_divergencia UK
+        int lote_id FK
+        int oportunidade_id FK
+        int rodada_id FK
+        text tipo___descricao___estado
+        text decisao___resolvida_em
+    }
+    DECLARACAO_DIVERGENTE {
+        int id PK
+        text chave_declaracao UK
+        int divergencia_id FK
+        int item_importacao_id FK
+        text localizador_origem___declaracao
+    }
+    OPORTUNIDADE {
+        int id PK
+    }
+    RODADA {
+        int id PK
+    }
+    LOTE_IMPORTACAO ||..o{ ITEM_IMPORTACAO : "assimila"
+    LOTE_IMPORTACAO ||..o{ DIVERGENCIA_IMPORTACAO : "identifica"
+    DIVERGENCIA_IMPORTACAO ||..|{ DECLARACAO_DIVERGENTE : "preserva min_2"
+    ITEM_IMPORTACAO ||..o{ DECLARACAO_DIVERGENTE : "declara"
+    OPORTUNIDADE |o..o{ DIVERGENCIA_IMPORTACAO : "alvo"
+    RODADA |o..o{ DIVERGENCIA_IMPORTACAO : "alvo"

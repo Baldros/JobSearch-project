@@ -1,0 +1,66 @@
+erDiagram
+    direction LR
+    AVALIACAO {
+        int id PK
+        int oportunidade_id FK
+        int revisao_id FK
+        int execucao_id FK
+        text avaliada_em___contexto
+        text estado___elegibilidade
+        text prioridade___confianca
+        text justificativa___proximo_passo
+    }
+    PAREAMENTO_REQUISITO {
+        int id PK
+        int avaliacao_id FK
+        int requisito_id FK
+        text conclusao
+        text fundamentacao___lacuna
+    }
+    EVIDENCIA {
+        int id PK
+        int observacao_fonte_id FK
+        text tipo
+        text descricao_observada
+        text trecho_relevante
+        text limites
+    }
+    AVALIACAO_EVIDENCIA {
+        int avaliacao_id PK, FK
+        int evidencia_id PK, FK
+        text papel___justificativa
+    }
+    PAREAMENTO_EVIDENCIA {
+        int pareamento_id PK, FK
+        int evidencia_id PK, FK
+        text papel___justificativa
+    }
+    EVENTO_CANDIDATURA {
+        int id PK
+        int oportunidade_id FK
+        int observacao_fonte_id FK
+        int execucao_id FK
+        text ocorrido_em___tipo
+        text descricao
+    }
+    REQUISITO {
+        int id PK
+    }
+    OBSERVACAO_FONTE {
+        int id PK
+    }
+    OPORTUNIDADE {
+        int id PK
+    }
+    OPORTUNIDADE ||..o{ AVALIACAO : "avaliada"
+    AVALIACAO ||..o{ PAREAMENTO_REQUISITO : "detalha"
+    REQUISITO ||..o{ PAREAMENTO_REQUISITO : "interpretado"
+    OBSERVACAO_FONTE ||..o{ EVIDENCIA : "sustenta"
+    AVALIACAO ||--o{ AVALIACAO_EVIDENCIA : "fundamentada"
+    EVIDENCIA ||--o{ AVALIACAO_EVIDENCIA : "apoia"
+    PAREAMENTO_REQUISITO ||--o{ PAREAMENTO_EVIDENCIA : "fundamentado"
+    EVIDENCIA ||--o{ PAREAMENTO_EVIDENCIA : "apoia"
+    OPORTUNIDADE ||..o{ EVENTO_CANDIDATURA : "histórico"
+    OBSERVACAO_FONTE ||..o{ EVENTO_CANDIDATURA : "comprova"
+    OPORTUNIDADE |o..o{ OPORTUNIDADE : "canônica"
+    OBSERVACAO_FONTE ||..o{ REQUISITO : "declara"

@@ -1,0 +1,1276 @@
+{
+  "version": 1,
+  "run_finished_at": "2026-12-14T12:18:22Z",
+  "automation_id": "c5a5c8d9-8272-45fc-9ec8-73a0de427d44",
+  "account": "amorimandre2012@gmail.com",
+  "window": {
+    "start": 1796994607,
+    "end": 1797249923,
+    "start_iso": "2026-12-11T13:10:07.000Z",
+    "end_iso": "2026-12-14T12:05:23.000Z",
+    "trigger_at": "2026-12-14T12:05:23.979Z",
+    "precision": "integer Unix seconds"
+  },
+  "queries": [
+    {
+      "query": "after:1796994607 before:1797249923 -in:spam -in:trash -in:sent -in:drafts {vaga vagas oportunidade oportunidades recrutador recrutamento recruiter recruitment hiring interview entrevista careers \"job alert\" \"job opportunity\" \"processo seletivo\"}",
+      "pages": 1,
+      "result_count": 41,
+      "exhausted": true
+    },
+    {
+      "query": "after:1796994607 before:1797249923 -in:spam -in:trash -in:sent -in:drafts {from:linkedin.com from:indeed.com from:catho.com.br from:vagas.com.br from:gupy.com.br from:empregos.com.br from:ada.tech from:notify.rhawk.pro}",
+      "pages": 1,
+      "result_count": 29,
+      "exhausted": true
+    },
+    {
+      "query": "after:1796994607 before:1797249923 -in:spam -in:trash -in:sent -in:drafts {opportunity opportunities \"job offer\" \"interview invitation\" \"offre d'emploi\" \"opportunité professionnelle\"}",
+      "pages": 1,
+      "result_count": 3,
+      "exhausted": true
+    },
+    {
+      "query": "after:1796994607 before:1797249923 -in:spam -in:trash -in:sent -in:drafts {from:atento from:ashbyhq.com}",
+      "pages": 1,
+      "result_count": 0,
+      "exhausted": true
+    },
+    {
+      "query": "after:1796994607 before:1797249923 -in:spam -in:trash -in:sent -in:drafts {from:joinbairesdev.com from:bairesdev.com from:inhire.app from:btgpactual.com}",
+      "pages": 1,
+      "result_count": 4,
+      "exhausted": true
+    },
+    {
+      "query": "after:1796994607 before:1797249923 -in:spam -in:trash -in:sent -in:drafts {from:talent.acquisition.bcg.com from:mailquickin.com from:jobbol.com.br}",
+      "pages": 1,
+      "result_count": 6,
+      "exhausted": true
+    }
+  ],
+  "collection_status": "complete_for_documented_queries",
+  "assessment_status": "partial_with_persistent_backlog",
+  "counts": {
+    "messages_in_window": 50,
+    "new_messages": 20,
+    "overlap_messages": 30,
+    "new_job_alert_messages": 3,
+    "new_recruitment_or_application_messages": 6,
+    "new_authentication_messages_ignored": 4,
+    "new_marketing_or_news_messages": 7,
+    "job_card_appearances": 91,
+    "unique_linkedin_job_ids": 50,
+    "application_status_linkedin_ids": 1,
+    "all_mime_linkedin_ids": 51,
+    "repeated_job_card_appearances": 41,
+    "previously_indexed_linkedin_job_ids": 37,
+    "html_only_suggested_jobs": 5,
+    "new_linkedin_records": 13,
+    "new_catho_records": 1,
+    "new_records": 14,
+    "full_assessments": 8,
+    "new_assessments": 7,
+    "backlog_assessments": 1,
+    "conditional_assessments": 7,
+    "geographic_mismatch_assessments": 1,
+    "failed_description_attempts": 2,
+    "application_rejections": 1,
+    "mandatory_test_requests": 1,
+    "previous_application_confirmations_corroborated": 2,
+    "generic_unattributed_application_notices": 1,
+    "retired_pending_evaluation_ids": 9,
+    "retired_source_validation_ids": 1,
+    "pending_evaluation_records": 796,
+    "pending_source_validation_records": 4,
+    "index_records_before": 861,
+    "index_records_expected_after": 875,
+    "github_files_read": 11,
+    "github_repositories_read": 6
+  },
+  "processed_message_ids": [
+    "1a27467c06003b2a",
+    "1a27460368e97dda",
+    "1a27436dc4244bf6",
+    "1a2740ad0ce27f5f",
+    "1a27407d7fde6ff3",
+    "1a2731008f4236d5",
+    "1a270f88ccddb3c7",
+    "1a270a79346d2f0e",
+    "1a270544d954b751",
+    "1a27022b75b66426",
+    "1a26fe668129d5b4",
+    "1a26fe2c4ee1e7a0",
+    "1a26fe1ab321e22d",
+    "1a26fe058ccd9e38",
+    "1a26fdb4b59f41c2",
+    "1a26fd1da78db214",
+    "1a26f8574bcb61d0",
+    "1a26f788fcdaf51d",
+    "1a26ee180d160010",
+    "1a26e00a54b4673c",
+    "1a26c777f23bab31",
+    "1a26c45eb54cfc13",
+    "1a26ac0132412a42",
+    "1a26a5232bb40cce",
+    "1a26a20d04b69b71",
+    "1a269bb256e35c2d",
+    "1a26974d5e33aa62",
+    "1a2696f40208a9aa",
+    "1a268c03b3312160",
+    "1a267c1301c67384",
+    "1a267be27bb412e0",
+    "1a267bd87e8e4266",
+    "1a267ad6c6547f2c",
+    "1a26741b0d48c644",
+    "1a2673699e48ec66",
+    "1a26692ded0db533",
+    "1a266656689bbd67",
+    "1a266401eb83e421",
+    "1a265e5e1818a260",
+    "1a26599ae80a6837",
+    "1a265688f42d0155",
+    "1a2746167414b3e1",
+    "1a26fdaf3687f1f4",
+    "1a26fcd23c8d6e25",
+    "1a2697556406d7a6",
+    "1a267ab3feb93117",
+    "1a2675128f2e360f",
+    "1a2665509ba2c8d7",
+    "1a266078e7974767",
+    "1a26fe185dd530cc"
+  ],
+  "messages": [
+    {
+      "message_id": "1a27467c06003b2a",
+      "thread_id": "1a27467c06003b2a",
+      "previously_collected": false,
+      "classification": "marketing_news_no_concrete_opportunity",
+      "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a27467c06003b2a"
+    },
+    {
+      "message_id": "1a27460368e97dda",
+      "thread_id": "1a27460368e97dda",
+      "previously_collected": false,
+      "classification": "recruitment_or_application_update",
+      "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a27460368e97dda"
+    },
+    {
+      "message_id": "1a27436dc4244bf6",
+      "thread_id": "1a27436dc4244bf6",
+      "previously_collected": false,
+      "classification": "marketing_news_no_concrete_opportunity",
+      "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a27436dc4244bf6"
+    },
+    {
+      "message_id": "1a2740ad0ce27f5f",
+      "thread_id": "1a2740ad0ce27f5f",
+      "previously_collected": false,
+      "classification": "marketing_news_no_concrete_opportunity",
+      "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a2740ad0ce27f5f"
+    },
+    {
+      "message_id": "1a27407d7fde6ff3",
+      "thread_id": "1a27407d7fde6ff3",
+      "previously_collected": false,
+      "classification": "marketing_news_no_concrete_opportunity",
+      "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a27407d7fde6ff3"
+    },
+    {
+      "message_id": "1a2731008f4236d5",
+      "thread_id": "1a2731008f4236d5",
+      "previously_collected": false,
+      "classification": "job_alert",
+      "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a2731008f4236d5"
+    },
+    {
+      "message_id": "1a270f88ccddb3c7",
+      "thread_id": "1a270f88ccddb3c7",
+      "previously_collected": false,
+      "classification": "recruitment_or_application_update",
+      "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a270f88ccddb3c7"
+    },
+    {
+      "message_id": "1a270a79346d2f0e",
+      "thread_id": "1a270a79346d2f0e",
+      "previously_collected": false,
+      "classification": "authentication_notice_ignored",
+      "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a270a79346d2f0e"
+    },
+    {
+      "message_id": "1a270544d954b751",
+      "thread_id": "1a270544d954b751",
+      "previously_collected": false,
+      "classification": "job_alert",
+      "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a270544d954b751"
+    },
+    {
+      "message_id": "1a27022b75b66426",
+      "thread_id": "1a27022b75b66426",
+      "previously_collected": false,
+      "classification": "marketing_news_no_concrete_opportunity",
+      "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a27022b75b66426"
+    },
+    {
+      "message_id": "1a26fe668129d5b4",
+      "thread_id": "1a26fe668129d5b4",
+      "previously_collected": false,
+      "classification": "job_alert",
+      "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26fe668129d5b4"
+    },
+    {
+      "message_id": "1a26fe2c4ee1e7a0",
+      "thread_id": "1a26fe2c4ee1e7a0",
+      "previously_collected": false,
+      "classification": "recruitment_or_application_update",
+      "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26fe2c4ee1e7a0"
+    },
+    {
+      "message_id": "1a26fe1ab321e22d",
+      "thread_id": "1a26fe1ab321e22d",
+      "previously_collected": false,
+      "classification": "authentication_notice_ignored",
+      "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26fe1ab321e22d"
+    },
+    {
+      "message_id": "1a26fe058ccd9e38",
+      "thread_id": "1a26fe058ccd9e38",
+      "previously_collected": false,
+      "classification": "recruitment_or_application_update",
+      "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26fe058ccd9e38"
+    },
+    {
+      "message_id": "1a26fdb4b59f41c2",
+      "thread_id": "1a26fdb4b59f41c2",
+      "previously_collected": false,
+      "classification": "recruitment_or_application_update",
+      "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26fdb4b59f41c2"
+    },
+    {
+      "message_id": "1a26fd1da78db214",
+      "thread_id": "1a26fd1da78db214",
+      "previously_collected": false,
+      "classification": "marketing_news_no_concrete_opportunity",
+      "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26fd1da78db214"
+    },
+    {
+      "message_id": "1a26f8574bcb61d0",
+      "thread_id": "1a26f8574bcb61d0",
+      "previously_collected": true,
+      "classification": "marketing_news_or_social_no_concrete_opportunity",
+      "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26f8574bcb61d0"
+    },
+    {
+      "message_id": "1a26f788fcdaf51d",
+      "thread_id": "1a26f788fcdaf51d",
+      "previously_collected": true,
+      "classification": "job_alert",
+      "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26f788fcdaf51d"
+    },
+    {
+      "message_id": "1a26ee180d160010",
+      "thread_id": "1a26ee180d160010",
+      "previously_collected": true,
+      "classification": "marketing_news_or_social_no_concrete_opportunity",
+      "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26ee180d160010"
+    },
+    {
+      "message_id": "1a26e00a54b4673c",
+      "thread_id": "1a26e00a54b4673c",
+      "previously_collected": true,
+      "classification": "job_alert",
+      "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26e00a54b4673c"
+    },
+    {
+      "message_id": "1a26c777f23bab31",
+      "thread_id": "1a26c777f23bab31",
+      "previously_collected": true,
+      "classification": "marketing_news_or_social_no_concrete_opportunity",
+      "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26c777f23bab31"
+    },
+    {
+      "message_id": "1a26c45eb54cfc13",
+      "thread_id": "1a26c45eb54cfc13",
+      "previously_collected": true,
+      "classification": "marketing_news_or_social_no_concrete_opportunity",
+      "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26c45eb54cfc13"
+    },
+    {
+      "message_id": "1a26ac0132412a42",
+      "thread_id": "1a26ac0132412a42",
+      "previously_collected": true,
+      "classification": "job_alert",
+      "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26ac0132412a42"
+    },
+    {
+      "message_id": "1a26a5232bb40cce",
+      "thread_id": "1a26a5232bb40cce",
+      "previously_collected": true,
+      "classification": "job_alert",
+      "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26a5232bb40cce"
+    },
+    {
+      "message_id": "1a26a20d04b69b71",
+      "thread_id": "1a26a20d04b69b71",
+      "previously_collected": true,
+      "classification": "marketing_news_or_social_no_concrete_opportunity",
+      "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26a20d04b69b71"
+    },
+    {
+      "message_id": "1a269bb256e35c2d",
+      "thread_id": "1a269bb256e35c2d",
+      "previously_collected": true,
+      "classification": "marketing_news_or_social_no_concrete_opportunity",
+      "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a269bb256e35c2d"
+    },
+    {
+      "message_id": "1a26974d5e33aa62",
+      "thread_id": "1a26974d5e33aa62",
+      "previously_collected": true,
+      "classification": "marketing_news_or_social_no_concrete_opportunity",
+      "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26974d5e33aa62"
+    },
+    {
+      "message_id": "1a2696f40208a9aa",
+      "thread_id": "1a2696f40208a9aa",
+      "previously_collected": true,
+      "classification": "marketing_news_or_social_no_concrete_opportunity",
+      "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a2696f40208a9aa"
+    },
+    {
+      "message_id": "1a268c03b3312160",
+      "thread_id": "1a268c03b3312160",
+      "previously_collected": true,
+      "classification": "job_alert",
+      "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a268c03b3312160"
+    },
+    {
+      "message_id": "1a267c1301c67384",
+      "thread_id": "1a267c1301c67384",
+      "previously_collected": true,
+      "classification": "application_or_onboarding_update",
+      "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a267c1301c67384"
+    },
+    {
+      "message_id": "1a267be27bb412e0",
+      "thread_id": "1a267be27bb412e0",
+      "previously_collected": true,
+      "classification": "marketing_news_or_social_no_concrete_opportunity",
+      "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a267be27bb412e0"
+    },
+    {
+      "message_id": "1a267bd87e8e4266",
+      "thread_id": "1a267bd87e8e4266",
+      "previously_collected": true,
+      "classification": "job_alert",
+      "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a267bd87e8e4266"
+    },
+    {
+      "message_id": "1a267ad6c6547f2c",
+      "thread_id": "1a267ad6c6547f2c",
+      "previously_collected": true,
+      "classification": "marketing_news_or_social_no_concrete_opportunity",
+      "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a267ad6c6547f2c"
+    },
+    {
+      "message_id": "1a26741b0d48c644",
+      "thread_id": "1a26741b0d48c644",
+      "previously_collected": true,
+      "classification": "marketing_news_or_social_no_concrete_opportunity",
+      "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26741b0d48c644"
+    },
+    {
+      "message_id": "1a2673699e48ec66",
+      "thread_id": "1a2673699e48ec66",
+      "previously_collected": true,
+      "classification": "marketing_news_or_social_no_concrete_opportunity",
+      "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a2673699e48ec66"
+    },
+    {
+      "message_id": "1a26692ded0db533",
+      "thread_id": "1a26692ded0db533",
+      "previously_collected": true,
+      "classification": "application_or_onboarding_update",
+      "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26692ded0db533"
+    },
+    {
+      "message_id": "1a266656689bbd67",
+      "thread_id": "1a266656689bbd67",
+      "previously_collected": true,
+      "classification": "job_alert",
+      "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a266656689bbd67"
+    },
+    {
+      "message_id": "1a266401eb83e421",
+      "thread_id": "1a266401eb83e421",
+      "previously_collected": true,
+      "classification": "application_or_onboarding_update",
+      "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a266401eb83e421"
+    },
+    {
+      "message_id": "1a265e5e1818a260",
+      "thread_id": "1a265e5e1818a260",
+      "previously_collected": true,
+      "classification": "marketing_news_or_social_no_concrete_opportunity",
+      "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a265e5e1818a260"
+    },
+    {
+      "message_id": "1a26599ae80a6837",
+      "thread_id": "1a26599ae80a6837",
+      "previously_collected": true,
+      "classification": "job_alert",
+      "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26599ae80a6837"
+    },
+    {
+      "message_id": "1a265688f42d0155",
+      "thread_id": "1a265688f42d0155",
+      "previously_collected": true,
+      "classification": "application_or_onboarding_update",
+      "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a265688f42d0155"
+    },
+    {
+      "message_id": "1a2746167414b3e1",
+      "thread_id": "1a2746167414b3e1",
+      "previously_collected": false,
+      "classification": "marketing_news_no_concrete_opportunity",
+      "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a2746167414b3e1"
+    },
+    {
+      "message_id": "1a26fdaf3687f1f4",
+      "thread_id": "1a26fdaf3687f1f4",
+      "previously_collected": false,
+      "classification": "authentication_notice_ignored",
+      "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26fdaf3687f1f4"
+    },
+    {
+      "message_id": "1a26fcd23c8d6e25",
+      "thread_id": "1a26fcd23c8d6e25",
+      "previously_collected": false,
+      "classification": "authentication_notice_ignored",
+      "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26fcd23c8d6e25"
+    },
+    {
+      "message_id": "1a2697556406d7a6",
+      "thread_id": "1a2697556406d7a6",
+      "previously_collected": true,
+      "classification": "marketing_news_or_social_no_concrete_opportunity",
+      "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a2697556406d7a6"
+    },
+    {
+      "message_id": "1a267ab3feb93117",
+      "thread_id": "1a267ab3feb93117",
+      "previously_collected": true,
+      "classification": "authentication_notice_ignored",
+      "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a267ab3feb93117"
+    },
+    {
+      "message_id": "1a2675128f2e360f",
+      "thread_id": "1a2675128f2e360f",
+      "previously_collected": true,
+      "classification": "marketing_news_or_social_no_concrete_opportunity",
+      "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a2675128f2e360f"
+    },
+    {
+      "message_id": "1a2665509ba2c8d7",
+      "thread_id": "1a2665509ba2c8d7",
+      "previously_collected": true,
+      "classification": "marketing_news_or_social_no_concrete_opportunity",
+      "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a2665509ba2c8d7"
+    },
+    {
+      "message_id": "1a266078e7974767",
+      "thread_id": "1a266078e7974767",
+      "previously_collected": true,
+      "classification": "marketing_news_or_social_no_concrete_opportunity",
+      "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a266078e7974767"
+    },
+    {
+      "message_id": "1a26fe185dd530cc",
+      "thread_id": "1a26fe185dd530cc",
+      "previously_collected": false,
+      "classification": "recruitment_or_application_update",
+      "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26fe185dd530cc"
+    }
+  ],
+  "ads": [
+    {
+      "id": "linkedin-4450216124",
+      "url": "https://www.linkedin.com/jobs/view/4450216124/",
+      "previously_indexed": true,
+      "origins": [
+        {
+          "message_id": "1a270544d954b751",
+          "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a270544d954b751",
+          "extraction": "plain_text_card"
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4501549254",
+      "url": "https://www.linkedin.com/jobs/view/4501549254/",
+      "previously_indexed": true,
+      "origins": [
+        {
+          "message_id": "1a270544d954b751",
+          "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a270544d954b751",
+          "extraction": "plain_text_card"
+        },
+        {
+          "message_id": "1a26fe668129d5b4",
+          "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26fe668129d5b4",
+          "extraction": "plain_text_card"
+        },
+        {
+          "message_id": "1a26f788fcdaf51d",
+          "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26f788fcdaf51d",
+          "extraction": "plain_text_card"
+        },
+        {
+          "message_id": "1a26ac0132412a42",
+          "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26ac0132412a42",
+          "extraction": "plain_text_card"
+        },
+        {
+          "message_id": "1a26a5232bb40cce",
+          "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26a5232bb40cce",
+          "extraction": "plain_text_card"
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4491971049",
+      "url": "https://www.linkedin.com/jobs/view/4491971049/",
+      "previously_indexed": false,
+      "origins": [
+        {
+          "message_id": "1a270544d954b751",
+          "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a270544d954b751",
+          "extraction": "plain_text_card"
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4448244530",
+      "url": "https://www.linkedin.com/jobs/view/4448244530/",
+      "previously_indexed": true,
+      "origins": [
+        {
+          "message_id": "1a270544d954b751",
+          "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a270544d954b751",
+          "extraction": "plain_text_card"
+        },
+        {
+          "message_id": "1a26f788fcdaf51d",
+          "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26f788fcdaf51d",
+          "extraction": "plain_text_card"
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4501591935",
+      "url": "https://www.linkedin.com/jobs/view/4501591935/",
+      "previously_indexed": false,
+      "origins": [
+        {
+          "message_id": "1a270544d954b751",
+          "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a270544d954b751",
+          "extraction": "plain_text_card"
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4491921015",
+      "url": "https://www.linkedin.com/jobs/view/4491921015/",
+      "previously_indexed": true,
+      "origins": [
+        {
+          "message_id": "1a270544d954b751",
+          "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a270544d954b751",
+          "extraction": "plain_text_card"
+        },
+        {
+          "message_id": "1a26f788fcdaf51d",
+          "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26f788fcdaf51d",
+          "extraction": "plain_text_card"
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4501724622",
+      "url": "https://www.linkedin.com/jobs/view/4501724622/",
+      "previously_indexed": false,
+      "origins": [
+        {
+          "message_id": "1a270544d954b751",
+          "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a270544d954b751",
+          "extraction": "plain_text_card"
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4493222386",
+      "url": "https://www.linkedin.com/jobs/view/4493222386/",
+      "previously_indexed": false,
+      "origins": [
+        {
+          "message_id": "1a270544d954b751",
+          "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a270544d954b751",
+          "extraction": "plain_text_card"
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4482227146",
+      "url": "https://www.linkedin.com/jobs/view/4482227146/",
+      "previously_indexed": false,
+      "origins": [
+        {
+          "message_id": "1a26fe668129d5b4",
+          "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26fe668129d5b4",
+          "extraction": "plain_text_card"
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4501711107",
+      "url": "https://www.linkedin.com/jobs/view/4501711107/",
+      "previously_indexed": false,
+      "origins": [
+        {
+          "message_id": "1a26fe668129d5b4",
+          "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26fe668129d5b4",
+          "extraction": "plain_text_card"
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4449302552",
+      "url": "https://www.linkedin.com/jobs/view/4449302552/",
+      "previously_indexed": false,
+      "origins": [
+        {
+          "message_id": "1a26fe668129d5b4",
+          "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26fe668129d5b4",
+          "extraction": "plain_text_card"
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4501704299",
+      "url": "https://www.linkedin.com/jobs/view/4501704299/",
+      "previously_indexed": false,
+      "origins": [
+        {
+          "message_id": "1a26fe668129d5b4",
+          "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26fe668129d5b4",
+          "extraction": "plain_text_card"
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4499159607",
+      "url": "https://www.linkedin.com/jobs/view/4499159607/",
+      "previously_indexed": false,
+      "origins": [
+        {
+          "message_id": "1a26fe668129d5b4",
+          "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26fe668129d5b4",
+          "extraction": "plain_text_card"
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4501713425",
+      "url": "https://www.linkedin.com/jobs/view/4501713425/",
+      "previously_indexed": false,
+      "origins": [
+        {
+          "message_id": "1a26fe668129d5b4",
+          "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26fe668129d5b4",
+          "extraction": "plain_text_card"
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4481741457",
+      "url": "https://www.linkedin.com/jobs/view/4481741457/",
+      "previously_indexed": true,
+      "origins": [
+        {
+          "message_id": "1a26fe668129d5b4",
+          "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26fe668129d5b4",
+          "extraction": "plain_text_card"
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4344825669",
+      "url": "https://www.linkedin.com/jobs/view/4344825669/",
+      "previously_indexed": true,
+      "origins": [
+        {
+          "message_id": "1a26fe668129d5b4",
+          "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26fe668129d5b4",
+          "extraction": "plain_text_card"
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4490927021",
+      "url": "https://www.linkedin.com/jobs/view/4490927021/",
+      "previously_indexed": true,
+      "origins": [
+        {
+          "message_id": "1a26f788fcdaf51d",
+          "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26f788fcdaf51d",
+          "extraction": "plain_text_card"
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4501570258",
+      "url": "https://www.linkedin.com/jobs/view/4501570258/",
+      "previously_indexed": true,
+      "origins": [
+        {
+          "message_id": "1a26f788fcdaf51d",
+          "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26f788fcdaf51d",
+          "extraction": "plain_text_card"
+        },
+        {
+          "message_id": "1a26ac0132412a42",
+          "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26ac0132412a42",
+          "extraction": "plain_text_card"
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4500576754",
+      "url": "https://www.linkedin.com/jobs/view/4500576754/",
+      "previously_indexed": true,
+      "origins": [
+        {
+          "message_id": "1a26f788fcdaf51d",
+          "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26f788fcdaf51d",
+          "extraction": "plain_text_card"
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4501384832",
+      "url": "https://www.linkedin.com/jobs/view/4501384832/",
+      "previously_indexed": true,
+      "origins": [
+        {
+          "message_id": "1a26ac0132412a42",
+          "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26ac0132412a42",
+          "extraction": "plain_text_card"
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4501521853",
+      "url": "https://www.linkedin.com/jobs/view/4501521853/",
+      "previously_indexed": true,
+      "origins": [
+        {
+          "message_id": "1a26ac0132412a42",
+          "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26ac0132412a42",
+          "extraction": "plain_text_card"
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4501562431",
+      "url": "https://www.linkedin.com/jobs/view/4501562431/",
+      "previously_indexed": true,
+      "origins": [
+        {
+          "message_id": "1a26ac0132412a42",
+          "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26ac0132412a42",
+          "extraction": "plain_text_card"
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4501335385",
+      "url": "https://www.linkedin.com/jobs/view/4501335385/",
+      "previously_indexed": true,
+      "origins": [
+        {
+          "message_id": "1a26ac0132412a42",
+          "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26ac0132412a42",
+          "extraction": "plain_text_card"
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4501057368",
+      "url": "https://www.linkedin.com/jobs/view/4501057368/",
+      "previously_indexed": true,
+      "origins": [
+        {
+          "message_id": "1a26ac0132412a42",
+          "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26ac0132412a42",
+          "extraction": "plain_text_card"
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4501095856",
+      "url": "https://www.linkedin.com/jobs/view/4501095856/",
+      "previously_indexed": true,
+      "origins": [
+        {
+          "message_id": "1a26ac0132412a42",
+          "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26ac0132412a42",
+          "extraction": "plain_text_card"
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4501365470",
+      "url": "https://www.linkedin.com/jobs/view/4501365470/",
+      "previously_indexed": true,
+      "origins": [
+        {
+          "message_id": "1a26ac0132412a42",
+          "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26ac0132412a42",
+          "extraction": "plain_text_card"
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4466586930",
+      "url": "https://www.linkedin.com/jobs/view/4466586930/",
+      "previously_indexed": true,
+      "origins": [
+        {
+          "message_id": "1a26ac0132412a42",
+          "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26ac0132412a42",
+          "extraction": "plain_text_card"
+        },
+        {
+          "message_id": "1a26a5232bb40cce",
+          "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26a5232bb40cce",
+          "extraction": "plain_text_card"
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4459320254",
+      "url": "https://www.linkedin.com/jobs/view/4459320254/",
+      "previously_indexed": true,
+      "origins": [
+        {
+          "message_id": "1a26ac0132412a42",
+          "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26ac0132412a42",
+          "extraction": "plain_text_card"
+        },
+        {
+          "message_id": "1a26a5232bb40cce",
+          "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26a5232bb40cce",
+          "extraction": "plain_text_card"
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4466580963",
+      "url": "https://www.linkedin.com/jobs/view/4466580963/",
+      "previously_indexed": true,
+      "origins": [
+        {
+          "message_id": "1a26ac0132412a42",
+          "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26ac0132412a42",
+          "extraction": "plain_text_card"
+        },
+        {
+          "message_id": "1a26a5232bb40cce",
+          "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26a5232bb40cce",
+          "extraction": "plain_text_card"
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4363126118",
+      "url": "https://www.linkedin.com/jobs/view/4363126118/",
+      "previously_indexed": true,
+      "origins": [
+        {
+          "message_id": "1a26a5232bb40cce",
+          "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26a5232bb40cce",
+          "extraction": "plain_text_card"
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4466580961",
+      "url": "https://www.linkedin.com/jobs/view/4466580961/",
+      "previously_indexed": true,
+      "origins": [
+        {
+          "message_id": "1a26a5232bb40cce",
+          "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26a5232bb40cce",
+          "extraction": "plain_text_card"
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4501398264",
+      "url": "https://www.linkedin.com/jobs/view/4501398264/",
+      "previously_indexed": true,
+      "origins": [
+        {
+          "message_id": "1a26a5232bb40cce",
+          "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26a5232bb40cce",
+          "extraction": "plain_text_card"
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4499178504",
+      "url": "https://www.linkedin.com/jobs/view/4499178504/",
+      "previously_indexed": true,
+      "origins": [
+        {
+          "message_id": "1a26a5232bb40cce",
+          "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26a5232bb40cce",
+          "extraction": "plain_text_card"
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4501552099",
+      "url": "https://www.linkedin.com/jobs/view/4501552099/",
+      "previously_indexed": true,
+      "origins": [
+        {
+          "message_id": "1a26a5232bb40cce",
+          "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26a5232bb40cce",
+          "extraction": "plain_text_card"
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4501525590",
+      "url": "https://www.linkedin.com/jobs/view/4501525590/",
+      "previously_indexed": true,
+      "origins": [
+        {
+          "message_id": "1a26a5232bb40cce",
+          "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26a5232bb40cce",
+          "extraction": "plain_text_card"
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4493232099",
+      "url": "https://www.linkedin.com/jobs/view/4493232099/",
+      "previously_indexed": true,
+      "origins": [
+        {
+          "message_id": "1a266656689bbd67",
+          "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a266656689bbd67",
+          "extraction": "plain_text_card"
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4501323110",
+      "url": "https://www.linkedin.com/jobs/view/4501323110/",
+      "previously_indexed": true,
+      "origins": [
+        {
+          "message_id": "1a26599ae80a6837",
+          "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26599ae80a6837",
+          "extraction": "plain_text_card"
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4498767893",
+      "url": "https://www.linkedin.com/jobs/view/4498767893/",
+      "previously_indexed": true,
+      "origins": [
+        {
+          "message_id": "1a26599ae80a6837",
+          "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26599ae80a6837",
+          "extraction": "plain_text_card"
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4498798372",
+      "url": "https://www.linkedin.com/jobs/view/4498798372/",
+      "previously_indexed": true,
+      "origins": [
+        {
+          "message_id": "1a26599ae80a6837",
+          "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26599ae80a6837",
+          "extraction": "plain_text_card"
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4500858807",
+      "url": "https://www.linkedin.com/jobs/view/4500858807/",
+      "previously_indexed": true,
+      "origins": [
+        {
+          "message_id": "1a26599ae80a6837",
+          "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26599ae80a6837",
+          "extraction": "plain_text_card"
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4501094600",
+      "url": "https://www.linkedin.com/jobs/view/4501094600/",
+      "previously_indexed": true,
+      "origins": [
+        {
+          "message_id": "1a26599ae80a6837",
+          "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26599ae80a6837",
+          "extraction": "plain_text_card"
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4444367572",
+      "url": "https://www.linkedin.com/jobs/view/4444367572/",
+      "previously_indexed": true,
+      "origins": [
+        {
+          "message_id": "1a26599ae80a6837",
+          "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26599ae80a6837",
+          "extraction": "plain_text_card"
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4475239822",
+      "url": "https://www.linkedin.com/jobs/view/4475239822/",
+      "previously_indexed": true,
+      "origins": [
+        {
+          "message_id": "1a26599ae80a6837",
+          "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26599ae80a6837",
+          "extraction": "plain_text_card"
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4501308927",
+      "url": "https://www.linkedin.com/jobs/view/4501308927/",
+      "previously_indexed": true,
+      "origins": [
+        {
+          "message_id": "1a26599ae80a6837",
+          "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26599ae80a6837",
+          "extraction": "plain_text_card"
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4500895194",
+      "url": "https://www.linkedin.com/jobs/view/4500895194/",
+      "previously_indexed": true,
+      "origins": [
+        {
+          "message_id": "1a26599ae80a6837",
+          "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26599ae80a6837",
+          "extraction": "plain_text_card"
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4447200628",
+      "url": "https://www.linkedin.com/jobs/view/4447200628/",
+      "previously_indexed": true,
+      "origins": [
+        {
+          "message_id": "1a27460368e97dda",
+          "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a27460368e97dda",
+          "extraction": "html_only_text_anchor_one_per_announcement"
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4500188677",
+      "url": "https://www.linkedin.com/jobs/view/4500188677/",
+      "previously_indexed": false,
+      "origins": [
+        {
+          "message_id": "1a27460368e97dda",
+          "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a27460368e97dda",
+          "extraction": "html_only_text_anchor_one_per_announcement"
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4492655776",
+      "url": "https://www.linkedin.com/jobs/view/4492655776/",
+      "previously_indexed": true,
+      "origins": [
+        {
+          "message_id": "1a27460368e97dda",
+          "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a27460368e97dda",
+          "extraction": "html_only_text_anchor_one_per_announcement"
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4487027402",
+      "url": "https://www.linkedin.com/jobs/view/4487027402/",
+      "previously_indexed": false,
+      "origins": [
+        {
+          "message_id": "1a27460368e97dda",
+          "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a27460368e97dda",
+          "extraction": "html_only_text_anchor_one_per_announcement"
+        }
+      ]
+    },
+    {
+      "id": "linkedin-4500445843",
+      "url": "https://www.linkedin.com/jobs/view/4500445843/",
+      "previously_indexed": false,
+      "origins": [
+        {
+          "message_id": "1a27460368e97dda",
+          "gmail_url": "https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a27460368e97dda",
+          "extraction": "html_only_text_anchor_one_per_announcement"
+        }
+      ]
+    }
+  ],
+  "additional_ad_records": [
+    {
+      "id": "catho-38408206",
+      "message_id": "1a2731008f4236d5",
+      "url": "https://www.catho.com.br/vagas/analista-de-engenhariaarquitetura---pj/38408206/",
+      "new_record": true
+    },
+    {
+      "id": "catho-38616088",
+      "message_id": "1a26e00a54b4673c",
+      "previously_collected": true
+    },
+    {
+      "id": "mail-1a23d4a3b3ce21bb",
+      "ats": "catho-38954606",
+      "message_id": "1a268c03b3312160",
+      "previously_collected": true
+    },
+    {
+      "id": "mail-1a25e8f1ba45f201",
+      "ats": "catho-38552839",
+      "message_id": "1a267bd87e8e4266",
+      "previously_collected": true
+    }
+  ],
+  "current_threads_read": [
+    {
+      "message_id": "1a27460368e97dda",
+      "messages": 1
+    },
+    {
+      "message_id": "1a26fe2c4ee1e7a0",
+      "messages": 1
+    },
+    {
+      "message_id": "1a270f88ccddb3c7",
+      "messages": 1
+    },
+    {
+      "message_id": "1a26fdb4b59f41c2",
+      "messages": 1
+    },
+    {
+      "message_id": "1a2731008f4236d5",
+      "messages": 1
+    }
+  ],
+  "assessed_ids": [
+    "linkedin-4493222386",
+    "linkedin-4501713425",
+    "linkedin-4500188677",
+    "linkedin-4487027402",
+    "linkedin-4500445843",
+    "linkedin-4501724622",
+    "linkedin-4501711107",
+    "linkedin-4501074526"
+  ],
+  "failed_description_ids": [
+    "catho-38408206",
+    "linkedin-4501704299"
+  ],
+  "source_validation_pending_ids": [
+    "linkedin-4498846367",
+    "mail-1a25e8f1ba45f201",
+    "linkedin-4488442328",
+    "mail-1a23d4a3b3ce21bb"
+  ],
+  "retired_pending_evaluation_ids": [
+    "linkedin-4501570258",
+    "linkedin-4500576754",
+    "linkedin-4491921015",
+    "linkedin-4501398264",
+    "linkedin-4499178504",
+    "linkedin-4501562431",
+    "linkedin-4501057368",
+    "linkedin-4501095856",
+    "linkedin-4466580963"
+  ],
+  "retired_source_validation_ids": [
+    "linkedin-4501365470"
+  ],
+  "possible_duplicate_pairs": [
+    [
+      "linkedin-4500445843",
+      "workable-beon-6H4jRC28Pn1KyccGVvoE2F"
+    ]
+  ],
+  "application_events": [
+    {
+      "id": "linkedin-4297221231",
+      "message_id": "1a27460368e97dda",
+      "event": "application_rejected_no_reason",
+      "confidence": "high"
+    },
+    {
+      "id": "linkedin-4501384832",
+      "ats": "gupy-13020406",
+      "message_id": "1a26fe2c4ee1e7a0",
+      "event": "mandatory_online_test_requested_completion_unknown_no_deadline"
+    },
+    {
+      "id": "linkedin-4466580963",
+      "message_id": "1a270f88ccddb3c7",
+      "event": "previously_submitted_application_corroborated"
+    },
+    {
+      "id": "linkedin-4501525590",
+      "message_ids": [
+        "1a26fdb4b59f41c2",
+        "1a26fe058ccd9e38"
+      ],
+      "event": "previous_application_corroborated_welcome_is_general_not_interview"
+    },
+    {
+      "id": null,
+      "message_id": "1a26fe185dd530cc",
+      "event": "generic_jobbol_notice_no_job_identity_not_assigned"
+    }
+  ],
+  "notes": [
+    "Compared all MIME LinkedIn IDs against extracted jobs plus application-status reference: 51 matched, none missing.",
+    "BriteCore plain text omits rejection and five job suggestions; HTML read separately. Logo/text duplicates collapsed to one HTML announcement each.",
+    "Catho target decoded inline; no tracking/authentication/unsubscribe links or codes persisted.",
+    "No reasons invented for BriteCore rejection; it does not establish global closure of the job.",
+    "PRIO test not opened or answered. Completion not recorded locally; no deadline given.",
+    "Current ficha states from interactive13Dec prevail: nine stale evaluation entries and closed Nevada source validation retired.",
+    "No tests, code, models or services executed. GitHub map navigates; no permanent abilities/seniority profile.",
+    "No applications, messages, Gmail changes, remote-repository changes, commits or publication. Active-search state and shared repo map remain unchanged."
+  ]
+}

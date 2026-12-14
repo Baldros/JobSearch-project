@@ -20,3 +20,7 @@ mcp-bacen, TeamLeader/testes e pathPolicy oferecem exemplos de ferramentas/contr
 Próximo passo: localizar a versão Brasil ou confirmação oficial de elegibilidade antes de avaliar investimento em candidatura. Não foi tratada como salário fixo de USD 5.000.
 
 [Relatório desta rodada](../execucoes/2026-12-11-busca-ativa.md). [Evidências de código e limites](../evidencias/2026-12-11-busca-ativa.md). Não houve candidatura, contato ou publicação.
+
+## Possível anúncio correspondente — 2026-12-14
+
+Novo alerta contém [LinkedIn4500445843](linkedin-4500445843.md), publicação Brasil com texto/valor/requisitos muito semelhantes. **Alias não comprovado:** nenhum ID ATS correspondente foi confirmado. Manter referência cruzada, sem fundir por título nem promover o novo registro como descoberta independente antes de resolver identidade e condições. A geografia Venezuela observada nesta ficha em11/12 permanece histórica; não substituí-la silenciosamente pelo cabeçalho Brasil do LinkedIn.

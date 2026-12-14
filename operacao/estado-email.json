@@ -4,33 +4,37 @@
   "timezone": "America/Sao_Paulo",
   "initial_lookback_days": 30,
   "overlap_hours": 48,
-  "last_completed_window_end": "2026-12-13T13:10:07.000Z",
+  "last_completed_window_end": "2026-12-14T12:05:23.000Z",
   "pending_window": null,
   "last_sample_test_date": "2026-12-09",
-  "note": "Coleta incremental completa para cinco consultas documentadas com sobreposição de48h; não cobre toda a caixa. Oito descrições avaliadas e Nevada preliminar por índice, sem acesso direto.17 fichas novas;799 IDs aguardam descrição/pareamento e cinco fontes têm validação própria. Repetições de candidaturas da sobreposição não re-alertadas. Repositórios são navegação, sem cadastro de capacidades ou níveis. Fluxo de busca ativa independente.",
-  "last_completed_collection_started_at": "2026-12-10T12:04:06.000Z",
-  "last_run_finished_at": "2026-12-13T13:20:06Z",
-  "last_run_report": "oportunidades/execucoes/2026-12-13-email.md",
-  "last_collection_file": "oportunidades/coletas/2026-12-13-email.json",
+  "note": "Coleta completa para seis consultas documentadas, com48h de sobreposição; não cobre toda a caixa.50 mensagens,20 novas,14 fichas novas. HTML BriteCore trouxe negativa e cinco sugestões ausentes no texto simples. Oito descrições avaliadas, duas falhas pendentes.796 IDs na avaliação e quatro fontes específicas. Nove filas obsoletas e Nevada encerrada reconciliadas com fichas atuais. PRIO solicitou teste obrigatório, conclusão não verificada. Sem cadastro permanente de capacidades/níveis; busca ativa e mapa compartilhado independentes.",
+  "last_completed_collection_started_at": "2026-12-11T13:10:07.000Z",
+  "last_run_finished_at": "2026-12-14T12:18:22Z",
+  "last_run_report": "oportunidades/execucoes/2026-12-14-email.md",
+  "last_collection_file": "oportunidades/coletas/2026-12-14-email.json",
   "last_collection_status": "complete_for_documented_queries",
   "last_assessment_status": "partial_with_persistent_backlog",
   "last_run_counts": {
     "messages": 50,
-    "new_messages": 8,
-    "overlap_messages": 42,
-    "unique_linkedin_ids": 60,
-    "new_records": 17,
-    "new_linkedin_records": 16,
+    "new_messages": 20,
+    "overlap_messages": 30,
+    "unique_linkedin_ids": 51,
+    "unique_linkedin_job_ids": 50,
+    "new_records": 14,
+    "new_linkedin_records": 13,
     "new_catho_records": 1,
     "other_provisional_records": 0,
     "assessments": 8,
-    "inconclusive_assessments": 1,
-    "failed_description_attempts": 1,
-    "application_confirmations": 0,
-    "recruitment_or_onboarding_messages": 0,
-    "pending_evaluation_records": 799,
-    "pending_source_validation_records": 5,
-    "index_records": 861
+    "inconclusive_assessments": 0,
+    "failed_description_attempts": 2,
+    "application_rejections": 1,
+    "mandatory_test_requests": 1,
+    "application_confirmations": 2,
+    "generic_application_notices": 1,
+    "recruitment_or_application_messages": 6,
+    "pending_evaluation_records": 796,
+    "pending_source_validation_records": 4,
+    "index_records": 875
   },
   "pending_evaluation_ids": [
     "linkedin-4480187153",
@@ -819,28 +823,25 @@
     "linkedin-4444367572",
     "linkedin-4501308927",
     "linkedin-4499789193",
-    "linkedin-4501074526",
     "linkedin-4498768391",
     "linkedin-4498777150",
-    "linkedin-4501570258",
-    "linkedin-4500576754",
-    "linkedin-4491921015",
-    "linkedin-4501562431",
     "linkedin-4501335385",
-    "linkedin-4501057368",
-    "linkedin-4501095856",
-    "linkedin-4466580963",
-    "linkedin-4501398264",
-    "linkedin-4499178504"
+    "linkedin-4491971049",
+    "linkedin-4501591935",
+    "linkedin-4482227146",
+    "linkedin-4449302552",
+    "linkedin-4501704299",
+    "linkedin-4499159607",
+    "catho-38408206"
   ],
   "suggested_next_description_reads": [
-    "linkedin-4500612811",
-    "linkedin-4501074526",
     "linkedin-4498768391",
     "linkedin-4444367572",
-    "linkedin-4501562431",
-    "linkedin-4501057368",
-    "linkedin-4501398264"
+    "linkedin-4500612811",
+    "linkedin-4480187153",
+    "linkedin-4501704299",
+    "catho-38408206",
+    "linkedin-4449302552"
   ],
   "additional_sender_domains": [
     "gupy.com.br",
@@ -851,7 +852,10 @@
     "bairesdev.com",
     "joinbairesdev.com",
     "inhire.app",
-    "btgpactual.com"
+    "btgpactual.com",
+    "talent.acquisition.bcg.com",
+    "mailquickin.com",
+    "jobbol.com.br"
   ],
   "additional_search_terms": [
     "opportunity",
@@ -865,8 +869,7 @@
     "linkedin-4498846367",
     "mail-1a25e8f1ba45f201",
     "linkedin-4488442328",
-    "mail-1a23d4a3b3ce21bb",
-    "linkedin-4501365470"
+    "mail-1a23d4a3b3ce21bb"
   ],
   "failed_description_attempts": [
     {
@@ -886,22 +889,88 @@
       "attempted_at": "2026-12-13T13:20:06Z",
       "result": "direct_source_inaccessible",
       "note": "Página canônica e slug não recuperaram descrição. Manter pendente, sem concluir encerramento."
+    },
+    {
+      "id": "catho-38408206",
+      "attempted_at": "2026-12-14T12:18:22Z",
+      "result": "direct_source_inaccessible",
+      "note": "ID confirmado no e-mail; descrição não recuperada. Resultados de CEP não usados."
+    },
+    {
+      "id": "linkedin-4501704299",
+      "attempted_at": "2026-12-14T12:18:22Z",
+      "result": "direct_source_inaccessible",
+      "note": "Página e slug do mesmo ID não recuperaram descrição; continuar pendente sem concluir encerramento."
     }
   ],
   "last_backlog_reconciliation": {
-    "at": "2026-12-13T13:20:06Z",
+    "at": "2026-12-14T12:18:22Z",
     "removed_ids": [
-      "linkedin-4499397716",
-      "linkedin-4498770366"
+      "linkedin-4501570258",
+      "linkedin-4500576754",
+      "linkedin-4491921015",
+      "linkedin-4501398264",
+      "linkedin-4499178504",
+      "linkedin-4501562431",
+      "linkedin-4501057368",
+      "linkedin-4501095856",
+      "linkedin-4466580963",
+      "linkedin-4501074526"
     ],
     "reasons": {
+      "previously_submitted": [
+        "linkedin-4501562431",
+        "linkedin-4501057368",
+        "linkedin-4501095856",
+        "linkedin-4466580963"
+      ],
+      "explicit_user_discards": [
+        "linkedin-4501570258",
+        "linkedin-4500576754",
+        "linkedin-4491921015",
+        "linkedin-4501398264",
+        "linkedin-4499178504"
+      ],
       "assessed": [
-        "linkedin-4499397716",
-        "linkedin-4498770366"
+        "linkedin-4501074526"
       ]
     },
-    "new_source_validation_ids": [
+    "removed_source_validation_ids": [
       "linkedin-4501365470"
-    ]
-  }
+    ],
+    "source_reason": "Closed in authenticated interactive13Dec; no need to repeat primary validation."
+  },
+  "pending_application_followups": [
+    {
+      "id": "linkedin-4501384832",
+      "source_message_id": "1a26fe2c4ee1e7a0",
+      "kind": "mandatory_test",
+      "status": "completion_needs_portal_verification",
+      "deadline": null,
+      "note": "Pedido recebido; nenhum teste iniciado/concluído nos registros locais consultados. Automação não responde ao teste. Não re-alertar sem mudança material."
+    }
+  ],
+  "last_application_events": [
+    {
+      "id": "linkedin-4297221231",
+      "kind": "rejected",
+      "message_id": "1a27460368e97dda",
+      "reason": "not_informed"
+    },
+    {
+      "id": "linkedin-4501384832",
+      "kind": "mandatory_test_requested",
+      "message_id": "1a26fe2c4ee1e7a0"
+    },
+    {
+      "id": "linkedin-4466580963",
+      "kind": "previous_submission_corroborated",
+      "message_id": "1a270f88ccddb3c7"
+    },
+    {
+      "id": "linkedin-4501525590",
+      "kind": "previous_submission_corroborated",
+      "message_id": "1a26fdb4b59f41c2"
+    }
+  ]
 }

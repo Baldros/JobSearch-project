@@ -1,0 +1,269 @@
+{
+  "version": 1,
+  "completed_at": "2026-12-14T13:09:16Z",
+  "validation": {"index_records_after_run":888,"candidate_files":13,"markdown_files":16,"links_checked":36,"email_state_and_shared_map_sha256_unchanged":true},
+  "automation_id": "5fb09260-eb82-4fa6-aeb6-3875e64dc0bf",
+  "started_at": "2026-12-14T12:59:54.751Z",
+  "research_completed_at": "2026-12-14T13:07:21Z",
+  "timezone": "America/Sao_Paulo",
+  "prefer_posted_within_days": 14,
+  "preferred_window_start_date": "2026-11-30",
+  "queries": [
+    "\"AI Engineer\" Brazil remote agents after:2026-11-30",
+    "site:jobs.ashbyhq.com (\"LATAM\" OR \"Latin America\" OR \"Brazil\") (\"AI\" OR \"LLM\") remote",
+    "site:job-boards.greenhouse.io (\"Brazil\" OR \"Latin America\") Python Remote",
+    "site:jobs.lever.co AI LATAM remote",
+    "\"junior\" \"AI Engineer\" remote LATAM after:2026-11-30 -site:linkedin.com",
+    "\"Python\" \"Backend\" remote Brazil jobs December 2026",
+    "site:apply.workable.com (\"AI\" OR \"Python\") (\"Brazil\" OR \"LATAM\") remote -azumo -beon",
+    "remote AI agent engineer Brazil December 2026 site:weworkremotely.com OR site:himalayas.app",
+    "\"Kaiban\" \"airline\" careers",
+    "\"Junior Backend Developer\" \"Brazil\" \"Skillbourg\"",
+    "\"GTM Engineer / AI Engineer\" \"Global Talent\" remote",
+    "\"AI Engineer\" \"Workana\" \"oAZzuRFtToiXAfGyck4YuK\""
+  ],
+  "query_batches": 3,
+  "coverage_status": "completed_with_documented_source_limits",
+  "counts": {
+    "retained_candidates": 13,
+    "new_records": 13,
+    "existing_records_updated": 0,
+    "conditional_assessments": 5,
+    "geography_modality_compatible": 4,
+    "geography_uncertain": 1,
+    "pending_primary_validation": 6,
+    "outside_ranking": 2,
+    "retained_primary_role_pages_available": 7,
+    "primary_inaccessible_ashby": 4,
+    "primary_no_readable_text_workable": 2,
+    "browser_pages_checked": 0,
+    "github_files_read": 10,
+    "github_repositories_read": 5,
+    "github_successful_reads": 11,
+    "github_failed_path_reads": 1,
+    "index_records_before": 875,
+    "index_records_expected_after": 888
+  },
+  "candidates": [
+    {
+      "id": "kaiban-ai-engineer-junior",
+      "company": "Kaiban",
+      "title": "AI Engineer (Junior)",
+      "url": "https://www.kaiban.io/careers/ai-engineer-junior",
+      "status": "avaliada; condicional",
+      "group": "conditional",
+      "priority": "alta"
+    },
+    {
+      "id": "skillbourg-axnzitddiw",
+      "company": "Skillbourg",
+      "title": "Junior Backend Developer (Python) — Brazil",
+      "url": "https://skillbourg.com/en/jobs/junior-backend-developer-python-brazil-skillbourg-axnzitddiw",
+      "status": "avaliada; condicional",
+      "group": "conditional",
+      "priority": "alta"
+    },
+    {
+      "id": "greenhouse-nortal-5286444007",
+      "company": "Nortal",
+      "title": "(EG0076) Senior Python Engineer",
+      "url": "https://job-boards.greenhouse.io/nortal/jobs/5286444007",
+      "status": "avaliada; condicional",
+      "group": "conditional",
+      "priority": "média"
+    },
+    {
+      "id": "greenhouse-admios-5751446002",
+      "company": "Admios",
+      "title": "Python Cloud Engineer",
+      "url": "https://job-boards.greenhouse.io/admios/jobs/5751446002",
+      "status": "avaliada; condicional",
+      "group": "conditional",
+      "priority": "média-baixa"
+    },
+    {
+      "id": "lever-ryzlabs-5318e96e-f58b-439c-8172-a812def9e38f",
+      "company": "RYZ Labs",
+      "title": "Principal AI Engineer",
+      "url": "https://jobs.lever.co/RyzLabs/5318e96e-f58b-439c-8172-a812def9e38f",
+      "status": "avaliada; condicional",
+      "group": "conditional",
+      "priority": "baixa"
+    },
+    {
+      "id": "ashby-superhuman-b10a5c44-00a5-4887-879f-05c795d5660b",
+      "company": "Superhuman",
+      "title": "AI Engineer — Superhuman Mail",
+      "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/b10a5c44-00a5-4887-879f-05c795d5660b",
+      "status": "pendente de validação da fonte",
+      "group": "pending",
+      "priority": null
+    },
+    {
+      "id": "ashby-globaltalentco-141a52e8-050a-4761-8d5d-746f1a592efb",
+      "company": "The Global Talent Co.",
+      "title": "GTM Engineer / AI Engineer",
+      "url": "https://jobs.ashbyhq.com/the-global-talent-co/141a52e8-050a-4761-8d5d-746f1a592efb",
+      "status": "pendente de validação da fonte",
+      "group": "pending",
+      "priority": null
+    },
+    {
+      "id": "ashby-latamcent-c8f11923-0c55-459a-8f1e-ea732b7e8b12",
+      "company": "LatamCent",
+      "title": "AI Engineer — Main Street AI Advisors",
+      "url": "https://jobs.ashbyhq.com/latamcent/c8f11923-0c55-459a-8f1e-ea732b7e8b12/",
+      "status": "pendente de validação da fonte",
+      "group": "pending",
+      "priority": null
+    },
+    {
+      "id": "ashby-empirical-04d6119a-002c-49fa-8b93-52db930d7cca",
+      "company": "Empirical",
+      "title": "OB Lead AI Engineer",
+      "url": "https://jobs.ashbyhq.com/empirical/04d6119a-002c-49fa-8b93-52db930d7cca",
+      "status": "pendente de validação da fonte",
+      "group": "pending",
+      "priority": null
+    },
+    {
+      "id": "workable-workana-oAZzuRFtToiXAfGyck4YuK",
+      "company": "Workana",
+      "title": "AI Engineer",
+      "url": "https://jobs.workable.com/view/oAZzuRFtToiXAfGyck4YuK/remote-ai-engineer-in-s%C3%A3o-paulo-at-workana",
+      "status": "pendente de validação da fonte",
+      "group": "pending",
+      "priority": null
+    },
+    {
+      "id": "workable-weekday-0B1CB53100",
+      "company": "Weekday AI",
+      "title": "Generalist (Brazil)",
+      "url": "https://apply.workable.com/weekday-1/j/0B1CB53100/",
+      "status": "pendente de validação da fonte",
+      "group": "pending",
+      "priority": null
+    },
+    {
+      "id": "hsnlabs-ai-engineer-jr",
+      "company": "hsnlabs",
+      "title": "AI Engineer Jr. — AI Agents",
+      "url": "https://hsnlabs.ai/en/careers/ai-engineer-jr/",
+      "status": "fora do ranking; híbrida",
+      "group": "excluded",
+      "priority": null
+    },
+    {
+      "id": "hsnlabs-forward-deployed-engineer",
+      "company": "hsnlabs",
+      "title": "Forward Deployed Engineer",
+      "url": "https://hsnlabs.ai/en/careers/forward-deployed-engineer/",
+      "status": "fora do ranking; híbrida",
+      "group": "excluded",
+      "priority": null
+    }
+  ],
+  "github_files": [
+    {
+      "url": "https://github.com/Baldros/TeamLeader/blob/main/agent.py",
+      "sha": "bbadfd18087cd5c0605f9d5d58c8080e0f50ba62",
+      "requested_lines": "1–180",
+      "observation": "Composição do agente via create_agent, middleware e modelo injetado."
+    },
+    {
+      "url": "https://github.com/Baldros/TeamLeader/blob/main/tools.py",
+      "sha": "33095d667938e6f48fb64efc8fe0a40007a4e9ab",
+      "requested_lines": "1–230",
+      "observation": "Delegação via HostBridge e renderização de estados/falhas."
+    },
+    {
+      "url": "https://github.com/Baldros/TeamLeader/blob/main/tests/test_tools.py",
+      "sha": "afc7954a6b9137efb9e8f77c6e2186b2aa615941",
+      "requested_lines": "1–230",
+      "observation": "Testes de contrato, renderização e erro com FakeHost; condicionados a LangChain instalado."
+    },
+    {
+      "url": "https://github.com/Baldros/RagSystem/blob/main/src/rag_project/retrieval/hybrid.py",
+      "sha": "d62e172c3ae64222e6d19f1153ab2d8e35b333e2",
+      "requested_lines": "1–160",
+      "observation": "Recuperação lexical/vetorial, fusão RRF e persistência de trace."
+    },
+    {
+      "url": "https://github.com/Baldros/RagSystem/blob/main/src/rag_project/db/connection.py",
+      "sha": "baf8a6e8ca5a26beb22ab0e3d831c11d7faacd4f",
+      "requested_lines": "1–150",
+      "observation": "psycopg, registro pgvector e tratamento de conexão/execução SQL."
+    },
+    {
+      "url": "https://github.com/Baldros/RagSystem/blob/main/scripts/run_eval.py",
+      "sha": "f2b0c9926f719970a4ef539f943cc70c5be35815",
+      "requested_lines": "1–180",
+      "observation": "Fração de consultas com interseção de URLs esperadas; não avalia respostas de LLM."
+    },
+    {
+      "url": "https://github.com/Baldros/monitoring-system/blob/main/backend/app.py",
+      "sha": "d0538a478237b66f7554a517c915028cff10e661",
+      "requested_lines": "1–155 + 477–570",
+      "observation": "FastAPI, schemas Pydantic, DuckDB e endpoint paginado com validação de parâmetros."
+    },
+    {
+      "url": "https://github.com/Baldros/mcp-bacen/blob/main/src/bacen/client.ts",
+      "sha": "63fffe6806f19b911b6008f62811dc98bb3f48d8",
+      "requested_lines": "1–200",
+      "observation": "Cliente HTTP, limites, validação, paginação, proteção de origem de cursor e cache."
+    },
+    {
+      "url": "https://github.com/Baldros/mcp-bacen/blob/main/tests/client.test.ts",
+      "sha": "d71695dab5e1a723d11a2fb1089366d29570192a",
+      "requested_lines": "1–210",
+      "observation": "Testes Vitest de limites/cache/paginação e contratos MCP com respostas falsas."
+    },
+    {
+      "url": "https://github.com/Baldros/codex-mobile-app/blob/main/backend/src/pathPolicy.ts",
+      "sha": "dbc64ddcba784d4ff49865a98c066584bad7ee73",
+      "requested_lines": "1–180",
+      "observation": "Allowlist de caminhos; não é autenticação de usuário/aplicação."
+    }
+  ],
+  "deduplication": {
+    "searched": [
+      "shared history IDs/URLs/companies and relevant fichas",
+      "Kaiban, Skillbourg, Weekday and ATS identifiers"
+    ],
+    "existing_not_recommended": [
+      "FullStack application 10Dec",
+      "SearchApi application 11Dec",
+      "Enumerate application 11Dec",
+      "BriteCore application 11Dec and rejection 14Dec"
+    ],
+    "same_company_distinct_id": "LatamCent c8f11923 kept separate from historical hybrid 97e5befa",
+    "new_id_or_url_collisions": 0
+  },
+  "other_discovery_not_fully_assessed": [
+    "Scallex, Aworkado, RemJobs: discovery sources only; no exhaustive board coverage",
+    "Skillbourg other positions: not individually assessed; not counted as new records",
+    "hsnlabs intern: international criterion not established; no individual evaluation",
+    "RWS Spanish LATAM, Metal Toad talent bench, Sierra Studio: discovery only; no open-compatible recommendation",
+    "Atento secondary result had deadline 05Dec; no current primary validation",
+    "Older active 11Dec cohort was preserved without repeating its recommendations"
+  ],
+  "source_limits": [
+    "Ashby original URLs for Superhuman, Global Talent Co, LatamCent and Empirical inaccessible via web tool; not declared closed or open",
+    "Workana and Weekday official Workable pages returned no readable lines; no opening confirmation",
+    "Primary dates mostly unavailable; crawl dates are not publication dates",
+    "Skillbourg absolute eJobs dates are secondary; official relative publication not converted to an absolute date",
+    "No authenticated browser, LinkedIn profile or application form interaction used",
+    "LinkedIn people-search connector exposed; no supplemental personal-profile inspection necessary/performed",
+    "Not exhaustive internet, ATS, job-board or repository coverage"
+  ],
+  "checkpoint_recovery": {
+    "previous_completed_state": "2026-12-10T15:03:35Z",
+    "persisted_run_found": "oportunidades/execucoes/2026-12-11-busca-ativa.md",
+    "coverage_found": "oportunidades/coletas/2026-12-11-busca-ativa.json",
+    "action": "Preserve existing 11Dec records and advance only after the current run has been saved and verified"
+  },
+  "protected_files_sha256": {
+    "operacao/estado-email.json": "B5DBCD954D4F3599E75830850B518747E51EB54979C88C7B5A316F35586E7111",
+    "referencias/repositorios.md": "CE67870CAD1BCE9EEE5DD71AEE4C2F8711085856C131A055618BE2916742BF50"
+  }
+}

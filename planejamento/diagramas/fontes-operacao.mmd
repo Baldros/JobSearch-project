@@ -1,0 +1,102 @@
+erDiagram
+    direction LR
+    FLUXO {
+        int id PK
+        text codigo UK
+        text descricao
+        int checkpoint_atual_id FK
+        text versao
+    }
+    EXECUCAO {
+        int id PK
+        int fluxo_id FK
+        text iniciada_em___encerrada_em
+        text origem___estado
+        text estado_coleta
+        text estado_avaliacao
+        text limites
+    }
+    CONSULTA_COLETA {
+        int id PK
+        int execucao_id FK
+        text provedor___expressao
+        text janela_inicio___fim
+        text paginas___cursor
+        text resultado___esgotada
+    }
+    FONTE {
+        int id PK
+        text tipo___provedor
+        text chave_normalizada UK
+        text url_citavel
+        text registrada_em
+    }
+    MENSAGEM_GMAIL {
+        int fonte_id PK, FK
+        text conta
+        text message_id___thread_id
+        text recebida_em
+        text assunto___classificacao
+    }
+    OBSERVACAO_FONTE {
+        int id PK
+        int fonte_id FK
+        int execucao_id FK
+        text observada_em___resultado
+        text escopo___informacao_relevante
+    }
+    OCORRENCIA_OPORTUNIDADE {
+        int id PK
+        int oportunidade_id FK
+        int observacao_fonte_id FK
+        text titulo_no_alerta
+        text local_no_alerta
+        text quantidade_aparicoes
+    }
+    CHECKPOINT_FLUXO {
+        int id PK
+        int fluxo_id FK
+        int execucao_id FK
+        int anterior_id FK, UK
+        text janela_concluida_ate
+        text tipo___registrado_em___motivo
+    }
+    PENDENCIA {
+        int id PK
+        int oportunidade_id FK
+        int fonte_id FK
+        int repositorio_id FK
+        int aberta_execucao_id FK
+        text tipo___estado___motivo
+        text resolvida_em___resolucao
+    }
+    RESULTADO_CONSULTA {
+        int consulta_id PK, FK
+        int fonte_id PK, FK
+        text pagina___posicao
+        text encontrada_em
+    }
+    OPORTUNIDADE {
+        int id PK
+    }
+    REPOSITORIO {
+        int id PK
+    }
+    FLUXO ||..o{ EXECUCAO : "executa"
+    EXECUCAO ||..o{ CONSULTA_COLETA : "documenta"
+    FONTE ||--o| MENSAGEM_GMAIL : "especializa"
+    FONTE ||..o{ OBSERVACAO_FONTE : "observada"
+    EXECUCAO ||..o{ OBSERVACAO_FONTE : "consulta"
+    OBSERVACAO_FONTE ||..o{ OCORRENCIA_OPORTUNIDADE : "descobre"
+    OPORTUNIDADE ||..o{ OCORRENCIA_OPORTUNIDADE : "aparece"
+    FLUXO ||..o{ CHECKPOINT_FLUXO : "mantém"
+    EXECUCAO ||..o{ CHECKPOINT_FLUXO : "fundamenta"
+    EXECUCAO ||..o{ PENDENCIA : "abre"
+    OPORTUNIDADE |o..o{ OPORTUNIDADE : "canônica"
+    CHECKPOINT_FLUXO |o..o| CHECKPOINT_FLUXO : "anterior"
+    OPORTUNIDADE |o..o{ PENDENCIA : "alvo exclusivo"
+    FONTE |o..o{ PENDENCIA : "alvo exclusivo"
+    REPOSITORIO |o..o{ PENDENCIA : "alvo exclusivo"
+    CHECKPOINT_FLUXO |o..o| FLUXO : "marco atual"
+    CONSULTA_COLETA ||--o{ RESULTADO_CONSULTA : "retorna"
+    FONTE ||--o{ RESULTADO_CONSULTA : "encontrada"

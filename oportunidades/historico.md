@@ -6,6 +6,19 @@
 
 | ID | Empresa / cargo | Origens | Estado | Ficha |
 |---|---|---|---|---|
+| kaiban-ai-engineer-junior | Kaiban — AI Engineer (Junior) | busca ativa | avaliada; condicional | [Abrir](itens/kaiban-ai-engineer-junior.md) |
+| skillbourg-axnzitddiw | Skillbourg — Junior Backend Developer (Python) — Brazil | busca ativa | avaliada; condicional | [Abrir](itens/skillbourg-axnzitddiw.md) |
+| greenhouse-nortal-5286444007 | Nortal — (EG0076) Senior Python Engineer | busca ativa | avaliada; condicional | [Abrir](itens/greenhouse-nortal-5286444007.md) |
+| greenhouse-admios-5751446002 | Admios — Python Cloud Engineer | busca ativa | avaliada; condicional | [Abrir](itens/greenhouse-admios-5751446002.md) |
+| lever-ryzlabs-5318e96e-f58b-439c-8172-a812def9e38f | RYZ Labs — Principal AI Engineer | busca ativa | avaliada; condicional | [Abrir](itens/lever-ryzlabs-5318e96e-f58b-439c-8172-a812def9e38f.md) |
+| ashby-superhuman-b10a5c44-00a5-4887-879f-05c795d5660b | Superhuman — AI Engineer — Superhuman Mail | busca ativa | pendente de validação da fonte | [Abrir](itens/ashby-superhuman-b10a5c44-00a5-4887-879f-05c795d5660b.md) |
+| ashby-globaltalentco-141a52e8-050a-4761-8d5d-746f1a592efb | The Global Talent Co. — GTM Engineer / AI Engineer | busca ativa | pendente de validação da fonte | [Abrir](itens/ashby-globaltalentco-141a52e8-050a-4761-8d5d-746f1a592efb.md) |
+| ashby-latamcent-c8f11923-0c55-459a-8f1e-ea732b7e8b12 | LatamCent — AI Engineer — Main Street AI Advisors | busca ativa | pendente de validação da fonte | [Abrir](itens/ashby-latamcent-c8f11923-0c55-459a-8f1e-ea732b7e8b12.md) |
+| ashby-empirical-04d6119a-002c-49fa-8b93-52db930d7cca | Empirical — OB Lead AI Engineer | busca ativa | pendente de validação da fonte | [Abrir](itens/ashby-empirical-04d6119a-002c-49fa-8b93-52db930d7cca.md) |
+| workable-workana-oAZzuRFtToiXAfGyck4YuK | Workana — AI Engineer | busca ativa | pendente de validação da fonte | [Abrir](itens/workable-workana-oAZzuRFtToiXAfGyck4YuK.md) |
+| workable-weekday-0B1CB53100 | Weekday AI — Generalist (Brazil) | busca ativa | pendente de validação da fonte | [Abrir](itens/workable-weekday-0B1CB53100.md) |
+| hsnlabs-ai-engineer-jr | hsnlabs — AI Engineer Jr. — AI Agents | busca ativa | fora do ranking; híbrida | [Abrir](itens/hsnlabs-ai-engineer-jr.md) |
+| hsnlabs-forward-deployed-engineer | hsnlabs — Forward Deployed Engineer | busca ativa | fora do ranking; híbrida | [Abrir](itens/hsnlabs-forward-deployed-engineer.md) |
 | linkedin-4501310161 | Miner (via Jobbol) - Cientista de Dados Sênior | link do usuário | currículo anexado; aguarda aceite de cadastro/termos em 11/12 | [Abrir](itens/linkedin-4501310161.md) |
 | linkedin-4497322176 | Vindler — AI Engineer (Brazil) | e-mail + busca de validação | avaliada; condicional | [Abrir](itens/linkedin-4497322176.md) |
 | linkedin-4498624715 | BairesDev — ML Engineer - Remote Work | e-mail | pendente | [Abrir](itens/linkedin-4498624715.md) |
@@ -800,7 +813,7 @@
 
 | linkedin-4498939253 | SearchApi — AI Loop Engineer | busca ativa + e-mail | candidatura enviada em 11/12 | [Abrir](itens/linkedin-4498939253.md) |
 | greenhouse-enumerate-4471039009 | Enumerate — Full Stack AI Engineer | busca ativa | candidatura enviada em 11/12 | [Abrir](itens/greenhouse-enumerate-4471039009.md) |
-| linkedin-4297221231 | BriteCore — Senior Python Backend Engineer | busca ativa + e-mail | candidatura enviada em 11/12 | [Abrir](itens/linkedin-4297221231.md) |
+| linkedin-4297221231 | BriteCore — Senior Python Backend Engineer | busca ativa + e-mail | candidatura não prosseguiu; negativa Gmail | [Abrir](itens/linkedin-4297221231.md) |
 | linkedin-4499600270 | Google — Forward Deployed Engineer, Gen AI | usuário + e-mail | avaliada em 11/12; remoto Brasil; candidatura não enviada | [Abrir](itens/linkedin-4499600270.md) |
 | techlumas-ai-ml-engineer | Techlumas — AI/ML Engineer | busca ativa | avaliada; condicional | [Abrir](itens/techlumas-ai-ml-engineer.md) |
 | greenhouse-sportygroup-5030656101 | Sporty Group — Applied AI Engineer (LLM) | busca ativa | incompatível; geografia EMEA | [Abrir](itens/greenhouse-sportygroup-5030656101.md) |
@@ -850,7 +863,7 @@
 | linkedin-4500895194 | Tata Consultancy Services — AI/ML Engineer \| Data Science & MLOps | e-mail | avaliada; condicional | [Abrir](itens/linkedin-4500895194.md) |
 | linkedin-4498770366 | WayCarbon — Estágio em Qualidade (QA) - Vaga afirmativa para pessoas negras | e-mail | avaliada; condicional acadêmica/afirmativa | [Abrir](itens/linkedin-4498770366.md) |
 | linkedin-4499789193 | Docusign — Intern - Cloud Platform Engineer | e-mail | pendente | [Abrir](itens/linkedin-4499789193.md) |
-| linkedin-4501074526 | Fingu — Estagiário de suporte ao cliente | e-mail | pendente | [Abrir](itens/linkedin-4501074526.md) |
+| linkedin-4501074526 | Fingu — Estagiário de suporte ao cliente | e-mail | avaliada; restrição SP incompatível com residência registrada | [Abrir](itens/linkedin-4501074526.md) |
 | linkedin-4498768391 | Robert Half — Especialista de TI | e-mail | pendente | [Abrir](itens/linkedin-4498768391.md) |
 | linkedin-4498777150 | Grupo GSH — Assistente de TI - Rio de Janeiro - RJ | e-mail | pendente | [Abrir](itens/linkedin-4498777150.md) |
 | linkedin-4501027657 | CI&T — [MID AI Engineer | e-mail | pausada para revisão do usuário; não enviada | [Abrir](itens/linkedin-4501027657.md) |
@@ -860,7 +873,7 @@
 | linkedin-4501570258 | Samsung Brasil — Estágio em AX Innovation | e-mail | descartada pelo usuário em 13/12; estágio | [Abrir](itens/linkedin-4501570258.md) |
 | linkedin-4500576754 | Qualcomm — AI & Datacenter Business Development Intern (São Paulo) | e-mail | descartada pelo usuário em 13/12; estágio | [Abrir](itens/linkedin-4500576754.md) |
 | linkedin-4491921015 | Arcadis — ESTAGIARIO(A)_ENGENHARIAS - 6518 | e-mail | descartada pelo usuário em 13/12; estágio | [Abrir](itens/linkedin-4491921015.md) |
-| linkedin-4501384832 | PRIO — Consultor(a) de Sistemas (PJ) | e-mail | candidatura enviada em 13/12; Gupy confirmada | [Abrir](itens/linkedin-4501384832.md) |
+| linkedin-4501384832 | PRIO — Consultor(a) de Sistemas (PJ) | e-mail | enviada; teste obrigatório solicitado; conclusão não verificada | [Abrir](itens/linkedin-4501384832.md) |
 | linkedin-4501521853 | Talkpush — Solutions Engineer — Brazil (Remote) | e-mail | 5/10 perguntas; aguarda espanhol e entrevista | [Abrir](itens/linkedin-4501521853.md) |
 | linkedin-4501562431 | Capco — Consultor Especialista em Transformação Digital II - Rio de Janeiro - Híbrido | e-mail | candidatura enviada em 13/12; Greenhouse confirmado | [Abrir](itens/linkedin-4501562431.md) |
 | linkedin-4501335385 | Digital Hunters / InfoJobs — Analista De TI | e-mail | aguarda login; não enviada | [Abrir](itens/linkedin-4501335385.md) |
@@ -874,7 +887,26 @@
 | linkedin-4501525590 | Grupo IOB — Engenheiro(a) de IA Sênior | e-mail | candidatura enviada em 13/12; Quickin confirmado | [Abrir](itens/linkedin-4501525590.md) |
 | catho-38616088 | Cliente / site Innolevels — Engenheiro(a) de IA | e-mail | candidatura enviada em 13/12; CV enviado | [Abrir](itens/catho-38616088.md) |
 
+| linkedin-4491971049 | UL Solutions — Renewable Energy Engineering Intern | e-mail | pendente | [Abrir](itens/linkedin-4491971049.md) |
+| linkedin-4501591935 | Empresa Confidencial — ESTÁGIO - ARQUITETURA / ENGENHARIA \| HOME OFFICE (COD 46789) | e-mail | pendente | [Abrir](itens/linkedin-4501591935.md) |
+| linkedin-4501724622 | Crewlia — AI/ML Engineer, Internal Platforms (Remote) | e-mail | avaliada; condicional | [Abrir](itens/linkedin-4501724622.md) |
+| linkedin-4493222386 | FullStack — Junior Forward Deployed AI Engineer - AI/ML & Data Track - Remote - Latin America | e-mail | avaliada; condicional | [Abrir](itens/linkedin-4493222386.md) |
+| linkedin-4482227146 | VMB Invest — Estágio em Assessoria de Investimentos (Rio de Janeiro) | e-mail | pendente | [Abrir](itens/linkedin-4482227146.md) |
+| linkedin-4501711107 | Crewlia — Professional Gamer (Remote) | e-mail | avaliada; condicional | [Abrir](itens/linkedin-4501711107.md) |
+| linkedin-4449302552 | Lojas Renner S.A. — \|Inauguração - Renner\| Loja de Rua Tijuca/RJ | e-mail | pendente | [Abrir](itens/linkedin-4449302552.md) |
+| linkedin-4501704299 | Crewlia — Video Recording Contributor (Remote) | e-mail | pendente | [Abrir](itens/linkedin-4501704299.md) |
+| linkedin-4499159607 | Medic-Life Consultoria — Estagiário de serviços financeiros | e-mail | pendente | [Abrir](itens/linkedin-4499159607.md) |
+| linkedin-4501713425 | Skeelo — Product Builder Specialist \| IA & Business Systems | e-mail | avaliada; condicional | [Abrir](itens/linkedin-4501713425.md) |
+| linkedin-4500188677 | MJV Technology & Innovation — Pessoa Engenheira de IA | e-mail | avaliada; condicional | [Abrir](itens/linkedin-4500188677.md) |
+| linkedin-4487027402 | Nutanix — AI Agent Engineer (Brazil) | e-mail | avaliada; condicional | [Abrir](itens/linkedin-4487027402.md) |
+| linkedin-4500445843 | BEON.tech — AI Engineer | e-mail | avaliada; condicional; possível duplicata Workable | [Abrir](itens/linkedin-4500445843.md) |
+| catho-38408206 | RHF Barreiras - Centro — Analista de Engenharia/Arquitetura - PJ | e-mail | pendente | [Abrir](itens/catho-38408206.md) |
+
 ## Execuções
+
+- [2026-12-14 — busca ativa internacional](execucoes/2026-12-14-busca-ativa.md).
+
+- [2026-12-14 — coleta incremental, avaliações e retornos por e-mail](execucoes/2026-12-14-email.md).
 
 - [2026-12-13 — candidaturas solicitadas pelo usuário](execucoes/2026-12-13-candidaturas.md).
 

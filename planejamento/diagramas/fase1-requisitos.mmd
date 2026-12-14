@@ -1,0 +1,70 @@
+erDiagram
+    direction LR
+    REVISAO_ANUNCIO {
+        int id PK
+        int oportunidade_id FK
+        int observacao_principal_id FK
+        text observada_em___publicada_em
+        text titulo___empresa_declarada
+        text modalidade___vinculo___jornada
+        text sobreposicao_fuso___prazo
+        text situacao_anuncio___resumo
+        text hash_conteudo
+    }
+    RESTRICAO_GEOGRAFICA {
+        int id PK
+        int revisao_id FK
+        int observacao_fonte_id FK
+        text regra___abrangencia___pais_iso
+        text regiao___texto_fonte
+        text hash_declaracao
+    }
+    REMUNERACAO {
+        int id PK
+        int revisao_id FK
+        int observacao_fonte_id FK
+        text moeda___periodicidade
+        text minimo___maximo___natureza
+        text texto_fonte
+        text hash_declaracao
+    }
+    GRUPO_REQUISITO {
+        int id PK
+        int revisao_id FK
+        text ordem___operador___importancia
+        text hash_conteudo
+    }
+    REQUISITO {
+        int id PK
+        int grupo_id FK
+        int observacao_fonte_id FK
+        text ordem___categoria___enunciado
+        text hash_conteudo
+    }
+    TEMA {
+        int id PK
+        text codigo UK
+        text nome___categoria
+    }
+    REQUISITO_TEMA {
+        int requisito_id PK, FK
+        int tema_id PK, FK
+        text criterio_classificacao
+    }
+    OPORTUNIDADE {
+        int id PK
+    }
+    OBSERVACAO_FONTE {
+        int id PK
+    }
+    OPORTUNIDADE ||..o{ REVISAO_ANUNCIO : "versionada"
+    OBSERVACAO_FONTE ||..o{ REVISAO_ANUNCIO : "declara"
+    REVISAO_ANUNCIO ||..o{ RESTRICAO_GEOGRAFICA : "restringe"
+    OBSERVACAO_FONTE ||..o{ RESTRICAO_GEOGRAFICA : "origem"
+    REVISAO_ANUNCIO ||..o{ REMUNERACAO : "oferece"
+    OBSERVACAO_FONTE ||..o{ REMUNERACAO : "origem"
+    REVISAO_ANUNCIO ||..o{ GRUPO_REQUISITO : "exige"
+    GRUPO_REQUISITO ||..|{ REQUISITO : "agrupa"
+    OBSERVACAO_FONTE ||..o{ REQUISITO : "origem"
+    REQUISITO ||--o{ REQUISITO_TEMA : "classificado"
+    TEMA ||--o{ REQUISITO_TEMA : "normaliza"

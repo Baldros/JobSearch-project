@@ -1,0 +1,51 @@
+erDiagram
+    direction LR
+    LOTE_IMPORTACAO {
+        int id PK
+        text iniciado_em___finalizado_em
+        text versao_importador
+        text commit_origem
+        text estado___conclusao
+    }
+    ITEM_IMPORTACAO {
+        int id PK
+        int lote_id FK
+        text caminho_original___tipo
+        text sha256___formato_detectado
+        text estado___resultado_assimilacao
+        text destino_instrucao
+        text validado_em___descarte_liberado_em
+    }
+    CONFLITO_MIGRACAO {
+        int id PK
+        int lote_id FK
+        int oportunidade_id FK
+        int fluxo_id FK
+        int repositorio_id FK
+        text tipo___descricao___estado
+        text decisao___resolvido_em
+    }
+    VALOR_CONFLITANTE {
+        int id PK
+        int conflito_id FK
+        int item_importacao_id FK
+        text localizador_origem
+        text declaracao___data_declarada
+    }
+    OPORTUNIDADE {
+        int id PK
+    }
+    FLUXO {
+        int id PK
+    }
+    REPOSITORIO {
+        int id PK
+    }
+    LOTE_IMPORTACAO ||..o{ ITEM_IMPORTACAO : "assimila"
+    LOTE_IMPORTACAO ||..o{ CONFLITO_MIGRACAO : "identifica"
+    CONFLITO_MIGRACAO ||..|{ VALOR_CONFLITANTE : "preserva min_2"
+    ITEM_IMPORTACAO ||..o{ VALOR_CONFLITANTE : "declara"
+    OPORTUNIDADE |o..o{ OPORTUNIDADE : "canônica"
+    OPORTUNIDADE |o..o{ CONFLITO_MIGRACAO : "alvo exclusivo"
+    FLUXO |o..o{ CONFLITO_MIGRACAO : "alvo exclusivo"
+    REPOSITORIO |o..o{ CONFLITO_MIGRACAO : "alvo exclusivo"

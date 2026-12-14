@@ -2,55 +2,159 @@
   "version": 1,
   "timezone": "America/Sao_Paulo",
   "prefer_posted_within_days": 14,
-  "last_completed_run_at": "2026-12-10T15:03:35Z",
+  "last_completed_run_at": "2026-12-14T13:09:16Z",
   "last_sample_test_date": "2026-12-09",
-  "note": "Primeira busca ativa diversificada concluída com limites de fonte registrados. Fichas compartilhadas prevalecem sobre listas pendentes antigas. Notificar somente descobertas ou mudanças materiais.",
-  "last_run_report": "oportunidades/execucoes/2026-12-10-busca-ativa.md",
+  "note": "Busca ativa de 14/12 registrada e validada antes deste avanço. Recuperada referência à rodada persistida de 11/12, cujo checkpoint não fora avançado. Recomendações dependem de evidências datadas da vaga; notificar somente novidades materiais.",
+  "last_run_report": "oportunidades/execucoes/2026-12-14-busca-ativa.md",
   "last_run": {
     "automation_id": "5fb09260-eb82-4fa6-aeb6-3875e64dc0bf",
-    "started_at": "2026-12-10T12:59:42.502Z",
-    "completed_at": "2026-12-10T15:03:35Z",
+    "started_at": "2026-12-14T12:59:54.751Z",
+    "completed_at": "2026-12-14T13:09:16Z",
     "coverage_status": "completed_with_documented_source_limits",
-    "candidates_recorded": 10,
-    "new_records": 8,
-    "existing_records_updated": 2,
+    "candidates_recorded": 13,
+    "new_records": 13,
+    "existing_records_updated": 0,
     "conditional_evaluations": 5,
-    "excluded_from_open_compatible_ranking": 4,
-    "talent_pools": 1,
-    "indexed_records_after_run": 797,
-    "github_repositories_read": 6,
-    "github_files_read": 9,
-    "linkedin_authenticated_pages_read": 4,
-    "duplicates_avoided": 2,
-    "evidence_file": "oportunidades/evidencias/2026-12-10-busca-ativa.md",
-    "discoveries_file": "referencias/descobertas/2026-12-10-busca-ativa.md"
+    "geography_modality_compatible": 4,
+    "geography_uncertain": 1,
+    "pending_primary_validation": 6,
+    "excluded_from_open_compatible_ranking": 2,
+    "indexed_records_after_run": 888,
+    "github_repositories_read": 5,
+    "github_files_read": 10,
+    "browser_pages_read": 0,
+    "evidence_file": "oportunidades/evidencias/2026-12-14-busca-ativa.md",
+    "discoveries_file": "referencias/descobertas/2026-12-14-busca-ativa.md",
+    "coverage_file": "oportunidades/coletas/2026-12-14-busca-ativa.json",
+    "local_validation": {
+      "candidate_files": 13,
+      "markdown_files": 16,
+      "links_checked": 36,
+      "email_state_and_shared_map_sha256_unchanged": true
+    }
   },
   "pending_followups": [
     {
-      "id": "linkedin-4493232099",
-      "reason": "Confirmar requisitos de formação, certificações, inglês e condições de contratação."
-    },
-    {
-      "id": "linkedin-4498939253",
-      "reason": "Confirmar inglês, operação em produção, evals/custos e condições de contratação."
-    },
-    {
-      "id": "greenhouse-enumerate-4471039009",
-      "reason": "Confirmar tempo profissional, inglês e contexto cloud/produção."
-    },
-    {
-      "id": "linkedin-4297221231",
-      "reason": "Confirmar formação, períodos profissionais e contexto SaaS/cloud."
-    },
-    {
       "id": "techlumas-ai-ml-engineer",
       "reason": "Verificar empresa contratante, contrato e requisitos de produção."
+    },
+    {
+      "id": "breezy-ruvixx-51b217d7eb04",
+      "reason": "Pendência preservada da rodada persistida de 11/12; consultar ficha para condição. Não reavaliada em 14/12.",
+      "last_evaluated_date": "2026-12-11"
+    },
+    {
+      "id": "workable-azumo-37A90941C3",
+      "reason": "Pendência preservada da rodada persistida de 11/12; consultar ficha para condição. Não reavaliada em 14/12.",
+      "last_evaluated_date": "2026-12-11"
+    },
+    {
+      "id": "workable-azumo-95E09FC57F",
+      "reason": "Pendência preservada da rodada persistida de 11/12; consultar ficha para condição. Não reavaliada em 14/12.",
+      "last_evaluated_date": "2026-12-11"
+    },
+    {
+      "id": "recruitee-somnio-senior-go-developer",
+      "reason": "Pendência preservada da rodada persistida de 11/12; consultar ficha para condição. Não reavaliada em 14/12.",
+      "last_evaluated_date": "2026-12-11"
+    },
+    {
+      "id": "greenhouse-enveritas-4006514008",
+      "reason": "Pendência preservada da rodada persistida de 11/12; consultar ficha para condição. Não reavaliada em 14/12.",
+      "last_evaluated_date": "2026-12-11"
+    },
+    {
+      "id": "smartrecruiters-applaudo-744000159937799",
+      "reason": "Pendência preservada da rodada persistida de 11/12; consultar ficha para condição. Não reavaliada em 14/12.",
+      "last_evaluated_date": "2026-12-11"
+    },
+    {
+      "id": "workable-beon-6H4jRC28Pn1KyccGVvoE2F",
+      "reason": "Pendência preservada da rodada persistida de 11/12; consultar ficha para condição. Não reavaliada em 14/12.",
+      "last_evaluated_date": "2026-12-11"
+    },
+    {
+      "id": "ashby-fal-753e484e-64ed-498e-85eb-263319827da3",
+      "reason": "Pendência preservada da rodada persistida de 11/12; consultar ficha para condição. Não reavaliada em 14/12.",
+      "last_evaluated_date": "2026-12-11"
+    },
+    {
+      "id": "kaiban-ai-engineer-junior",
+      "reason": "Priorizar revisão do portfólio para esta vaga e confirmar contrato/remuneração/horários.",
+      "last_evaluated_date": "2026-12-14"
+    },
+    {
+      "id": "skillbourg-axnzitddiw",
+      "reason": "Validar horário e contratação B2B; apresentar API/SQL/testes concretos.",
+      "last_evaluated_date": "2026-12-14"
+    },
+    {
+      "id": "greenhouse-nortal-5286444007",
+      "reason": "Checar cloud, autenticação e escopo de entrevistas antes de priorizar candidatura.",
+      "last_evaluated_date": "2026-12-14"
+    },
+    {
+      "id": "greenhouse-admios-5751446002",
+      "reason": "Confirmar entregas reais, cloud e condições contratuais antes de avançar.",
+      "last_evaluated_date": "2026-12-14"
+    },
+    {
+      "id": "lever-ryzlabs-5318e96e-f58b-439c-8172-a812def9e38f",
+      "reason": "Esclarecer Brasil e requisitos essenciais antes de aprofundar.",
+      "last_evaluated_date": "2026-12-14"
+    },
+    {
+      "id": "ashby-superhuman-b10a5c44-00a5-4887-879f-05c795d5660b",
+      "reason": "Confirmar fonte primária, abertura e condições antes de avaliar requisitos.",
+      "last_evaluated_date": "2026-12-14"
+    },
+    {
+      "id": "ashby-globaltalentco-141a52e8-050a-4761-8d5d-746f1a592efb",
+      "reason": "Confirmar fonte primária, abertura e condições antes de avaliar requisitos.",
+      "last_evaluated_date": "2026-12-14"
+    },
+    {
+      "id": "ashby-latamcent-c8f11923-0c55-459a-8f1e-ea732b7e8b12",
+      "reason": "Confirmar fonte primária, abertura e condições antes de avaliar requisitos.",
+      "last_evaluated_date": "2026-12-14"
+    },
+    {
+      "id": "ashby-empirical-04d6119a-002c-49fa-8b93-52db930d7cca",
+      "reason": "Confirmar fonte primária, abertura e condições antes de avaliar requisitos.",
+      "last_evaluated_date": "2026-12-14"
+    },
+    {
+      "id": "workable-workana-oAZzuRFtToiXAfGyck4YuK",
+      "reason": "Confirmar fonte primária, abertura e condições antes de avaliar requisitos.",
+      "last_evaluated_date": "2026-12-14"
+    },
+    {
+      "id": "workable-weekday-0B1CB53100",
+      "reason": "Confirmar fonte primária, abertura e condições antes de avaliar requisitos.",
+      "last_evaluated_date": "2026-12-14"
     }
   ],
   "source_limits": [
-    "LatamCent: detalhes somente indexados; abertura atual não confirmada.",
-    "Ashby SearchApi e Lever: validação direta incompleta; LinkedIn autenticado confirmou anúncio SearchApi e BriteCore.",
-    "Datas relativas divergentes entre índice web e sessão atual; sem data original inferida.",
-    "MCP Social Media indisponível."
-  ]
+    "Ashby original URLs for Superhuman, Global Talent Co, LatamCent and Empirical inaccessible via web tool; not declared closed or open",
+    "Workana and Weekday official Workable pages returned no readable lines; no opening confirmation",
+    "Primary dates mostly unavailable; crawl dates are not publication dates",
+    "Skillbourg absolute eJobs dates are secondary; official relative publication not converted to an absolute date",
+    "No authenticated browser, LinkedIn profile or application form interaction used",
+    "LinkedIn people-search connector exposed; no supplemental personal-profile inspection necessary/performed",
+    "Not exhaustive internet, ATS, job-board or repository coverage"
+  ],
+  "checkpoint_recovery": {
+    "detected_at": "2026-12-14T13:09:16Z",
+    "previous_checkpoint": "2026-12-10T15:03:35Z",
+    "persisted_report": "oportunidades/execucoes/2026-12-11-busca-ativa.md",
+    "persisted_coverage": "oportunidades/coletas/2026-12-11-busca-ativa.json",
+    "action": "Preservados artefatos e pendências de 11/12; deduplicação usou o índice atual. Avanço para rodada 14/12 somente após validação.",
+    "retired_preapplication_followups": [
+      "linkedin-4493232099",
+      "linkedin-4498939253",
+      "greenhouse-enumerate-4471039009",
+      "linkedin-4297221231"
+    ],
+    "reason": "FullStack, SearchApi e Enumerate já enviadas; BriteCore teve negativa por e-mail."
+  }
 }

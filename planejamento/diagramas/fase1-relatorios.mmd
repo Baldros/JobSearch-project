@@ -1,0 +1,89 @@
+erDiagram
+    direction LR
+    RODADA {
+        int id PK
+        text chave_origem UK
+        text tipo_busca___iniciada_em___fim
+        text janela_inicio___fim
+        text criterios_aplicados___versao_criterios
+        text cobertura_declarada___limites
+    }
+    RESUMO_RODADA {
+        int id PK
+        int rodada_id FK
+        text versao___hash_conteudo
+        text origem_declaracao___universo_referencia
+        text mensagens_lidas___oportunidades_distintas
+        text novas___retomadas
+        text avaliacoes_completas___preliminares
+        text pendentes___fontes_inacessiveis
+    }
+    RELATORIO {
+        int id PK
+        int rodada_id FK
+        int resumo_rodada_id FK
+        text versao___produzido_em___titulo
+        text hash_conteudo
+        text sintese___conclusoes___limitacoes
+        text cobertura_participantes
+    }
+    ITEM_RELATORIO {
+        int relatorio_id PK, FK
+        int oportunidade_id PK, FK
+        int revisao_id FK
+        int avaliacao_id FK
+        text participacao___nova_na_rodada
+        text nivel_informacao___tratamento
+        text grupo_destaque___ordem
+        text justificativa
+    }
+    FONTE {
+        int id PK
+        text tipo___provedor
+        text chave_normalizada UK
+        text url_citavel
+        text escopo_identificacao
+    }
+    OBSERVACAO_FONTE {
+        int id PK
+        text chave_observacao
+        int fonte_id FK
+        int rodada_id FK
+        text observada_em___resultado_acesso
+        text tipo_inspecao___alcance
+        text informacao_relevante
+    }
+    OPORTUNIDADE {
+        int id PK
+        text tipo___criada_em
+        text arquivada_em
+    }
+    IDENTIFICADOR_OPORTUNIDADE {
+        int id PK
+        int oportunidade_id FK
+        text provedor___escopo___valor
+        text confirmado_em
+    }
+    OCORRENCIA_OPORTUNIDADE {
+        int id PK
+        int oportunidade_id FK
+        int observacao_fonte_id FK
+        text titulo_no_alerta___local_no_alerta
+        text papel_na_rodada
+    }
+    AVALIACAO {
+        int id PK
+    }
+    RODADA ||..o{ RELATORIO : "origina"
+    RODADA ||..o{ RESUMO_RODADA : "registra contagens"
+    RESUMO_RODADA |o..o{ RELATORIO : "publica"
+    RELATORIO ||--o{ ITEM_RELATORIO : "inclui"
+    OPORTUNIDADE ||--o{ ITEM_RELATORIO : "participa"
+    AVALIACAO |o--o{ ITEM_RELATORIO : "apresentada"
+    FONTE ||..o{ OBSERVACAO_FONTE : "observada"
+    RODADA ||..o{ OBSERVACAO_FONTE : "contextualiza"
+    OPORTUNIDADE ||..o{ IDENTIFICADOR_OPORTUNIDADE : "identificada"
+    OPORTUNIDADE ||..o{ OCORRENCIA_OPORTUNIDADE : "aparece"
+    OBSERVACAO_FONTE ||..o{ OCORRENCIA_OPORTUNIDADE : "contém"
+    OPORTUNIDADE ||..o{ AVALIACAO : "avaliada"
+    RODADA ||..o{ AVALIACAO : "registra"
