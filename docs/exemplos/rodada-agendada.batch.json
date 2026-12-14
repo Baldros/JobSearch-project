@@ -1,0 +1,22 @@
+[
+  {"op":"create","entity":"rodada","as":"r","data":{"chave_origem":"exemplo:agendada:1","tipo_busca":"email","cobertura_declarada":"parcial","criterios_aplicados":"Exemplo fictício; não executar na base operacional."}},
+  {"op":"create","entity":"oportunidade","as":"o","data":{"identificadores":[{"provedor":"exemplo","escopo":"agendamento","valor":"vaga-1"}]}},
+  {"op":"create","entity":"fonte","as":"f","data":{"tipo":"anuncio","provedor":"example.org","chave_normalizada":"url:https://example.org/jobs/1","url_citavel":"https://example.org/jobs/1"}},
+  {"op":"create","entity":"observacao_fonte","as":"obs","data":{"fonte_id":{"$ref":"f.id"},"rodada_id":{"$ref":"r.id"},"chave_observacao":"descricao:1","resultado_acesso":"especifica","alcance":"Descrição fictícia para validar o CRUD."}},
+  {"op":"create","entity":"ocorrencia_oportunidade","data":{"oportunidade_id":{"$ref":"o.id"},"observacao_fonte_id":{"$ref":"obs.id"},"papel_na_rodada":"descoberta"}},
+  {"op":"create","entity":"revisao_anuncio","as":"rev","data":{"oportunidade_id":{"$ref":"o.id"},"observacao_principal_id":{"$ref":"obs.id"},"titulo":"Backend fictício","_conteudo":{"titulo":"Backend fictício","grupos":[{"operador":"todos","importancia":"essencial","requisitos":["Python"]}]}}},
+  {"op":"create","entity":"grupo_requisito","as":"g","data":{"revisao_id":{"$ref":"rev.id"},"ordem":0,"operador":"todos","importancia":"essencial","_conteudo":{"operador":"todos","importancia":"essencial","requisitos":["Python"]}}},
+  {"op":"create","entity":"requisito","as":"q","data":{"grupo_id":{"$ref":"g.id"},"observacao_fonte_id":{"$ref":"obs.id"},"ordem":0,"enunciado":"Python"}},
+  {"op":"create","entity":"avaliacao","as":"a","data":{"chave_avaliacao":"exemplo:agendada:1:vaga-1","rodada_id":{"$ref":"r.id"},"oportunidade_id":{"$ref":"o.id"},"revisao_id":{"$ref":"rev.id"},"estado":"completa","elegibilidade":"condicional","justificativa":"Exemplo sem evidência real; requisito permanece desconhecido.","_conteudo":{"revisao_id":{"$ref":"rev.id"},"estado":"completa","elegibilidade":"condicional","justificativa":"Exemplo sem evidência real; requisito permanece desconhecido.","resultados":[{"requisito":"Python","conclusao":"desconhecido","fundamentacao":"Nenhum código real consultado neste exemplo."}],"sugestoes":[{"tipo":"verificar_informacao","acao":"Verificar informação antes de priorizar."}]}}},
+  {"op":"create","entity":"resultado_requisito","data":{"avaliacao_id":{"$ref":"a.id"},"requisito_id":{"$ref":"q.id"},"conclusao":"desconhecido","fundamentacao":"Nenhum código real consultado neste exemplo."}},
+  {"op":"create","entity":"sugestao_melhoria","as":"s","data":{"chave_sugestao":"exemplo:agendada:1:vaga-1:verificar","rodada_id":{"$ref":"r.id"},"avaliacao_id":{"$ref":"a.id"},"tipo":"verificar_informacao","acao_sugerida":"Verificar informação antes de priorizar."}},
+  {"op":"create","entity":"resumo_rodada","as":"res","data":{"rodada_id":{"$ref":"r.id"},"novas":1,"oportunidades_distintas":1,"avaliacoes_completas":1}},
+  {"op":"create","entity":"relatorio","as":"rel","data":{"rodada_id":{"$ref":"r.id"},"resumo_rodada_id":{"$ref":"res.id"},"titulo":"Rodada fictícia da CLI","sintese":"Uma nova oportunidade; uma avaliação com requisito desconhecido.","cobertura_participantes":"completa","_conteudo":{"sintese":"Uma nova oportunidade; uma avaliação com requisito desconhecido.","resumo_id":{"$ref":"res.id"},"cobertura_participantes":"completa","participantes":[{"oportunidade_id":{"$ref":"o.id"},"revisao_id":{"$ref":"rev.id"},"avaliacao_id":{"$ref":"a.id"},"nova_na_rodada":1,"tratamento":"avaliada"}],"sugestoes":[{"$ref":"s.id"}]}}},
+  {"op":"create","entity":"item_relatorio","data":{"relatorio_id":{"$ref":"rel.id"},"oportunidade_id":{"$ref":"o.id"},"revisao_id":{"$ref":"rev.id"},"avaliacao_id":{"$ref":"a.id"},"nova_na_rodada":1,"tratamento":"avaliada"}},
+  {"op":"create","entity":"relatorio_sugestao","data":{"relatorio_id":{"$ref":"rel.id"},"sugestao_id":{"$ref":"s.id"}}},
+  {"op":"update","entity":"revisao_anuncio","key":{"$ref":"rev.id"},"expected_version":1,"data":{"consolidado":1}},
+  {"op":"update","entity":"avaliacao","key":{"$ref":"a.id"},"expected_version":1,"data":{"consolidado":1}},
+  {"op":"update","entity":"sugestao_melhoria","key":{"$ref":"s.id"},"expected_version":1,"data":{"consolidado":1}},
+  {"op":"update","entity":"resumo_rodada","key":{"$ref":"res.id"},"expected_version":1,"data":{"consolidado":1}},
+  {"op":"update","entity":"relatorio","key":{"$ref":"rel.id"},"expected_version":1,"data":{"consolidado":1}}
+]

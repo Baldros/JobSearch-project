@@ -1,0 +1,141 @@
+[
+  {
+    "op": "create",
+    "entity": "site",
+    "as": "site",
+    "data": {
+      "url": "https://portal.example/login",
+      "user": null,
+      "password": null,
+      "description": "Portal fictício para testar a CLI; login via LinkedIn."
+    }
+  },
+  {
+    "op": "create",
+    "entity": "oportunidade",
+    "as": "vaga",
+    "data": {
+      "site_url": {
+        "$ref": "site.url"
+      },
+      "identificadores": [
+        {
+          "provedor": "exemplo",
+          "escopo": "candidaturas",
+          "valor": "vaga-1"
+        }
+      ]
+    }
+  },
+  {
+    "op": "create",
+    "entity": "oportunidade",
+    "as": "outra",
+    "data": {
+      "site_url": {
+        "$ref": "site.url"
+      },
+      "identificadores": [
+        {
+          "provedor": "exemplo",
+          "escopo": "candidaturas",
+          "valor": "vaga-2"
+        }
+      ]
+    }
+  },
+  {
+    "op": "create",
+    "entity": "candidatura",
+    "as": "processo",
+    "data": {
+      "oportunidade_id": {
+        "$ref": "vaga.id"
+      }
+    }
+  },
+  {
+    "op": "create",
+    "entity": "etapa_candidatura",
+    "as": "etapa",
+    "data": {
+      "candidatura_id": {
+        "$ref": "processo.id"
+      },
+      "chave_etapa": "aplicado",
+      "nome": "aplicado",
+      "classe": "aplicado"
+    }
+  },
+  {
+    "op": "create",
+    "entity": "observacao_candidatura",
+    "as": "fonte",
+    "data": {
+      "produtor": "manual",
+      "escopo": "exemplo",
+      "chave_origem": "envio-1",
+      "trecho": "Confirmação fictícia de envio."
+    }
+  },
+  {
+    "op": "create",
+    "entity": "evento_candidatura",
+    "as": "evento",
+    "data": {
+      "candidatura_id": {
+        "$ref": "processo.id"
+      },
+      "chave_evento": "envio",
+      "tipo": "envio_confirmado",
+      "etapa_id": {
+        "$ref": "etapa.id"
+      },
+      "resultado": "em_andamento",
+      "motivo": null,
+      "ocorrido_em": "2026-12-13",
+      "precisao_data": "dia"
+    }
+  },
+  {
+    "op": "create",
+    "entity": "evento_observacao",
+    "data": {
+      "evento_id": {
+        "$ref": "evento.id"
+      },
+      "observacao_id": {
+        "$ref": "fonte.id"
+      }
+    }
+  },
+  {
+    "op": "update",
+    "entity": "evento_candidatura",
+    "key": {
+      "$ref": "evento.id"
+    },
+    "expected_version": 1,
+    "data": {
+      "consolidado": 1
+    }
+  },
+  {
+    "op": "update",
+    "entity": "candidatura",
+    "key": {
+      "$ref": "processo.id"
+    },
+    "expected_version": 1,
+    "data": {
+      "etapa_atual_id": {
+        "$ref": "etapa.id"
+      },
+      "evento_atual_id": {
+        "$ref": "evento.id"
+      },
+      "resultado": "em_andamento",
+      "motivo": null
+    }
+  }
+]

@@ -99,13 +99,14 @@ class StorageTests(unittest.TestCase):
         self.opportunity()
         directory=Path(self.temp.name)/'migrations';directory.mkdir()
         for path in MIGRATIONS.glob('*.sql'):shutil.copyfile(path,directory/path.name)
-        broken=directory/'004_failure.sql'
+        next_version=max(int(p.name.split('_')[0]) for p in directory.glob('*.sql'))+1
+        broken=directory/f'{next_version:03d}_failure.sql'
         broken.write_text('CREATE TABLE test_extra(id INTEGER);\nINSERT INTO missing_table VALUES(1);\n',encoding='utf-8')
         with self.assertRaises(sqlite3.OperationalError):migrate(self.con,directory)
         self.assertIsNone(self.con.execute("SELECT name FROM sqlite_master WHERE name='test_extra'").fetchone())
         self.assertEqual(self.con.execute('SELECT count(*) FROM oportunidade').fetchone()[0],1)
         broken.write_text('CREATE TABLE test_extra(id INTEGER);\n',encoding='utf-8')
-        self.assertEqual(migrate(self.con,directory),[4])
+        self.assertEqual(migrate(self.con,directory),[next_version])
         verify_schema(self.con,directory)
         broken.write_text('-- altered checksum\nCREATE TABLE test_extra(id INTEGER);\n',encoding='utf-8')
         with self.assertRaises(Conflict):verify_schema(self.con,directory)

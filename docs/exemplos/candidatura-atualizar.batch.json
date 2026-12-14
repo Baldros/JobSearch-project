@@ -1,0 +1,80 @@
+[
+  {
+    "op": "create",
+    "entity": "etapa_candidatura",
+    "as": "etapa",
+    "data": {
+      "candidatura_id": 1,
+      "chave_etapa": "entrevista-gestor",
+      "nome": "Entrevista com gestor",
+      "classe": "interna"
+    }
+  },
+  {
+    "op": "create",
+    "entity": "observacao_candidatura",
+    "as": "fonte",
+    "data": {
+      "produtor": "manual",
+      "escopo": "exemplo",
+      "chave_origem": "entrevista-1",
+      "trecho": "Convite fictício para entrevista."
+    }
+  },
+  {
+    "op": "create",
+    "entity": "evento_candidatura",
+    "as": "evento",
+    "data": {
+      "candidatura_id": 1,
+      "chave_evento": "entrevista-1",
+      "tipo": "convite_entrevista",
+      "etapa_id": {
+        "$ref": "etapa.id"
+      },
+      "resultado": "em_andamento",
+      "motivo": null,
+      "ocorrido_em": "2026-12-14",
+      "precisao_data": "dia"
+    }
+  },
+  {
+    "op": "create",
+    "entity": "evento_observacao",
+    "data": {
+      "evento_id": {
+        "$ref": "evento.id"
+      },
+      "observacao_id": {
+        "$ref": "fonte.id"
+      }
+    }
+  },
+  {
+    "op": "update",
+    "entity": "evento_candidatura",
+    "key": {
+      "$ref": "evento.id"
+    },
+    "expected_version": 1,
+    "data": {
+      "consolidado": 1
+    }
+  },
+  {
+    "op": "update",
+    "entity": "candidatura",
+    "key": 1,
+    "expected_version": 2,
+    "data": {
+      "etapa_atual_id": {
+        "$ref": "etapa.id"
+      },
+      "evento_atual_id": {
+        "$ref": "evento.id"
+      },
+      "resultado": "em_andamento",
+      "motivo": null
+    }
+  }
+]
