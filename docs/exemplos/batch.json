@@ -1,0 +1,7 @@
+[
+  {"op":"create","entity":"rodada","as":"rodada","data":{"chave_origem":"exemplo:rodada:1","tipo_busca":"manual"}},
+  {"op":"create","entity":"oportunidade","as":"vaga","data":{"tipo":"vaga","identificadores":[{"provedor":"exemplo","escopo":"documentacao","valor":"vaga-1"}]}},
+  {"op":"create","entity":"relatorio","as":"relatorio","data":{"rodada_id":{"$ref":"rodada.id"},"titulo":"Exemplo documental","sintese":"Uma oportunidade pendente, sem avaliação inventada.","cobertura_participantes":"parcial"}},
+  {"op":"create","entity":"item_relatorio","data":{"relatorio_id":{"$ref":"relatorio.id"},"oportunidade_id":{"$ref":"vaga.id"},"tratamento":"pendente","nova_na_rodada":1}},
+  {"op":"update","entity":"relatorio","key":{"$ref":"relatorio.id"},"expected_version":1,"data":{"consolidado":1}}
+]

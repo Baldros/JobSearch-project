@@ -1,0 +1,103 @@
+{
+  "format": "jobsearch.report.v1",
+  "preparador": "test",
+  "rodada": {
+    "chave_origem": "fixture:round-1",
+    "tipo_busca": "manual"
+  },
+  "relatorio": {
+    "titulo": "Rodada de teste",
+    "sintese": "Busca documentada",
+    "cobertura_participantes": "completa"
+  },
+  "resumo": {
+    "novas": 1,
+    "avaliacoes_completas": 1
+  },
+  "participantes": [
+    {
+      "chave": "one",
+      "identificadores": [
+        {
+          "provedor": "test",
+          "escopo": "global",
+          "valor": "1"
+        }
+      ],
+      "fontes": [
+        {
+          "url": "https://example.org/jobs/1",
+          "tipo": "anuncio",
+          "observada_em": "2026-12-13"
+        }
+      ],
+      "revisao": {
+        "titulo": "Backend",
+        "grupos_requisitos": [
+          {
+            "operador": "qualquer",
+            "importancia": "essencial",
+            "requisitos": [
+              {
+                "enunciado": "Python"
+              },
+              {
+                "enunciado": "Java"
+              }
+            ]
+          }
+        ],
+        "remuneracoes": [
+          {
+            "moeda": "USD",
+            "periodicidade": "mes",
+            "minimo_minor": 123456,
+            "texto_fonte": "USD 1.234,56/mês"
+          }
+        ]
+      },
+      "item": {
+        "nova_na_rodada": 1
+      },
+      "avaliacao": {
+        "chave_avaliacao": "fixture:a1",
+        "estado": "completa",
+        "elegibilidade": "condicional",
+        "justificativa": "Requisito Python tem evidência; Java permanece desconhecido.",
+        "evidencias": [
+          {
+            "tipo": "codigo",
+            "descricao_observada": "API documentada"
+          }
+        ],
+        "resultados": [
+          {
+            "grupo": 0,
+            "requisito": 0,
+            "conclusao": "suporte",
+            "fundamentacao": "Código citado",
+            "evidencias": [
+              {
+                "tipo": "codigo",
+                "descricao_observada": "API Python"
+              }
+            ]
+          },
+          {
+            "grupo": 0,
+            "requisito": 1,
+            "conclusao": "desconhecido",
+            "fundamentacao": "Sem pareamento explícito"
+          }
+        ],
+        "sugestoes": [
+          {
+            "chave_sugestao": "fixture:tip",
+            "tipo": "verificar_informacao",
+            "acao_sugerida": "Confirmar vínculo"
+          }
+        ]
+      }
+    }
+  ]
+}
