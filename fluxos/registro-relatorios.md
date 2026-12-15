@@ -34,8 +34,10 @@ no projeto, não a nova mensagem, fonte, avaliação ou participação.
 Use o banco para reconciliar backlog com as filas dos controles e o legado:
 pendência antiga já resolvida não exige nova avaliação automática. Uma vaga com
 mudança material pode ser retomada com nova avaliação e `nova_na_rodada=0`.
-Eventos de envio, retorno ou seleção ficam fora do banco da fase 1. PDFs e o
-inventário de conhecimentos não são entradas desse fluxo.
+Eventos de envio, retorno ou seleção são separados das tabelas de relatórios.
+O fluxo de e-mail também os registra nas tabelas da expansão, seguindo
+`fluxos/acompanhamento-email.md`, e deve conferir ambos antes de avançar o checkpoint.
+A busca ativa mantém seu escopo atual. PDFs e inventário de conhecimentos não são entradas.
 
 ## Gravação e integridade
 
@@ -117,3 +119,14 @@ declarar a adaptação; eles avançam na próxima execução real confirmada.
 
 O descarte do legado exige reconciliação final e confirmação de uma gravação real
 pelos novos fluxos. Esta adaptação não autoriza apagar arquivos.
+
+
+## Detalhes e correções do legado
+
+Leia `docs/detalhes-candidaturas.md`. Consulte identidades e fatos atuais pela CLI,
+resolva `correcao_revisao` quando necessário e use `metrica_relatorio` com escopo.
+Pretensão não é proposta. Respostas, documentos, consentimentos e pendências usam
+entidades próprias com fonte; repetir uma mensagem acrescenta fonte ao fato
+existente. Registros históricos não autorizam nova ação nem regressão de estado.
+Se a fonte não comprova conclusão, mantenha desconhecido. A fila
+`conciliacao_trecho` pendente não autoriza descarte ou afirmação de completude.

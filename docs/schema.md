@@ -576,3 +576,6 @@ FKs: `item_importacao_id` → `item_importacao.id`.
 `001_initial.sql` cria domínio, constraints e proteção dos snapshots; `002_analytics.sql` cria visões; `003_suggestion_context.sql` permite versionar uma dica junto a versões da mesma avaliação lógica.
 
 `schema_migrations` conserva nome/checksum e data de aplicação. `operation_receipt` conserva chave/payload/resultado do lote atômico. Nenhuma delas é contagem de duplicações de negócio.
+
+
+Detalhes contextuais, pretensões e manutenção complementar: [guia](detalhes-candidaturas.md).

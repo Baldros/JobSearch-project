@@ -153,8 +153,12 @@ fatos. Contradição com mesma chave é preservada como conflito. Metadados novo
 preencher ausências; valores conhecidos divergentes são preservados e reportados
 para correção explícita. Nenhuma dessas rotinas consulta contas ou envia candidaturas.
 
-O scheduler de acompanhamento não foi escolhido. Os três schedulers existentes
-permanecem com seus prompts/horários; os novos registros já podem ser operados
-manualmente. PDFs, currículos e inventário de conhecimentos continuam fora da ingestão.
+O scheduler de e-mail agora também acompanha os processos, seguindo
+`../fluxos/acompanhamento-email.md`. Horário e destino foram preservados; busca ativa
+e referências GitHub mantêm seus prompts. A mesma CLI continua disponível para
+operação manual. PDFs, currículos e inventário de conhecimentos ficam fora da ingestão.
 
 [Modelo](modelo-candidaturas.md) · [Validação](validacao-candidaturas.md)
+
+
+Detalhes contextuais, pretensões e manutenção complementar: [guia](detalhes-candidaturas.md).

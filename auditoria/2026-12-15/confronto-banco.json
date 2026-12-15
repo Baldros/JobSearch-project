@@ -1,0 +1,2081 @@
+{
+  "cobertura_legado": {
+    "sql": "select count(*) revisoes,count(modalidade) modalidade,count(vinculo) vinculo,count(jornada) jornada,count(sobreposicao_fuso) fuso,count(publicada_em) publicacao,count(prazo) prazo from revisao_anuncio where item_importacao_id is not null",
+    "linhas": [
+      {
+        "revisoes": 1001,
+        "modalidade": 15,
+        "vinculo": 0,
+        "jornada": 0,
+        "fuso": 0,
+        "publicacao": 0,
+        "prazo": 0
+      }
+    ]
+  },
+  "requisitos_legado": {
+    "sql": "select g.operador,g.importancia,count(distinct g.id) grupos,count(q.id) requisitos from grupo_requisito g join revisao_anuncio r on r.id=g.revisao_id left join requisito q on q.grupo_id=g.id where r.item_importacao_id is not null group by 1,2",
+    "linhas": [
+      {
+        "operador": "indeterminado",
+        "importancia": "nao_informada",
+        "grupos": 38,
+        "requisitos": 38
+      },
+      {
+        "operador": "qualquer",
+        "importancia": "nao_informada",
+        "grupos": 1,
+        "requisitos": 3
+      },
+      {
+        "operador": "todos",
+        "importancia": "nao_informada",
+        "grupos": 1,
+        "requisitos": 9
+      }
+    ]
+  },
+  "resultados_por_rodada": {
+    "sql": "select d.id,d.tipo_busca,r.titulo,count(distinct a.id) avaliacoes,count(x.id) resultados_requisito from rodada d join relatorio r on r.rodada_id=d.id left join avaliacao a on a.rodada_id=d.id left join resultado_requisito x on x.avaliacao_id=a.id group by d.id",
+    "linhas": [
+      {
+        "id": 1,
+        "tipo_busca": "manual",
+        "titulo": "Teste amostral — implantação em 2026-12-09",
+        "avaliacoes": 2,
+        "resultados_requisito": 0
+      },
+      {
+        "id": 2,
+        "tipo_busca": "busca_ativa",
+        "titulo": "Busca ativa internacional — 2026-12-10",
+        "avaliacoes": 9,
+        "resultados_requisito": 0
+      },
+      {
+        "id": 3,
+        "tipo_busca": "email",
+        "titulo": "E-mails — primeira coleta em 2026-12-10",
+        "avaliacoes": 6,
+        "resultados_requisito": 0
+      },
+      {
+        "id": 4,
+        "tipo_busca": "busca_ativa",
+        "titulo": "Busca ativa internacional — 2026-12-11",
+        "avaliacoes": 11,
+        "resultados_requisito": 0
+      },
+      {
+        "id": 5,
+        "tipo_busca": "email",
+        "titulo": "E-mails — coleta incremental de 2026-12-11",
+        "avaliacoes": 7,
+        "resultados_requisito": 0
+      },
+      {
+        "id": 6,
+        "tipo_busca": "email",
+        "titulo": "E-mails — rodada de 2026-12-12",
+        "avaliacoes": 7,
+        "resultados_requisito": 0
+      },
+      {
+        "id": 7,
+        "tipo_busca": "email",
+        "titulo": "E-mails — coleta e avaliações de 2026-12-13",
+        "avaliacoes": 9,
+        "resultados_requisito": 0
+      },
+      {
+        "id": 8,
+        "tipo_busca": "busca_ativa",
+        "titulo": "Busca ativa internacional — 2026-12-14",
+        "avaliacoes": 7,
+        "resultados_requisito": 0
+      },
+      {
+        "id": 9,
+        "tipo_busca": "email",
+        "titulo": "E-mails — coleta e avaliações de 2026-12-14",
+        "avaliacoes": 8,
+        "resultados_requisito": 0
+      },
+      {
+        "id": 10,
+        "tipo_busca": "busca_ativa",
+        "titulo": "Busca ativa internacional — 15/12/2026",
+        "avaliacoes": 6,
+        "resultados_requisito": 23
+      }
+    ]
+  },
+  "situacao_anuncios_legado": {
+    "sql": "select situacao_anuncio,count(*) n from revisao_anuncio where item_importacao_id is not null group by 1",
+    "linhas": [
+      {
+        "situacao_anuncio": "desconhecida",
+        "n": 1001
+      }
+    ]
+  },
+  "proveniencia": {
+    "sql": "select estado,count(*) n,count(validado_em) validado,count(descarte_liberado_em) descarte_liberado from item_importacao group by 1",
+    "linhas": [
+      {
+        "estado": "assimilado",
+        "n": 4,
+        "validado": 0,
+        "descarte_liberado": 0
+      },
+      {
+        "estado": "parcial",
+        "n": 1154,
+        "validado": 0,
+        "descarte_liberado": 0
+      },
+      {
+        "estado": "pendente",
+        "n": 1,
+        "validado": 0,
+        "descarte_liberado": 0
+      }
+    ]
+  },
+  "remuneracoes": {
+    "sql": "select m.id,m.revisao_id,r.oportunidade_id,r.titulo,m.moeda,m.periodicidade,m.minimo_minor,m.maximo_minor,m.escala,m.natureza,m.texto_fonte from remuneracao m join revisao_anuncio r on r.id=m.revisao_id",
+    "linhas": [
+      {
+        "id": 1,
+        "revisao_id": 870,
+        "oportunidade_id": 814,
+        "titulo": "Alignerr — Engenheiro de Software (Treinamento de IA)",
+        "moeda": "USD",
+        "periodicidade": "hora",
+        "minimo_minor": 2000,
+        "maximo_minor": 10000,
+        "escala": 2,
+        "natureza": null,
+        "texto_fonte": "Contrato freelancer por hora, remoto e assíncrono, 10–40h/semana; faixa do empregador USD 20–100/h. Não há garantia de horas, tarefas, extensão ou valor individual. Texto busca pessoas em São Paulo; aceitação do Rio pendente."
+      },
+      {
+        "id": 2,
+        "revisao_id": 907,
+        "oportunidade_id": 839,
+        "titulo": "Brazilian Portuguese Audio Transcriptionist (AI Training)",
+        "moeda": "USD",
+        "periodicidade": "hora",
+        "minimo_minor": 1000,
+        "maximo_minor": 3500,
+        "escala": 2,
+        "natureza": null,
+        "texto_fonte": "Contrato por hora, totalmente remoto, flexível/assíncrono, 10–40h/semana; USD 10–35/h publicados pelo empregador. Texto pede pessoas em São Paulo/arredores, apesar do remoto; Rio não confirmado. Volume e duração não garantidos."
+      },
+      {
+        "id": 3,
+        "revisao_id": 910,
+        "oportunidade_id": 842,
+        "titulo": "Engenheiro(a) de IA",
+        "moeda": "BRL",
+        "periodicidade": null,
+        "minimo_minor": 900000,
+        "maximo_minor": 900000,
+        "escala": 2,
+        "natureza": null,
+        "texto_fonte": "Home office, Rio de Janeiro, CLT, segunda a sexta 09h–18h; fuso não informado. Fonte anuncia a partir de BRL9.000, periodicidade não explícita; e-mail informa faixa BRL9.001–10.000, também sem periodicidade."
+      },
+      {
+        "id": 4,
+        "revisao_id": 910,
+        "oportunidade_id": 842,
+        "titulo": "Engenheiro(a) de IA",
+        "moeda": "BRL",
+        "periodicidade": null,
+        "minimo_minor": 900100,
+        "maximo_minor": 1000000,
+        "escala": 2,
+        "natureza": null,
+        "texto_fonte": "Home office, Rio de Janeiro, CLT, segunda a sexta 09h–18h; fuso não informado. Fonte anuncia a partir de BRL9.000, periodicidade não explícita; e-mail informa faixa BRL9.001–10.000, também sem periodicidade."
+      },
+      {
+        "id": 5,
+        "revisao_id": 925,
+        "oportunidade_id": 831,
+        "titulo": "WayCarbon — Estágio em Qualidade (QA) - Vaga afirmativa para pessoas negras",
+        "moeda": "BRL",
+        "periodicidade": null,
+        "minimo_minor": 175000,
+        "maximo_minor": 175000,
+        "escala": 2,
+        "natureza": null,
+        "texto_fonte": "Estágio, 30h/semana flexíveis, bolsa BRL1.750 (periodicidade não explícita). Para residentes BH/região, três dias presenciais e dois home office; regime do Rio não confirmado."
+      },
+      {
+        "id": 6,
+        "revisao_id": 945,
+        "oportunidade_id": 853,
+        "titulo": "Solutions Engineer — Brazil (Remote)",
+        "moeda": "USD",
+        "periodicidade": "mes",
+        "minimo_minor": 200000,
+        "maximo_minor": 400000,
+        "escala": 2,
+        "natureza": null,
+        "texto_fonte": "Brasil, tempo integral, USD2.000–4.000/mês na descrição do empregador. Inclui evento presencial mensal em São Paulo ou Rio, apesar do rótulo remoto. Vínculo, fuso, horas semanais e prazo não informados."
+      },
+      {
+        "id": 7,
+        "revisao_id": 982,
+        "oportunidade_id": 880,
+        "titulo": "BEON.tech — AI Engineer",
+        "moeda": "USD",
+        "periodicidade": "mes",
+        "minimo_minor": null,
+        "maximo_minor": 500000,
+        "escala": 2,
+        "natureza": null,
+        "texto_fonte": "Publicação para Brasil, tempo integral, até USD5.000/mês. Modalidade/vínculo, jornada/fuso, idioma mínimo e prazo não explicitados nesta descrição."
+      },
+      {
+        "id": 8,
+        "revisao_id": 985,
+        "oportunidade_id": 838,
+        "titulo": "Fingu — Estagiário de suporte ao cliente",
+        "moeda": "BRL",
+        "periodicidade": null,
+        "minimo_minor": 150000,
+        "maximo_minor": 150000,
+        "escala": 2,
+        "natureza": null,
+        "texto_fonte": "100% remoto, porém exclusivo para estudantes residentes em São Paulo/região metropolitana.6h/dia comercial, segunda a sexta; bolsa BRL1.500 e internet BRL100, periodicidades não explícitas. Prazo/fuso não informados."
+      },
+      {
+        "id": 9,
+        "revisao_id": 985,
+        "oportunidade_id": 838,
+        "titulo": "Fingu — Estagiário de suporte ao cliente",
+        "moeda": "BRL",
+        "periodicidade": null,
+        "minimo_minor": 10000,
+        "maximo_minor": 10000,
+        "escala": 2,
+        "natureza": null,
+        "texto_fonte": "100% remoto, porém exclusivo para estudantes residentes em São Paulo/região metropolitana.6h/dia comercial, segunda a sexta; bolsa BRL1.500 e internet BRL100, periodicidades não explícitas. Prazo/fuso não informados."
+      },
+      {
+        "id": 10,
+        "revisao_id": 1001,
+        "oportunidade_id": 885,
+        "titulo": "Crewlia — AI/ML Engineer, Internal Platforms (Remote)",
+        "moeda": "USD",
+        "periodicidade": null,
+        "minimo_minor": 13000000,
+        "maximo_minor": 16000000,
+        "escala": 2,
+        "natureza": null,
+        "texto_fonte": "Anúncio republicado pela Crewlia, remoto apenas em países suportados, tempo integral. Lista USD130.000–160.000 sem periodicidade explícita; não tratar como salário anual confirmado ou aplicável ao Brasil. Contratante, vínculo, horas/fuso e prazo não confirmados."
+      },
+      {
+        "id": 11,
+        "revisao_id": 1002,
+        "oportunidade_id": 887,
+        "titulo": "Mid-level Backend Python Engineer",
+        "moeda": null,
+        "periodicidade": "mes",
+        "minimo_minor": 250000,
+        "maximo_minor": 350000,
+        "escala": 2,
+        "natureza": "faixa_declarada_moeda_nao_confirmada",
+        "texto_fonte": "$2,500–$3,500/month; símbolo $ sem código ISO na página; moeda a confirmar."
+      },
+      {
+        "id": 12,
+        "revisao_id": 1003,
+        "oportunidade_id": 888,
+        "titulo": "AI Operations Analyst (Entry-Level)",
+        "moeda": "USD",
+        "periodicidade": null,
+        "minimo_minor": null,
+        "maximo_minor": null,
+        "escala": 2,
+        "natureza": "moeda_declarada_sem_faixa",
+        "texto_fonte": "Compensation in USD; valor e periodicidade não informados."
+      },
+      {
+        "id": 13,
+        "revisao_id": 1004,
+        "oportunidade_id": 889,
+        "titulo": "Freelance Python Developer (Remote, South / Latin America)",
+        "moeda": "USD",
+        "periodicidade": "hora",
+        "minimo_minor": null,
+        "maximo_minor": null,
+        "escala": 2,
+        "natureza": "pretensao_solicitada_nao_oferta",
+        "texto_fonte": "Solicita pretensão de valor por hora em USD; não divulga faixa ou oferta."
+      }
+    ]
+  },
+  "sites": {
+    "sql": "select url,forma_acesso,estado_cadastro,cadastrado_em,(user is not null) possui_user,(password is not null) possui_password from site",
+    "linhas": [
+      {
+        "url": "https://www.catho.com.br/",
+        "forma_acesso": null,
+        "estado_cadastro": "criado",
+        "cadastrado_em": null,
+        "possui_user": 0,
+        "possui_password": 0
+      },
+      {
+        "url": "https://job-boards.greenhouse.io/enumerate",
+        "forma_acesso": null,
+        "estado_cadastro": "nao_informado",
+        "cadastrado_em": null,
+        "possui_user": 0,
+        "possui_password": 0
+      },
+      {
+        "url": "https://www.linkedin.com/",
+        "forma_acesso": null,
+        "estado_cadastro": "nao_informado",
+        "cadastrado_em": null,
+        "possui_user": 0,
+        "possui_password": 0
+      },
+      {
+        "url": "https://studenttalent.bcg.com/",
+        "forma_acesso": null,
+        "estado_cadastro": "criado",
+        "cadastrado_em": null,
+        "possui_user": 0,
+        "possui_password": 0
+      },
+      {
+        "url": "https://contabilizei.inhire.app/",
+        "forma_acesso": null,
+        "estado_cadastro": "nao_informado",
+        "cadastrado_em": null,
+        "possui_user": 0,
+        "possui_password": 0
+      },
+      {
+        "url": "https://vemsergran.gupy.io/",
+        "forma_acesso": null,
+        "estado_cadastro": "nao_informado",
+        "cadastrado_em": null,
+        "possui_user": 0,
+        "possui_password": 0
+      },
+      {
+        "url": "https://talent.fullstack.com/",
+        "forma_acesso": null,
+        "estado_cadastro": "nao_informado",
+        "cadastrado_em": null,
+        "possui_user": 0,
+        "possui_password": 0
+      },
+      {
+        "url": "https://carreiras.btgpactual.com/",
+        "forma_acesso": null,
+        "estado_cadastro": "nao_informado",
+        "cadastrado_em": null,
+        "possui_user": 0,
+        "possui_password": 0
+      },
+      {
+        "url": "https://www.alignerr.com/",
+        "forma_acesso": "LinkedIn",
+        "estado_cadastro": "nao_informado",
+        "cadastrado_em": null,
+        "possui_user": 0,
+        "possui_password": 0
+      },
+      {
+        "url": "https://jobs.ashbyhq.com/SearchApi/",
+        "forma_acesso": null,
+        "estado_cadastro": "nao_informado",
+        "cadastrado_em": null,
+        "possui_user": 0,
+        "possui_password": 0
+      },
+      {
+        "url": "https://nstech.inhire.app/",
+        "forma_acesso": null,
+        "estado_cadastro": "nao_informado",
+        "cadastrado_em": null,
+        "possui_user": 0,
+        "possui_password": 0
+      },
+      {
+        "url": "https://applicants.bairesdev.com/",
+        "forma_acesso": null,
+        "estado_cadastro": "criado",
+        "cadastrado_em": null,
+        "possui_user": 0,
+        "possui_password": 0
+      },
+      {
+        "url": "https://deloitte.inhire.app/",
+        "forma_acesso": null,
+        "estado_cadastro": "nao_informado",
+        "cadastrado_em": null,
+        "possui_user": 0,
+        "possui_password": 0
+      },
+      {
+        "url": "https://www.jobbol.com.br/",
+        "forma_acesso": null,
+        "estado_cadastro": "criado",
+        "cadastrado_em": null,
+        "possui_user": 0,
+        "possui_password": 0
+      },
+      {
+        "url": "https://www.infojobs.com.br/",
+        "forma_acesso": null,
+        "estado_cadastro": "nao_informado",
+        "cadastrado_em": null,
+        "possui_user": 0,
+        "possui_password": 0
+      },
+      {
+        "url": "https://prio.gupy.io/",
+        "forma_acesso": null,
+        "estado_cadastro": "nao_informado",
+        "cadastrado_em": null,
+        "possui_user": 0,
+        "possui_password": 0
+      },
+      {
+        "url": "https://talkpush.talkpush.com/",
+        "forma_acesso": null,
+        "estado_cadastro": "nao_informado",
+        "cadastrado_em": null,
+        "possui_user": 0,
+        "possui_password": 0
+      },
+      {
+        "url": "https://jobs.quickin.io/iob/",
+        "forma_acesso": null,
+        "estado_cadastro": "nao_informado",
+        "cadastrado_em": null,
+        "possui_user": 0,
+        "possui_password": 0
+      },
+      {
+        "url": "https://improvado.applytojob.com/",
+        "forma_acesso": null,
+        "estado_cadastro": "nao_informado",
+        "cadastrado_em": null,
+        "possui_user": 0,
+        "possui_password": 0
+      },
+      {
+        "url": "https://job-boards.greenhouse.io/capco",
+        "forma_acesso": null,
+        "estado_cadastro": "nao_informado",
+        "cadastrado_em": null,
+        "possui_user": 0,
+        "possui_password": 0
+      }
+    ]
+  },
+  "candidaturas": {
+    "sql": "select c.id,c.oportunidade_id,i.valor,c.resultado,c.motivo,c.protocolo,c.escopo_protocolo,e.nome etapa from candidatura c join etapa_candidatura e on e.id=c.etapa_atual_id join identificador_oportunidade i on i.oportunidade_id=c.oportunidade_id and i.provedor='legado'",
+    "linhas": [
+      {
+        "id": 1,
+        "oportunidade_id": 842,
+        "valor": "catho-38616088",
+        "resultado": "em_andamento",
+        "motivo": null,
+        "protocolo": null,
+        "escopo_protocolo": null,
+        "etapa": "aplicado"
+      },
+      {
+        "id": 2,
+        "oportunidade_id": 6,
+        "valor": "greenhouse-enumerate-4471039009",
+        "resultado": "em_andamento",
+        "motivo": null,
+        "protocolo": null,
+        "escopo_protocolo": null,
+        "etapa": "aplicado"
+      },
+      {
+        "id": 3,
+        "oportunidade_id": 9,
+        "valor": "linkedin-4297221231",
+        "resultado": "reprovado",
+        "motivo": null,
+        "protocolo": null,
+        "escopo_protocolo": null,
+        "etapa": "encerrado"
+      },
+      {
+        "id": 4,
+        "oportunidade_id": 843,
+        "valor": "linkedin-4466580963",
+        "resultado": "em_andamento",
+        "motivo": null,
+        "protocolo": null,
+        "escopo_protocolo": null,
+        "etapa": "aplicado"
+      },
+      {
+        "id": 5,
+        "oportunidade_id": 809,
+        "valor": "linkedin-4484276094",
+        "resultado": "em_andamento",
+        "motivo": null,
+        "protocolo": null,
+        "escopo_protocolo": null,
+        "etapa": "aplicado"
+      },
+      {
+        "id": 29,
+        "oportunidade_id": 844,
+        "valor": "linkedin-4491921015",
+        "resultado": "desistencia",
+        "motivo": "Usuário descartou estágio porque a graduação já foi concluída.",
+        "protocolo": null,
+        "escopo_protocolo": null,
+        "etapa": "encerrado"
+      },
+      {
+        "id": 6,
+        "oportunidade_id": 459,
+        "valor": "linkedin-4492655776",
+        "resultado": "em_andamento",
+        "motivo": null,
+        "protocolo": "784460120",
+        "escopo_protocolo": "https://vemsergran.gupy.io/",
+        "etapa": "aplicado"
+      },
+      {
+        "id": 7,
+        "oportunidade_id": 11,
+        "valor": "linkedin-4493232099",
+        "resultado": "em_andamento",
+        "motivo": null,
+        "protocolo": null,
+        "escopo_protocolo": null,
+        "etapa": "aplicado"
+      },
+      {
+        "id": 8,
+        "oportunidade_id": 561,
+        "valor": "linkedin-4494696802",
+        "resultado": "em_andamento",
+        "motivo": null,
+        "protocolo": null,
+        "escopo_protocolo": null,
+        "etapa": "aplicado"
+      },
+      {
+        "id": 9,
+        "oportunidade_id": 814,
+        "valor": "linkedin-4498355211",
+        "resultado": "em_andamento",
+        "motivo": null,
+        "protocolo": null,
+        "escopo_protocolo": null,
+        "etapa": "oportunidade"
+      },
+      {
+        "id": 10,
+        "oportunidade_id": 12,
+        "valor": "linkedin-4498939253",
+        "resultado": "em_andamento",
+        "motivo": null,
+        "protocolo": null,
+        "escopo_protocolo": null,
+        "etapa": "aplicado"
+      },
+      {
+        "id": 31,
+        "oportunidade_id": 845,
+        "valor": "linkedin-4499178504",
+        "resultado": "desistencia",
+        "motivo": "Usuário descartou estágio porque a graduação já foi concluída.",
+        "protocolo": null,
+        "escopo_protocolo": null,
+        "etapa": "encerrado"
+      },
+      {
+        "id": 11,
+        "oportunidade_id": 742,
+        "valor": "linkedin-4499880981",
+        "resultado": "em_andamento",
+        "motivo": null,
+        "protocolo": null,
+        "escopo_protocolo": null,
+        "etapa": "aplicado"
+      },
+      {
+        "id": 12,
+        "oportunidade_id": 746,
+        "valor": "linkedin-4500095205",
+        "resultado": "em_andamento",
+        "motivo": null,
+        "protocolo": null,
+        "escopo_protocolo": null,
+        "etapa": "oportunidade"
+      },
+      {
+        "id": 13,
+        "oportunidade_id": 820,
+        "valor": "linkedin-4500229925",
+        "resultado": "em_andamento",
+        "motivo": null,
+        "protocolo": null,
+        "escopo_protocolo": null,
+        "etapa": "aplicado"
+      },
+      {
+        "id": 14,
+        "oportunidade_id": 824,
+        "valor": "linkedin-4500488724",
+        "resultado": "em_andamento",
+        "motivo": null,
+        "protocolo": null,
+        "escopo_protocolo": null,
+        "etapa": "aplicado"
+      },
+      {
+        "id": 28,
+        "oportunidade_id": 846,
+        "valor": "linkedin-4500576754",
+        "resultado": "desistencia",
+        "motivo": "Usuário descartou estágio porque a graduação já foi concluída.",
+        "protocolo": null,
+        "escopo_protocolo": null,
+        "etapa": "encerrado"
+      },
+      {
+        "id": 15,
+        "oportunidade_id": 837,
+        "valor": "linkedin-4501027657",
+        "resultado": "em_andamento",
+        "motivo": null,
+        "protocolo": null,
+        "escopo_protocolo": null,
+        "etapa": "oportunidade"
+      },
+      {
+        "id": 16,
+        "oportunidade_id": 847,
+        "valor": "linkedin-4501057368",
+        "resultado": "em_andamento",
+        "motivo": null,
+        "protocolo": "2073862",
+        "escopo_protocolo": "https://www.jobbol.com.br/",
+        "etapa": "aplicado"
+      },
+      {
+        "id": 17,
+        "oportunidade_id": 848,
+        "valor": "linkedin-4501095856",
+        "resultado": "em_andamento",
+        "motivo": null,
+        "protocolo": "2074056",
+        "escopo_protocolo": "https://www.jobbol.com.br/",
+        "etapa": "aplicado"
+      },
+      {
+        "id": 18,
+        "oportunidade_id": 886,
+        "valor": "linkedin-4501310161",
+        "resultado": "em_andamento",
+        "motivo": null,
+        "protocolo": null,
+        "escopo_protocolo": null,
+        "etapa": "oportunidade"
+      },
+      {
+        "id": 19,
+        "oportunidade_id": 849,
+        "valor": "linkedin-4501335385",
+        "resultado": "em_andamento",
+        "motivo": null,
+        "protocolo": null,
+        "escopo_protocolo": null,
+        "etapa": "oportunidade"
+      },
+      {
+        "id": 20,
+        "oportunidade_id": 850,
+        "valor": "linkedin-4501365470",
+        "resultado": "em_andamento",
+        "motivo": null,
+        "protocolo": null,
+        "escopo_protocolo": null,
+        "etapa": "oportunidade"
+      },
+      {
+        "id": 21,
+        "oportunidade_id": 851,
+        "valor": "linkedin-4501384832",
+        "resultado": "em_andamento",
+        "motivo": null,
+        "protocolo": "785087844",
+        "escopo_protocolo": "https://prio.gupy.io/",
+        "etapa": "teste online obrigatorio"
+      },
+      {
+        "id": 30,
+        "oportunidade_id": 852,
+        "valor": "linkedin-4501398264",
+        "resultado": "desistencia",
+        "motivo": "Usuário descartou estágio porque a graduação já foi concluída.",
+        "protocolo": null,
+        "escopo_protocolo": null,
+        "etapa": "encerrado"
+      },
+      {
+        "id": 22,
+        "oportunidade_id": 853,
+        "valor": "linkedin-4501521853",
+        "resultado": "em_andamento",
+        "motivo": null,
+        "protocolo": null,
+        "escopo_protocolo": null,
+        "etapa": "oportunidade"
+      },
+      {
+        "id": 23,
+        "oportunidade_id": 854,
+        "valor": "linkedin-4501525590",
+        "resultado": "em_andamento",
+        "motivo": null,
+        "protocolo": "MOZ1595",
+        "escopo_protocolo": "https://jobs.quickin.io/iob/",
+        "etapa": "aplicado"
+      },
+      {
+        "id": 26,
+        "oportunidade_id": 855,
+        "valor": "linkedin-4501549254",
+        "resultado": "desistencia",
+        "motivo": "Usuário descartou estágio porque a graduação já foi concluída.",
+        "protocolo": null,
+        "escopo_protocolo": null,
+        "etapa": "encerrado"
+      },
+      {
+        "id": 24,
+        "oportunidade_id": 856,
+        "valor": "linkedin-4501552099",
+        "resultado": "em_andamento",
+        "motivo": null,
+        "protocolo": null,
+        "escopo_protocolo": null,
+        "etapa": "oportunidade"
+      },
+      {
+        "id": 25,
+        "oportunidade_id": 857,
+        "valor": "linkedin-4501562431",
+        "resultado": "em_andamento",
+        "motivo": null,
+        "protocolo": null,
+        "escopo_protocolo": null,
+        "etapa": "aplicado"
+      },
+      {
+        "id": 27,
+        "oportunidade_id": 858,
+        "valor": "linkedin-4501570258",
+        "resultado": "desistencia",
+        "motivo": "Usuário descartou estágio porque a graduação já foi concluída.",
+        "protocolo": null,
+        "escopo_protocolo": null,
+        "etapa": "encerrado"
+      }
+    ]
+  },
+  "observacoes_candidaturas": {
+    "sql": "select id,produtor,escopo,chave_origem,comunicada_em,url,arquivo,localizador,trecho,situacao_associacao from observacao_candidatura",
+    "linhas": [
+      {
+        "id": 1,
+        "produtor": "legado",
+        "escopo": "jobsearch",
+        "chave_origem": "cb81b137474c6dcae3b140be5401f0332fe7f93c873362368932085714af94e4",
+        "comunicada_em": "2026-12-13",
+        "url": null,
+        "arquivo": "oportunidades/itens/catho-38616088.md",
+        "localizador": "Candidatura — 2026-12-13",
+        "trecho": "Envio expressamente solicitado pelo usuário. **Candidatura enviada e confirmada por “CV enviado!” na Catho.** Usado o currículo estruturado da conta, previamente atualizado em 11/12; não houve etapa de anexo.",
+        "situacao_associacao": "pendente"
+      },
+      {
+        "id": 2,
+        "produtor": "legado",
+        "escopo": "jobsearch",
+        "chave_origem": "bdd75dfe66b885739200f2aad10303cad43c89f30c8bb3a07207e9d5441d51dd",
+        "comunicada_em": "2026-12-11",
+        "url": null,
+        "arquivo": "oportunidades/itens/greenhouse-enumerate-4471039009.md",
+        "localizador": "Reavaliação e candidatura — 2026-12-11",
+        "trecho": "**ENVIADA**: Greenhouse exibiu Thank you for applying e Your application has been received.",
+        "situacao_associacao": "pendente"
+      },
+      {
+        "id": 3,
+        "produtor": "legado",
+        "escopo": "jobsearch",
+        "chave_origem": "c80ad40c23e4b0ceaf72e2fd79b71f68d1ccb28df0f646d55853d092af50b31f",
+        "comunicada_em": "2026-12-11",
+        "url": null,
+        "arquivo": "oportunidades/itens/linkedin-4297221231.md",
+        "localizador": "Reavaliação e candidatura — 2026-12-11",
+        "trecho": "**ENVIADA**: LinkedIn exibiu Sua candidatura foi enviada para BriteCore.",
+        "situacao_associacao": "pendente"
+      },
+      {
+        "id": 4,
+        "produtor": "legado",
+        "escopo": "jobsearch",
+        "chave_origem": "bee626fa9e4925ff3eb878cda1c09f247ca991909eb7464e4157dbdb7031afa2",
+        "comunicada_em": "2026-12-14",
+        "url": null,
+        "arquivo": "oportunidades/itens/linkedin-4297221231.md",
+        "localizador": "Retorno da seleção — rodada de e-mail de 2026-12-14",
+        "trecho": "[Gmail 1a27460368e97dda](https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a27460368e97dda) informa explicitamente que a BriteCore não dará prosseguimento à candidatura ao Senior Python Backend Engineer. **Estado atual: candidatura não prosseguiu / seleção encerrada para esta inscrição.** Confiança alta no retorno recebido; motivo não informado. Não atribuir a decisão à formação, anos ou tecnologia sem declaração do empregador, nem afirmar encerramento global da vaga.",
+        "situacao_associacao": "pendente"
+      },
+      {
+        "id": 5,
+        "produtor": "legado",
+        "escopo": "jobsearch",
+        "chave_origem": "0f6ad7e106cdd05efd845b5374140c6a023b973373f3e5d20bef15367833fc77",
+        "comunicada_em": "2026-12-13",
+        "url": null,
+        "arquivo": "oportunidades/itens/linkedin-4466580963.md",
+        "localizador": "Candidatura — 2026-12-13",
+        "trecho": "nenhuma candidatura enviada**.",
+        "situacao_associacao": "pendente"
+      },
+      {
+        "id": 6,
+        "produtor": "legado",
+        "escopo": "jobsearch",
+        "chave_origem": "99b025df086a944f4ffc134eb91917cbc606ee429b85df86b5ce571d00c1f414",
+        "comunicada_em": "2026-12-13",
+        "url": null,
+        "arquivo": "oportunidades/itens/linkedin-4466580963.md",
+        "localizador": "Continuação após autenticação manual — 2026-12-13",
+        "trecho": "**Ainda não enviada:** vaga correta 790315804297 mostra “Ineligible to Apply” com motivo específico **“User profile missing resume”**.",
+        "situacao_associacao": "pendente"
+      },
+      {
+        "id": 7,
+        "produtor": "legado",
+        "escopo": "jobsearch",
+        "chave_origem": "b1998229acf8650e33cbda0c2e9056391b456be659e0bb988569da1b5c115396",
+        "comunicada_em": "2026-12-13",
+        "url": null,
+        "arquivo": "oportunidades/itens/linkedin-4466580963.md",
+        "localizador": "Continuação após currículo anexado pelo usuário — 2026-12-13",
+        "trecho": "**Não enviada.** Histórico acadêmico obrigatório adicional ao currículo; nenhum histórico encontrado entre os arquivos locais do projeto.",
+        "situacao_associacao": "pendente"
+      },
+      {
+        "id": 8,
+        "produtor": "legado",
+        "escopo": "jobsearch",
+        "chave_origem": "34bf684172b89b17c850ef8421c35802e7cac533f4602db9633be403e132d8e4",
+        "comunicada_em": "2026-12-13",
+        "url": null,
+        "arquivo": "oportunidades/itens/linkedin-4466580963.md",
+        "localizador": "Envio manual pelo usuário e confirmação — 2026-12-13",
+        "trecho": "Candidatura enviada e confirmada.** Não houve novo envio pelo agente.",
+        "situacao_associacao": "pendente"
+      },
+      {
+        "id": 9,
+        "produtor": "legado",
+        "escopo": "jobsearch",
+        "chave_origem": "208151273a0a1a69cfed7e0fb991588b565c36ed34e8cd4bfdb333ca9e944fac",
+        "comunicada_em": "2026-12-11",
+        "url": null,
+        "arquivo": "oportunidades/itens/linkedin-4484276094.md",
+        "localizador": "Candidatura solicitada e concluída — 2026-12-11",
+        "trecho": "**Envio concluído: “Inscrição feita com sucesso!” e “Você se inscreveu na vaga [Tecnologia] Especialista de Tecnologia IA”.** Confirmação visual do portal após envio do questionário, não inferida apenas pela limpeza do formulário.",
+        "situacao_associacao": "pendente"
+      },
+      {
+        "id": 10,
+        "produtor": "legado",
+        "escopo": "jobsearch",
+        "chave_origem": "a67ae8dcffd4e5335aa74fb129e8a77fe6f1be4bf8d69c7b69131cbf6862bae5",
+        "comunicada_em": "2026-12-10",
+        "url": null,
+        "arquivo": "oportunidades/itens/linkedin-4492655776.md",
+        "localizador": "Candidatura enviada — 2026-12-10",
+        "trecho": "Candidatura finalizada!”**, informando que a GRAN analisará a compatibilidade com a vaga.",
+        "situacao_associacao": "pendente"
+      },
+      {
+        "id": 11,
+        "produtor": "legado",
+        "escopo": "jobsearch",
+        "chave_origem": "f5903a9669029e5b4d6c787dd00581898282bae9cc698a33e62ea054aabdffa2",
+        "comunicada_em": "2026-12-10",
+        "url": null,
+        "arquivo": "oportunidades/itens/linkedin-4493232099.md",
+        "localizador": "Candidatura enviada — 2026-12-10",
+        "trecho": "Your application has been successfully received.”**",
+        "situacao_associacao": "pendente"
+      },
+      {
+        "id": 12,
+        "produtor": "legado",
+        "escopo": "jobsearch",
+        "chave_origem": "f74da542c857ee4d613b639a6ed6b71597532d0a4c49162629ea1c9e03a052a0",
+        "comunicada_em": "2026-12-12",
+        "url": null,
+        "arquivo": "oportunidades/itens/linkedin-4494696802.md",
+        "localizador": "Confirmação recebida por e-mail — rodada de 2026-12-12",
+        "trecho": "agradece a candidatura ao cargo exato e confirma recebimento da inscrição.",
+        "situacao_associacao": "pendente"
+      },
+      {
+        "id": 13,
+        "produtor": "legado",
+        "escopo": "jobsearch",
+        "chave_origem": "6b8bca84dfc39f55e805ba0c044cd8be2bab2e779b9c6e2b9b59a74fd0bc53fa",
+        "comunicada_em": "2026-12-12",
+        "url": null,
+        "arquivo": "oportunidades/itens/linkedin-4498355211.md",
+        "localizador": "Candidatura autorizada e iniciada - 2026-12-12",
+        "trecho": "**Sem candidatura confirmada.** OAuth redirecionou ao login LinkedIn pedindo senha novamente; nenhum acesso a credenciais ou redefinição de senha.",
+        "situacao_associacao": "pendente"
+      },
+      {
+        "id": 14,
+        "produtor": "legado",
+        "escopo": "jobsearch",
+        "chave_origem": "3fdcfe9c55bf64b306c0376a0f820cf5c365698cbbda706c7b0b9dc6915a430b",
+        "comunicada_em": "2026-12-12",
+        "url": null,
+        "arquivo": "oportunidades/itens/linkedin-4498355211.md",
+        "localizador": "Continuação após login - 2026-12-12",
+        "trecho": "**Perfil ainda não concluído e candidatura não confirmada.** Primeira etapa exige gênero (apenas Female, Male ou Other, sem opção de não informar) e data de nascimento.",
+        "situacao_associacao": "pendente"
+      },
+      {
+        "id": 15,
+        "produtor": "legado",
+        "escopo": "jobsearch",
+        "chave_origem": "e7d26582269778ffcd0003c1d60637571704262726a41bed8d3422948c9e62d9",
+        "comunicada_em": "2026-12-11",
+        "url": null,
+        "arquivo": "oportunidades/itens/linkedin-4498939253.md",
+        "localizador": "Reavaliação e candidatura — 2026-12-11",
+        "trecho": "**ENVIADA**: Ashby exibiu Success e Your application was successfully submitted.",
+        "situacao_associacao": "pendente"
+      },
+      {
+        "id": 16,
+        "produtor": "legado",
+        "escopo": "jobsearch",
+        "chave_origem": "582c00d804d51a6e82bf4ee3183bc03d7f14f7fa8abc520d3065487dcf01daf6",
+        "comunicada_em": "2026-12-11",
+        "url": null,
+        "arquivo": "oportunidades/itens/linkedin-4499880981.md",
+        "localizador": "Reavaliação e candidatura autorizada — 2026-12-11",
+        "trecho": "**Em andamento, sem confirmação de envio.** Dados profissionais preenchidos, pretensão R$ 9.000/mês CLT e [currículo específico](../../output/pdf/Andre_Amorim_nstech_PT.pdf).",
+        "situacao_associacao": "pendente"
+      },
+      {
+        "id": 17,
+        "produtor": "legado",
+        "escopo": "jobsearch",
+        "chave_origem": "57e880542aebdf12aaeba76b04b34ce600cbbbb400e825f20b208d526cd65d5a",
+        "comunicada_em": "2026-12-11",
+        "url": null,
+        "arquivo": "oportunidades/itens/linkedin-4499880981.md",
+        "localizador": "Confirmação de candidatura — 2026-12-11",
+        "trecho": "**ENVIADA E CONFIRMADA.** CAPTCHA resolvido pelo usuário; currículo anexado e formulário final enviado.",
+        "situacao_associacao": "pendente"
+      },
+      {
+        "id": 18,
+        "produtor": "legado",
+        "escopo": "jobsearch",
+        "chave_origem": "5983bbbc00cac4ef0e7bd482e1b2f05e885a96b896de85e43963593a508b0ed9",
+        "comunicada_em": "2026-12-12",
+        "url": null,
+        "arquivo": "oportunidades/itens/linkedin-4499880981.md",
+        "localizador": "Confirmação adicional — rodada de 2026-12-12",
+        "trecho": "confirma recebimento da inscrição ao AI Engineer | Remoto.",
+        "situacao_associacao": "pendente"
+      },
+      {
+        "id": 19,
+        "produtor": "legado",
+        "escopo": "jobsearch",
+        "chave_origem": "6c952a564022cc4e75d8c307f31e5143cc0fe87f97650c06ffeeb8ddf8886c60",
+        "comunicada_em": "2026-12-11",
+        "url": null,
+        "arquivo": "oportunidades/itens/linkedin-4500095205.md",
+        "localizador": "Reavaliação e candidatura autorizada — 2026-12-11",
+        "trecho": "**Em andamento, sem candidatura confirmada.** Usuário liberou verificação, fez acesso LinkedIn e completou campos pessoais/aceite.",
+        "situacao_associacao": "pendente"
+      },
+      {
+        "id": 20,
+        "produtor": "legado",
+        "escopo": "jobsearch",
+        "chave_origem": "0e3a20ab1f2f79da59485a3fdd761870eb11c4cf17f8ba1cf8206aa0fe1e3717",
+        "comunicada_em": "2026-12-11",
+        "url": null,
+        "arquivo": "oportunidades/itens/linkedin-4500229925.md",
+        "localizador": "Candidatura autorizada — 2026-12-11",
+        "trecho": "sem candidatura enviada.** Não houve cadastro novo, criação de senha, aceite de termos ou assinatura paga.",
+        "situacao_associacao": "pendente"
+      },
+      {
+        "id": 21,
+        "produtor": "legado",
+        "escopo": "jobsearch",
+        "chave_origem": "c399c0c5bb9f001e62adc1049c7c8d84c86e27bf852434b7cd0d54e4590c716a",
+        "comunicada_em": "2026-12-11",
+        "url": null,
+        "arquivo": "oportunidades/itens/linkedin-4500229925.md",
+        "localizador": "Conclusão da candidatura — 2026-12-11",
+        "trecho": "**Candidatura enviada e confirmada pelo botão “CV enviado!” na vaga Catho 39601255.** O portal mostra a data 12/12/2026; a execução está registrada em 11/12 conforme o contexto de data America/Sao_Paulo fornecido pelo cliente.",
+        "situacao_associacao": "pendente"
+      },
+      {
+        "id": 22,
+        "produtor": "legado",
+        "escopo": "jobsearch",
+        "chave_origem": "c8d49095e70503c358ac7b13cb4eb63a1b70ccbd64bcb1a89a3d010c2219c6f3",
+        "comunicada_em": "2026-12-11",
+        "url": null,
+        "arquivo": "oportunidades/itens/linkedin-4500488724.md",
+        "localizador": "Candidatura solicitada e concluída — 2026-12-11",
+        "trecho": "**Envio concluído: “Inscrição feita com sucesso!” e “Você se inscreveu na vaga Especialista em Implantação e Adoção de IA Generativa (Claude AI) | São Paulo ou Rio de Janeiro”.** Confirmação explícita observada após envio do questionário.",
+        "situacao_associacao": "pendente"
+      },
+      {
+        "id": 23,
+        "produtor": "legado",
+        "escopo": "jobsearch",
+        "chave_origem": "16e0a7fe1ffca7f96bb79de5cf741e49893022a52669e28c54df59af9929a1fd",
+        "comunicada_em": "2026-12-12",
+        "url": null,
+        "arquivo": "oportunidades/itens/linkedin-4501027657.md",
+        "localizador": "Candidatura autorizada e iniciada - 2026-12-12",
+        "trecho": "**Sem envio final.** Etapa 5/13 exige [consentimento de dados](https://drive.google.com/file/d/1ETWJe2j0438xkMLNXRwo4pHSsGv4mzMR/view).",
+        "situacao_associacao": "pendente"
+      },
+      {
+        "id": 24,
+        "produtor": "legado",
+        "escopo": "jobsearch",
+        "chave_origem": "43ceb72e36527078466aea00e919839e37c78c11f6dadbf8365cc00668a71076",
+        "comunicada_em": "2026-12-12",
+        "url": null,
+        "arquivo": "oportunidades/itens/linkedin-4501027657.md",
+        "localizador": "Pausa para revisão do usuário - 2026-12-12",
+        "trecho": "sem envio final.** Não retomar nem concluir esta candidatura até nova instrução do usuário.",
+        "situacao_associacao": "pendente"
+      },
+      {
+        "id": 25,
+        "produtor": "legado",
+        "escopo": "jobsearch",
+        "chave_origem": "6a0382824ff2b850fbe30e068c0ef618966ea937687f2c3c0265a12505968871",
+        "comunicada_em": "2026-12-13",
+        "url": null,
+        "arquivo": "oportunidades/itens/linkedin-4501057368.md",
+        "localizador": "Candidatura — 2026-12-13",
+        "trecho": "**Candidatura enviada pela Jobbol, protocolo 2073862**, confirmação “Candidatura enviada” e empregador notificado.",
+        "situacao_associacao": "pendente"
+      },
+      {
+        "id": 26,
+        "produtor": "legado",
+        "escopo": "jobsearch",
+        "chave_origem": "bd612a93615a51e0978d9f121e2cf1f4f5c7035771a830dadf825108c42e43a1",
+        "comunicada_em": "2026-12-13",
+        "url": null,
+        "arquivo": "oportunidades/itens/linkedin-4501095856.md",
+        "localizador": "Candidatura — 2026-12-13",
+        "trecho": "Ainda não enviada.** Solicitado link de acesso por e-mail.",
+        "situacao_associacao": "pendente"
+      },
+      {
+        "id": 27,
+        "produtor": "legado",
+        "escopo": "jobsearch",
+        "chave_origem": "d7113d9365252f6fe054b49b345db16b45b3fc4bb29ff3f52eb7743080fd39be",
+        "comunicada_em": null,
+        "url": null,
+        "arquivo": "oportunidades/itens/linkedin-4501095856.md",
+        "localizador": "Continuação — envio confirmado",
+        "trecho": "**Candidatura enviada, protocolo 2074056.** Autenticação por link fornecido pelo usuário.",
+        "situacao_associacao": "pendente"
+      },
+      {
+        "id": 28,
+        "produtor": "legado",
+        "escopo": "jobsearch",
+        "chave_origem": "978b5c893831d31f1254c626462831e3d778b70c95f1e88d7e298f6bfdb0495d",
+        "comunicada_em": null,
+        "url": null,
+        "arquivo": "oportunidades/itens/linkedin-4501310161.md",
+        "localizador": "Estado",
+        "trecho": "Ainda sem envio confirmado.",
+        "situacao_associacao": "pendente"
+      },
+      {
+        "id": 29,
+        "produtor": "legado",
+        "escopo": "jobsearch",
+        "chave_origem": "2396346336c9b93e155cb2fab56aa15870fd518d3b9220b3c4f0091df2a4e4de",
+        "comunicada_em": "2026-12-13",
+        "url": null,
+        "arquivo": "oportunidades/itens/linkedin-4501335385.md",
+        "localizador": "Candidatura — 2026-12-13",
+        "trecho": "Não enviada**, sem redefinição de senha.",
+        "situacao_associacao": "pendente"
+      },
+      {
+        "id": 30,
+        "produtor": "legado",
+        "escopo": "jobsearch",
+        "chave_origem": "ac694aa3de1e98c2462720c09a41f327288163eb8def5f2c272a7caa107a76d9",
+        "comunicada_em": "2026-12-13",
+        "url": null,
+        "arquivo": "oportunidades/itens/linkedin-4501365470.md",
+        "localizador": "Verificação para candidatura — 2026-12-13",
+        "trecho": "Não enviada.",
+        "situacao_associacao": "pendente"
+      },
+      {
+        "id": 31,
+        "produtor": "legado",
+        "escopo": "jobsearch",
+        "chave_origem": "60c7d00d0c458aae52925602f0387c0c53bfc10109fa6d48f113ee9f519889f7",
+        "comunicada_em": "2026-12-13",
+        "url": null,
+        "arquivo": "oportunidades/itens/linkedin-4501384832.md",
+        "localizador": "Candidatura — 2026-12-13",
+        "trecho": "**Candidatura enviada e confirmada por “Candidatura finalizada!” na Gupy**, candidatura 785087844, vaga oficial 13020406.",
+        "situacao_associacao": "pendente"
+      },
+      {
+        "id": 32,
+        "produtor": "legado",
+        "escopo": "jobsearch",
+        "chave_origem": "db304dcc751ef866374d77e521d1f3016503574574915a4a970f14b8add00062",
+        "comunicada_em": "2026-12-14",
+        "url": null,
+        "arquivo": "oportunidades/itens/linkedin-4501384832.md",
+        "localizador": "Solicitação de teste — rodada de e-mail de 2026-12-14",
+        "trecho": "[Gmail 1a26fe2c4ee1e7a0](https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a26fe2c4ee1e7a0) identifica a vaga Gupy **13020406**, Consultor(a) de Sistemas (PJ), e solicita **teste online obrigatório**. Não informa prazo nem comprova aprovação de uma etapa anterior. Thread de uma mensagem.",
+        "situacao_associacao": "pendente"
+      },
+      {
+        "id": 33,
+        "produtor": "legado",
+        "escopo": "jobsearch",
+        "chave_origem": "355ed8f88462cf1ca77a70a9574855552b11973172571207caa6eb3f165bbad5",
+        "comunicada_em": "2026-12-13",
+        "url": null,
+        "arquivo": "oportunidades/itens/linkedin-4501521853.md",
+        "localizador": "Candidatura — 2026-12-13",
+        "trecho": "Não concluída:** pergunta 4 sobre experiência em empresas HRIS/ATS ou SaaS aguarda esclarecimento; usuário mencionou Atlas/MCPs, sem confirmação ainda de serviço hospedado para clientes ou atuação empresarial SaaS.",
+        "situacao_associacao": "pendente"
+      },
+      {
+        "id": 34,
+        "produtor": "legado",
+        "escopo": "jobsearch",
+        "chave_origem": "a43b58560e1337ecf7b740938a963e666d12df6db9a6f366536cb85eb0581ee5",
+        "comunicada_em": null,
+        "url": null,
+        "arquivo": "oportunidades/itens/linkedin-4501521853.md",
+        "localizador": "Continuação — contexto informado pelo usuário",
+        "trecho": "não concluída.",
+        "situacao_associacao": "pendente"
+      },
+      {
+        "id": 35,
+        "produtor": "legado",
+        "escopo": "jobsearch",
+        "chave_origem": "cfd87dd7d50e0a860532a6afc1eb8d8c6fac7c7b45d3de76d49e6ae55086e2cc",
+        "comunicada_em": "2026-12-13",
+        "url": null,
+        "arquivo": "oportunidades/itens/linkedin-4501525590.md",
+        "localizador": "Candidatura — 2026-12-13",
+        "trecho": "**Enviada e confirmada** por “Candidatura enviada! Obrigado pela candidatura.” no [Quickin oficial](https://jobs.quickin.io/iob/jobs/6b1afc66967e2f00125d7157/apply), código MOZ1595.",
+        "situacao_associacao": "pendente"
+      },
+      {
+        "id": 36,
+        "produtor": "legado",
+        "escopo": "jobsearch",
+        "chave_origem": "bdc2823919b889023a06fae8cff06474a0c497dac0f5182fc054ac4d9b0eb368",
+        "comunicada_em": "2026-12-13",
+        "url": null,
+        "arquivo": "oportunidades/itens/linkedin-4501552099.md",
+        "localizador": "Candidatura — 2026-12-13",
+        "trecho": "Ainda não enviada:** reCAPTCHA aguardando confirmação específica para interação ou resolução manual.",
+        "situacao_associacao": "pendente"
+      },
+      {
+        "id": 37,
+        "produtor": "legado",
+        "escopo": "jobsearch",
+        "chave_origem": "b08651cc339ce841082bc55a694f320b33412691f1f4d37e4111690fe4043987",
+        "comunicada_em": "2026-12-13",
+        "url": null,
+        "arquivo": "oportunidades/itens/linkedin-4501562431.md",
+        "localizador": "Candidatura — 2026-12-13",
+        "trecho": "Candidatura enviada e confirmada** por “OBRIGADO PELA SUA CANDIDATURA! Sua inscrição foi recebida.” Currículo completo em texto, graduação concluída, início imediato, disponibilidade híbrida Rio e pretensão R$ 8.001–10.000.",
+        "situacao_associacao": "pendente"
+      },
+      {
+        "id": 38,
+        "produtor": "legado",
+        "escopo": "jobsearch",
+        "chave_origem": "5d413628bf8b2d0e6ca895efc34d60b8af9c82047883a51f742e540bfa798890",
+        "comunicada_em": "2026-12-13",
+        "url": null,
+        "arquivo": "oportunidades/execucoes/2026-12-13-candidaturas.md",
+        "localizador": "Escopo atualizado pelo usuário",
+        "trecho": "Descartar os seis estágios porque a graduação já foi concluída: Nexans (4501549254), Samsung (4501570258), Qualcomm (4500576754), Arcadis (4491921015), Vammo (4501398264) e Beiersdorf (4499178504). Não enviar candidaturas a esses anúncios. Preferência de navegação: tentar primeiro o navegador interno; recorrer ao externo somente em falha.",
+        "situacao_associacao": "pendente"
+      },
+      {
+        "id": 39,
+        "produtor": "legado",
+        "escopo": "jobsearch",
+        "chave_origem": "97269af998b205c9c7376b2258a7f4ae2e0661e06f1a8c8df6c6d3dba3cf81c2",
+        "comunicada_em": "2026-12-14",
+        "url": null,
+        "arquivo": "oportunidades/execucoes/2026-12-14-email.md",
+        "localizador": "Mudanças de acompanhamento",
+        "trecho": "- Jobbol enviou aviso genérico de candidatura/currículo sem cargo/ID; não atribuído a Miner, Suporte ou Cloud. Aviso de currículo incompleto não substitui a conferência posterior registrada no fluxo interativo. Links de acesso não acionados.",
+        "situacao_associacao": "pendente"
+      },
+      {
+        "id": 40,
+        "produtor": "legado",
+        "escopo": "jobsearch",
+        "chave_origem": "1a0922502b9bb23abeae3f786efc64fcedfda147b9b31dce594c1852b579333a",
+        "comunicada_em": "2026-12-14",
+        "url": null,
+        "arquivo": "oportunidades/itens/linkedin-4466580963.md",
+        "localizador": "Confirmação adicional por e-mail — 2026-12-14",
+        "trecho": "confirma recebimento da candidatura ao Forward Deployed AI Scientist, Brazil - BCG X.",
+        "situacao_associacao": "pendente"
+      },
+      {
+        "id": 41,
+        "produtor": "legado",
+        "escopo": "jobsearch",
+        "chave_origem": "7d414aa44db40cb98b788141539261637e247e225d8e65ee9e5674a8be8ef559",
+        "comunicada_em": "2026-12-14",
+        "url": null,
+        "arquivo": "oportunidades/itens/linkedin-4501525590.md",
+        "localizador": "Confirmação e boas-vindas — rodada de 2026-12-14",
+        "trecho": "confirma inscrição ao Engenheiro(a) de IA Sênior, Todo o Brasil.",
+        "situacao_associacao": "pendente"
+      }
+    ]
+  },
+  "avaliacoes_qualificadores": {
+    "sql": "select a.id,i.valor,a.prioridade,a.prioridade_declarada,a.confianca,a.elegibilidade,a.localizador_origem from avaliacao a join identificador_oportunidade i on i.oportunidade_id=a.oportunidade_id and i.provedor='legado' where a.item_importacao_id is not null",
+    "linhas": [
+      {
+        "id": 3,
+        "valor": "ashby-latamcent-97e5befa-b06f-460d-8bbd-d987cc39b8e8",
+        "prioridade": null,
+        "prioridade_declarada": null,
+        "confianca": "media",
+        "elegibilidade": "incompativel",
+        "localizador_origem": "Avaliação — 2026-12-10"
+      },
+      {
+        "id": 18,
+        "valor": "ashby-optery-d87200e8-2ec1-4bdb-8b17-f64453cb3684",
+        "prioridade": null,
+        "prioridade_declarada": null,
+        "confianca": "alta",
+        "elegibilidade": "incompativel",
+        "localizador_origem": "Avaliação — 2026-12-11"
+      },
+      {
+        "id": 19,
+        "valor": "ashby-scalearmy-c67d3d36-7757-40b6-97ae-725513491a42",
+        "prioridade": null,
+        "prioridade_declarada": null,
+        "confianca": "alta",
+        "elegibilidade": "incompativel",
+        "localizador_origem": "Avaliação — 2026-12-11"
+      },
+      {
+        "id": 20,
+        "valor": "ashby-truelogic-f19ebab4-9502-482e-8052-c02e6435c564",
+        "prioridade": null,
+        "prioridade_declarada": null,
+        "confianca": "alta",
+        "elegibilidade": "incompativel",
+        "localizador_origem": "Avaliação — 2026-12-11"
+      },
+      {
+        "id": 21,
+        "valor": "breezy-ruvixx-51b217d7eb04",
+        "prioridade": "alta",
+        "prioridade_declarada": "prioridade **alta",
+        "confianca": "media",
+        "elegibilidade": "condicional",
+        "localizador_origem": "Avaliação — 2026-12-11"
+      },
+      {
+        "id": 43,
+        "valor": "catho-38616088",
+        "prioridade": "media_alta",
+        "prioridade_declarada": "prioridade: **media-alta",
+        "confianca": "media",
+        "elegibilidade": "condicional",
+        "localizador_origem": "Avaliação — rodada de e-mail de 2026-12-13"
+      },
+      {
+        "id": 4,
+        "valor": "deepixel-ai-engineer-remote-echwj",
+        "prioridade": null,
+        "prioridade_declarada": null,
+        "confianca": "alta",
+        "elegibilidade": "incompativel",
+        "localizador_origem": "Avaliação — 2026-12-10"
+      },
+      {
+        "id": 52,
+        "valor": "greenhouse-admios-5751446002",
+        "prioridade": "media_baixa",
+        "prioridade_declarada": "prioridade **media-baixa",
+        "confianca": "media",
+        "elegibilidade": "condicional",
+        "localizador_origem": "Avaliação — 2026-12-14"
+      },
+      {
+        "id": 5,
+        "valor": "greenhouse-enumerate-4471039009",
+        "prioridade": "media",
+        "prioridade_declarada": "prioridade media",
+        "confianca": "media",
+        "elegibilidade": "condicional",
+        "localizador_origem": "Avaliação — 2026-12-10"
+      },
+      {
+        "id": 22,
+        "valor": "greenhouse-enveritas-4006514008",
+        "prioridade": "baixa",
+        "prioridade_declarada": "prioridade **baixa",
+        "confianca": "media",
+        "elegibilidade": "condicional",
+        "localizador_origem": "Avaliação — 2026-12-11"
+      },
+      {
+        "id": 23,
+        "valor": "greenhouse-enveritas-5498672008",
+        "prioridade": null,
+        "prioridade_declarada": null,
+        "confianca": "alta",
+        "elegibilidade": "incompativel",
+        "localizador_origem": "Avaliação — 2026-12-11"
+      },
+      {
+        "id": 1,
+        "valor": "greenhouse-nortal-5268685007",
+        "prioridade": "media",
+        "prioridade_declarada": "prioridade **media",
+        "confianca": "media",
+        "elegibilidade": "desconhecida",
+        "localizador_origem": "Avaliação — 2026-12-09"
+      },
+      {
+        "id": 53,
+        "valor": "greenhouse-nortal-5286444007",
+        "prioridade": "media",
+        "prioridade_declarada": "prioridade **media",
+        "confianca": "media",
+        "elegibilidade": "condicional",
+        "localizador_origem": "Avaliação — 2026-12-14"
+      },
+      {
+        "id": 6,
+        "valor": "greenhouse-sportygroup-5030656101",
+        "prioridade": null,
+        "prioridade_declarada": null,
+        "confianca": "alta",
+        "elegibilidade": "incompativel",
+        "localizador_origem": "Avaliação — 2026-12-10"
+      },
+      {
+        "id": 54,
+        "valor": "hsnlabs-ai-engineer-jr",
+        "prioridade": null,
+        "prioridade_declarada": null,
+        "confianca": "alta",
+        "elegibilidade": "incompativel",
+        "localizador_origem": "Avaliação — 2026-12-14"
+      },
+      {
+        "id": 55,
+        "valor": "hsnlabs-forward-deployed-engineer",
+        "prioridade": null,
+        "prioridade_declarada": null,
+        "confianca": "alta",
+        "elegibilidade": "incompativel",
+        "localizador_origem": "Avaliação — 2026-12-14"
+      },
+      {
+        "id": 56,
+        "valor": "kaiban-ai-engineer-junior",
+        "prioridade": "alta",
+        "prioridade_declarada": "prioridade **alta",
+        "confianca": "media",
+        "elegibilidade": "condicional",
+        "localizador_origem": "Avaliação — 2026-12-14"
+      },
+      {
+        "id": 57,
+        "valor": "lever-ryzlabs-5318e96e-f58b-439c-8172-a812def9e38f",
+        "prioridade": "baixa",
+        "prioridade_declarada": "prioridade **baixa",
+        "confianca": "media",
+        "elegibilidade": "condicional",
+        "localizador_origem": "Avaliação — 2026-12-14"
+      },
+      {
+        "id": 7,
+        "valor": "linkedin-4297221231",
+        "prioridade": "media",
+        "prioridade_declarada": "prioridade media",
+        "confianca": "media",
+        "elegibilidade": "condicional",
+        "localizador_origem": "Avaliação — 2026-12-10"
+      },
+      {
+        "id": 36,
+        "valor": "linkedin-4447200628",
+        "prioridade": "media_baixa",
+        "prioridade_declarada": "prioridade: **media-baixa",
+        "confianca": "media",
+        "elegibilidade": "condicional",
+        "localizador_origem": "Avaliação — rodada de e-mail de 2026-12-12"
+      },
+      {
+        "id": 37,
+        "valor": "linkedin-4466588224",
+        "prioridade": null,
+        "prioridade_declarada": null,
+        "confianca": "media",
+        "elegibilidade": "desconhecida",
+        "localizador_origem": "Avaliação — rodada de e-mail de 2026-12-12"
+      },
+      {
+        "id": 29,
+        "valor": "linkedin-4484276094",
+        "prioridade": "media_baixa",
+        "prioridade_declarada": "prioridade media-baixa",
+        "confianca": "media",
+        "elegibilidade": "condicional",
+        "localizador_origem": "Avaliação — e-mail de 2026-12-11"
+      },
+      {
+        "id": 59,
+        "valor": "linkedin-4487027402",
+        "prioridade": "baixa",
+        "prioridade_declarada": "prioridade: **baixa",
+        "confianca": "media",
+        "elegibilidade": "condicional",
+        "localizador_origem": "Avaliação — rodada de e-mail de 2026-12-14"
+      },
+      {
+        "id": 30,
+        "valor": "linkedin-4488442328",
+        "prioridade": null,
+        "prioridade_declarada": null,
+        "confianca": "baixa",
+        "elegibilidade": "desconhecida",
+        "localizador_origem": "Verificação e avaliação parcial — e-mail de 2026-12-11"
+      },
+      {
+        "id": 8,
+        "valor": "linkedin-4492420848",
+        "prioridade": null,
+        "prioridade_declarada": null,
+        "confianca": "alta",
+        "elegibilidade": "incompativel",
+        "localizador_origem": "Verificação — busca ativa de 2026-12-10"
+      },
+      {
+        "id": 12,
+        "valor": "linkedin-4492655776",
+        "prioridade": null,
+        "prioridade_declarada": null,
+        "confianca": "media",
+        "elegibilidade": "desconhecida",
+        "localizador_origem": "Avaliação — 2026-12-10; Evidências atuais selecionadas"
+      },
+      {
+        "id": 60,
+        "valor": "linkedin-4493222386",
+        "prioridade": "alta",
+        "prioridade_declarada": "prioridade: **alta",
+        "confianca": "media",
+        "elegibilidade": "condicional",
+        "localizador_origem": "Avaliação — rodada de e-mail de 2026-12-14"
+      },
+      {
+        "id": 9,
+        "valor": "linkedin-4493232099",
+        "prioridade": "alta",
+        "prioridade_declarada": "prioridade alta",
+        "confianca": "media",
+        "elegibilidade": "condicional",
+        "localizador_origem": "Avaliação — busca ativa de 2026-12-10"
+      },
+      {
+        "id": 13,
+        "valor": "linkedin-4496836195",
+        "prioridade": null,
+        "prioridade_declarada": null,
+        "confianca": "media",
+        "elegibilidade": "condicional",
+        "localizador_origem": "Avaliação — 2026-12-10; Evidências atuais selecionadas"
+      },
+      {
+        "id": 2,
+        "valor": "linkedin-4497322176",
+        "prioridade": "alta",
+        "prioridade_declarada": "prioridade **alta",
+        "confianca": "media",
+        "elegibilidade": "desconhecida",
+        "localizador_origem": "Avaliação — 2026-12-09"
+      },
+      {
+        "id": 38,
+        "valor": "linkedin-4497910888",
+        "prioridade": "baixa",
+        "prioridade_declarada": "prioridade: **baixa",
+        "confianca": "media",
+        "elegibilidade": "condicional",
+        "localizador_origem": "Avaliação — rodada de e-mail de 2026-12-12"
+      },
+      {
+        "id": 39,
+        "valor": "linkedin-4498355211",
+        "prioridade": "media",
+        "prioridade_declarada": "prioridade: **media",
+        "confianca": "media",
+        "elegibilidade": "condicional",
+        "localizador_origem": "Avaliação — rodada de e-mail de 2026-12-12"
+      },
+      {
+        "id": 44,
+        "valor": "linkedin-4498770366",
+        "prioridade": "baixa",
+        "prioridade_declarada": "prioridade: **baixa",
+        "confianca": "media",
+        "elegibilidade": "condicional",
+        "localizador_origem": "Avaliação — rodada de e-mail de 2026-12-13"
+      },
+      {
+        "id": 31,
+        "valor": "linkedin-4498846367",
+        "prioridade": "baixa",
+        "prioridade_declarada": "prioridade baixa",
+        "confianca": "baixa",
+        "elegibilidade": "condicional",
+        "localizador_origem": "Avaliação — e-mail de 2026-12-11"
+      },
+      {
+        "id": 10,
+        "valor": "linkedin-4498939253",
+        "prioridade": "alta",
+        "prioridade_declarada": "prioridade alta",
+        "confianca": "media",
+        "elegibilidade": "condicional",
+        "localizador_origem": "Avaliação — 2026-12-10"
+      },
+      {
+        "id": 45,
+        "valor": "linkedin-4499397716",
+        "prioridade": "baixa",
+        "prioridade_declarada": "prioridade: **baixa",
+        "confianca": "media",
+        "elegibilidade": "condicional",
+        "localizador_origem": "Avaliação — rodada de e-mail de 2026-12-13"
+      },
+      {
+        "id": 14,
+        "valor": "linkedin-4499880981",
+        "prioridade": null,
+        "prioridade_declarada": null,
+        "confianca": "media",
+        "elegibilidade": "condicional",
+        "localizador_origem": "Avaliação — 2026-12-10; Evidências atuais selecionadas"
+      },
+      {
+        "id": 15,
+        "valor": "linkedin-4500095205",
+        "prioridade": null,
+        "prioridade_declarada": null,
+        "confianca": "media",
+        "elegibilidade": "condicional",
+        "localizador_origem": "Avaliação — 2026-12-10; Evidências atuais selecionadas"
+      },
+      {
+        "id": 61,
+        "valor": "linkedin-4500188677",
+        "prioridade": "media",
+        "prioridade_declarada": "prioridade: **media",
+        "confianca": "media",
+        "elegibilidade": "condicional",
+        "localizador_origem": "Avaliação — rodada de e-mail de 2026-12-14"
+      },
+      {
+        "id": 32,
+        "valor": "linkedin-4500229925",
+        "prioridade": "alta",
+        "prioridade_declarada": "prioridade alta",
+        "confianca": "media",
+        "elegibilidade": "condicional",
+        "localizador_origem": "Avaliação — e-mail de 2026-12-11"
+      },
+      {
+        "id": 62,
+        "valor": "linkedin-4500445843",
+        "prioridade": "baixa",
+        "prioridade_declarada": "prioridade: **baixa",
+        "confianca": "media",
+        "elegibilidade": "condicional",
+        "localizador_origem": "Avaliação — rodada de e-mail de 2026-12-14"
+      },
+      {
+        "id": 33,
+        "valor": "linkedin-4500488724",
+        "prioridade": "media_baixa",
+        "prioridade_declarada": "prioridade media-baixa",
+        "confianca": "media",
+        "elegibilidade": "condicional",
+        "localizador_origem": "Avaliação — e-mail de 2026-12-11"
+      },
+      {
+        "id": 40,
+        "valor": "linkedin-4500895194",
+        "prioridade": null,
+        "prioridade_declarada": null,
+        "confianca": "media",
+        "elegibilidade": "condicional",
+        "localizador_origem": "Avaliação — rodada de e-mail de 2026-12-12"
+      },
+      {
+        "id": 41,
+        "valor": "linkedin-4501027657",
+        "prioridade": null,
+        "prioridade_declarada": null,
+        "confianca": "media",
+        "elegibilidade": "condicional",
+        "localizador_origem": "Avaliação — rodada de e-mail de 2026-12-12"
+      },
+      {
+        "id": 63,
+        "valor": "linkedin-4501074526",
+        "prioridade": null,
+        "prioridade_declarada": null,
+        "confianca": "media",
+        "elegibilidade": "incompativel",
+        "localizador_origem": "Avaliação — rodada de e-mail de 2026-12-14"
+      },
+      {
+        "id": 42,
+        "valor": "linkedin-4501094600",
+        "prioridade": null,
+        "prioridade_declarada": null,
+        "confianca": "media",
+        "elegibilidade": "condicional",
+        "localizador_origem": "Avaliação — rodada de e-mail de 2026-12-12"
+      },
+      {
+        "id": 46,
+        "valor": "linkedin-4501365470",
+        "prioridade": "alta",
+        "prioridade_declarada": "prioridade: **alta",
+        "confianca": "baixa",
+        "elegibilidade": "desconhecida",
+        "localizador_origem": "Avaliação — rodada de e-mail de 2026-12-13"
+      },
+      {
+        "id": 47,
+        "valor": "linkedin-4501384832",
+        "prioridade": "baixa",
+        "prioridade_declarada": "prioridade: **baixa",
+        "confianca": "media",
+        "elegibilidade": "condicional",
+        "localizador_origem": "Avaliação — rodada de e-mail de 2026-12-13"
+      },
+      {
+        "id": 48,
+        "valor": "linkedin-4501521853",
+        "prioridade": "media",
+        "prioridade_declarada": "prioridade: **media",
+        "confianca": "media",
+        "elegibilidade": "condicional",
+        "localizador_origem": "Avaliação — rodada de e-mail de 2026-12-13"
+      },
+      {
+        "id": 49,
+        "valor": "linkedin-4501525590",
+        "prioridade": "media_alta",
+        "prioridade_declarada": "prioridade: **media-alta",
+        "confianca": "media",
+        "elegibilidade": "condicional",
+        "localizador_origem": "Avaliação — rodada de e-mail de 2026-12-13"
+      },
+      {
+        "id": 50,
+        "valor": "linkedin-4501549254",
+        "prioridade": "baixa",
+        "prioridade_declarada": "prioridade: **baixa",
+        "confianca": "media",
+        "elegibilidade": "condicional",
+        "localizador_origem": "Avaliação — rodada de e-mail de 2026-12-13"
+      },
+      {
+        "id": 51,
+        "valor": "linkedin-4501552099",
+        "prioridade": "baixa",
+        "prioridade_declarada": "prioridade: **baixa",
+        "confianca": "media",
+        "elegibilidade": "condicional",
+        "localizador_origem": "Avaliação — rodada de e-mail de 2026-12-13"
+      },
+      {
+        "id": 64,
+        "valor": "linkedin-4501711107",
+        "prioridade": "baixa",
+        "prioridade_declarada": "prioridade: **baixa",
+        "confianca": "baixa",
+        "elegibilidade": "condicional",
+        "localizador_origem": "Avaliação — rodada de e-mail de 2026-12-14"
+      },
+      {
+        "id": 65,
+        "valor": "linkedin-4501713425",
+        "prioridade": "media_alta",
+        "prioridade_declarada": "prioridade: **media-alta",
+        "confianca": "media",
+        "elegibilidade": "condicional",
+        "localizador_origem": "Avaliação — rodada de e-mail de 2026-12-14"
+      },
+      {
+        "id": 66,
+        "valor": "linkedin-4501724622",
+        "prioridade": "media",
+        "prioridade_declarada": "prioridade: **media",
+        "confianca": "baixa",
+        "elegibilidade": "condicional",
+        "localizador_origem": "Avaliação — rodada de e-mail de 2026-12-14"
+      },
+      {
+        "id": 16,
+        "valor": "mail-1a23b8b176cc95b4",
+        "prioridade": null,
+        "prioridade_declarada": null,
+        "confianca": "media",
+        "elegibilidade": "condicional",
+        "localizador_origem": "Avaliação — 2026-12-10; Evidências atuais selecionadas"
+      },
+      {
+        "id": 34,
+        "valor": "mail-1a249fe7940d757a",
+        "prioridade": "baixa",
+        "prioridade_declarada": "prioridade baixa",
+        "confianca": "media",
+        "elegibilidade": "condicional",
+        "localizador_origem": "Avaliação — e-mail de 2026-12-11"
+      },
+      {
+        "id": 17,
+        "valor": "mail-1a25100428462134",
+        "prioridade": null,
+        "prioridade_declarada": null,
+        "confianca": "baixa",
+        "elegibilidade": "condicional",
+        "localizador_origem": "Avaliação — 2026-12-10; Evidências atuais selecionadas"
+      },
+      {
+        "id": 35,
+        "valor": "mail-1a25e8f1ba45f201",
+        "prioridade": "baixa",
+        "prioridade_declarada": "prioridade baixa",
+        "confianca": "baixa",
+        "elegibilidade": "condicional",
+        "localizador_origem": "Avaliação — e-mail de 2026-12-11"
+      },
+      {
+        "id": 24,
+        "valor": "recruitee-somnio-senior-go-developer",
+        "prioridade": "media_baixa",
+        "prioridade_declarada": "prioridade **media-baixa",
+        "confianca": "media",
+        "elegibilidade": "condicional",
+        "localizador_origem": "Avaliação — 2026-12-11"
+      },
+      {
+        "id": 58,
+        "valor": "skillbourg-axnzitddiw",
+        "prioridade": "alta",
+        "prioridade_declarada": "prioridade **alta",
+        "confianca": "media",
+        "elegibilidade": "condicional",
+        "localizador_origem": "Avaliação — 2026-12-14"
+      },
+      {
+        "id": 25,
+        "valor": "smartrecruiters-applaudo-744000159937799",
+        "prioridade": "baixa",
+        "prioridade_declarada": "prioridade **baixa",
+        "confianca": "media",
+        "elegibilidade": "condicional",
+        "localizador_origem": "Avaliação — 2026-12-11"
+      },
+      {
+        "id": 11,
+        "valor": "techlumas-ai-ml-engineer",
+        "prioridade": "baixa",
+        "prioridade_declarada": "prioridade baixa",
+        "confianca": "baixa",
+        "elegibilidade": "condicional",
+        "localizador_origem": "Avaliação — 2026-12-10"
+      },
+      {
+        "id": 26,
+        "valor": "workable-azumo-37A90941C3",
+        "prioridade": "media",
+        "prioridade_declarada": "prioridade **media",
+        "confianca": "media",
+        "elegibilidade": "condicional",
+        "localizador_origem": "Avaliação — 2026-12-11"
+      },
+      {
+        "id": 27,
+        "valor": "workable-azumo-95E09FC57F",
+        "prioridade": "media_baixa",
+        "prioridade_declarada": "prioridade **media-baixa",
+        "confianca": "media",
+        "elegibilidade": "condicional",
+        "localizador_origem": "Avaliação — 2026-12-11"
+      },
+      {
+        "id": 28,
+        "valor": "workable-beon-6H4jRC28Pn1KyccGVvoE2F",
+        "prioridade": "baixa",
+        "prioridade_declarada": "prioridade **baixa",
+        "confianca": "media",
+        "elegibilidade": "condicional",
+        "localizador_origem": "Avaliação — 2026-12-11"
+      }
+    ]
+  },
+  "relatorios": {
+    "sql": "select r.id,r.titulo,r.cobertura_participantes,d.chave_origem,d.iniciada_em,d.fim,d.janela_inicio,d.janela_fim,s.mensagens_lidas,s.oportunidades_distintas,s.novas,s.retomadas,s.avaliacoes_completas,s.preliminares,s.pendentes,s.fontes_inacessiveis from relatorio r join rodada d on d.id=r.rodada_id join resumo_rodada s on s.id=r.resumo_rodada_id",
+    "linhas": [
+      {
+        "id": 1,
+        "titulo": "Teste amostral — implantação em 2026-12-09",
+        "cobertura_participantes": "parcial",
+        "chave_origem": "legacy:manual:27bc27e83fe461b79085e36345f8734d3f706c865dd2affa52a8d54ff18e8719",
+        "iniciada_em": null,
+        "fim": null,
+        "janela_inicio": null,
+        "janela_fim": null,
+        "mensagens_lidas": null,
+        "oportunidades_distintas": 3,
+        "novas": null,
+        "retomadas": null,
+        "avaliacoes_completas": null,
+        "preliminares": null,
+        "pendentes": null,
+        "fontes_inacessiveis": null
+      },
+      {
+        "id": 2,
+        "titulo": "Busca ativa internacional — 2026-12-10",
+        "cobertura_participantes": "completa",
+        "chave_origem": "legacy:busca_ativa:2026-12-10T12:59:42.502Z",
+        "iniciada_em": "2026-12-10T12:59:42.502Z",
+        "fim": null,
+        "janela_inicio": null,
+        "janela_fim": null,
+        "mensagens_lidas": null,
+        "oportunidades_distintas": 10,
+        "novas": 8,
+        "retomadas": null,
+        "avaliacoes_completas": 9,
+        "preliminares": null,
+        "pendentes": null,
+        "fontes_inacessiveis": null
+      },
+      {
+        "id": 3,
+        "titulo": "E-mails — primeira coleta em 2026-12-10",
+        "cobertura_participantes": "completa",
+        "chave_origem": "legacy:c5a5c8d9-8272-45fc-9ec8-73a0de427d44:2026-12-10T11:56:11.000Z",
+        "iniciada_em": "2026-12-10T11:56:11.000Z",
+        "fim": null,
+        "janela_inicio": "2026-11-10T11:56:11.000Z",
+        "janela_fim": "2026-12-10T11:56:11.000Z",
+        "mensagens_lidas": 453,
+        "oportunidades_distintas": 785,
+        "novas": 769,
+        "retomadas": null,
+        "avaliacoes_completas": 6,
+        "preliminares": null,
+        "pendentes": 779,
+        "fontes_inacessiveis": null
+      },
+      {
+        "id": 4,
+        "titulo": "Busca ativa internacional — 2026-12-11",
+        "cobertura_participantes": "completa",
+        "chave_origem": "legacy:5fb09260-eb82-4fa6-aeb6-3875e64dc0bf:2026-12-11T12:58:31.478Z",
+        "iniciada_em": "2026-12-11T12:58:31.478Z",
+        "fim": null,
+        "janela_inicio": null,
+        "janela_fim": null,
+        "mensagens_lidas": null,
+        "oportunidades_distintas": 12,
+        "novas": 12,
+        "retomadas": null,
+        "avaliacoes_completas": 11,
+        "preliminares": null,
+        "pendentes": null,
+        "fontes_inacessiveis": null
+      },
+      {
+        "id": 5,
+        "titulo": "E-mails — coleta incremental de 2026-12-11",
+        "cobertura_participantes": "completa",
+        "chave_origem": "legacy:c5a5c8d9-8272-45fc-9ec8-73a0de427d44:2026-12-11T11:56:30.000Z",
+        "iniciada_em": "2026-12-11T11:56:30.000Z",
+        "fim": null,
+        "janela_inicio": "2026-12-08T11:56:11.000Z",
+        "janela_fim": "2026-12-11T11:56:30.000Z",
+        "mensagens_lidas": 48,
+        "oportunidades_distintas": 95,
+        "novas": 18,
+        "retomadas": null,
+        "avaliacoes_completas": 6,
+        "preliminares": null,
+        "pendentes": 787,
+        "fontes_inacessiveis": 1
+      },
+      {
+        "id": 6,
+        "titulo": "E-mails — rodada de 2026-12-12",
+        "cobertura_participantes": "completa",
+        "chave_origem": "legacy:c5a5c8d9-8272-45fc-9ec8-73a0de427d44:2026-12-12T12:04:06.000Z",
+        "iniciada_em": "2026-12-12T12:04:06.000Z",
+        "fim": "2026-12-12T12:17:33Z",
+        "janela_inicio": "2026-12-09T11:56:30.000Z",
+        "janela_fim": "2026-12-12T12:04:06.000Z",
+        "mensagens_lidas": 56,
+        "oportunidades_distintas": 71,
+        "novas": 15,
+        "retomadas": null,
+        "avaliacoes_completas": 7,
+        "preliminares": null,
+        "pendentes": 791,
+        "fontes_inacessiveis": null
+      },
+      {
+        "id": 7,
+        "titulo": "E-mails — coleta e avaliações de 2026-12-13",
+        "cobertura_participantes": "completa",
+        "chave_origem": "legacy:c5a5c8d9-8272-45fc-9ec8-73a0de427d44:2026-12-13T13:10:07.000Z",
+        "iniciada_em": "2026-12-13T13:10:07.000Z",
+        "fim": "2026-12-13T13:20:06Z",
+        "janela_inicio": "2026-12-10T12:04:06.000Z",
+        "janela_fim": "2026-12-13T13:10:07.000Z",
+        "mensagens_lidas": 50,
+        "oportunidades_distintas": 63,
+        "novas": 17,
+        "retomadas": null,
+        "avaliacoes_completas": 8,
+        "preliminares": 1,
+        "pendentes": 799,
+        "fontes_inacessiveis": null
+      },
+      {
+        "id": 8,
+        "titulo": "Busca ativa internacional — 2026-12-14",
+        "cobertura_participantes": "completa",
+        "chave_origem": "legacy:5fb09260-eb82-4fa6-aeb6-3875e64dc0bf:2026-12-14T12:59:54.751Z",
+        "iniciada_em": "2026-12-14T12:59:54.751Z",
+        "fim": "2026-12-14T13:09:16Z",
+        "janela_inicio": null,
+        "janela_fim": null,
+        "mensagens_lidas": null,
+        "oportunidades_distintas": 13,
+        "novas": 13,
+        "retomadas": null,
+        "avaliacoes_completas": 7,
+        "preliminares": null,
+        "pendentes": null,
+        "fontes_inacessiveis": null
+      },
+      {
+        "id": 9,
+        "titulo": "E-mails — coleta e avaliações de 2026-12-14",
+        "cobertura_participantes": "completa",
+        "chave_origem": "legacy:c5a5c8d9-8272-45fc-9ec8-73a0de427d44:2026-12-14T12:05:23.000Z",
+        "iniciada_em": "2026-12-14T12:05:23.000Z",
+        "fim": "2026-12-14T12:18:22Z",
+        "janela_inicio": "2026-12-11T13:10:07.000Z",
+        "janela_fim": "2026-12-14T12:05:23.000Z",
+        "mensagens_lidas": 50,
+        "oportunidades_distintas": 55,
+        "novas": 14,
+        "retomadas": null,
+        "avaliacoes_completas": 8,
+        "preliminares": null,
+        "pendentes": 796,
+        "fontes_inacessiveis": 2
+      },
+      {
+        "id": 10,
+        "titulo": "Busca ativa internacional — 15/12/2026",
+        "cobertura_participantes": "completa",
+        "chave_origem": "scheduled:5fb09260-eb82-4fa6-aeb6-3875e64dc0bf:2026-12-15T13:19:22.373Z",
+        "iniciada_em": "2026-12-15T13:19:22.373Z",
+        "fim": "2026-12-15T13:26:13Z",
+        "janela_inicio": "2026-12-01T13:19:22.373Z",
+        "janela_fim": "2026-12-15T13:19:22.373Z",
+        "mensagens_lidas": null,
+        "oportunidades_distintas": 8,
+        "novas": 7,
+        "retomadas": 1,
+        "avaliacoes_completas": 3,
+        "preliminares": 3,
+        "pendentes": 2,
+        "fontes_inacessiveis": 2
+      }
+    ]
+  }
+}

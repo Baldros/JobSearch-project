@@ -1,0 +1,18 @@
+{
+  "verificado_em": "2026-12-15T13:53:14.194125+00:00",
+  "base_utilizada": "snapshot-banco.json",
+  "checagens": {
+    "integrity_check": true,
+    "sem_violacoes_fk": true,
+    "sem_credenciais_preenchidas": true,
+    "legado_sem_resultados_por_requisito": true,
+    "legado_1001_revisoes": true,
+    "31_candidaturas": true,
+    "37_eventos": true,
+    "25_fichas_individuais_no_confronto": true,
+    "19_secoes_a_conciliar": true,
+    "47_condicoes_email": true
+  },
+  "resultado": "ok",
+  "efeitos": "Somente leitura do banco/schedulers e criação dos artefatos de auditoria no projeto. Fontes e snapshot conferidos por SHA-256; 22 links locais validados em verificação anterior."
+}

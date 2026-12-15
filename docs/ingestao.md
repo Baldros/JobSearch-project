@@ -124,3 +124,6 @@ Uma divergência da Vindler entre avaliação de 09/12 e pendência genérica de
 foi registrada com ambas as declarações. Hipóteses de aliases continuam separadas.
 Não descartar fontes antes de resolver recortes pendentes e concluir a transição
 dos schedulers.
+
+
+Detalhes contextuais, pretensões e manutenção complementar: [guia](detalhes-candidaturas.md).

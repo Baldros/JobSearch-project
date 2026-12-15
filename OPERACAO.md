@@ -57,11 +57,12 @@ As buscas podem criar notas em referencias/descobertas/ com a nova rota e motivo
 
 ## Arquivos de controle
 
-O acompanhamento de processos pode ser operado manualmente pela CLI, conforme
-`docs/candidaturas.md`. Consulte `v_candidaturas` para distinguir envios confirmados,
-desistências e informações desconhecidas. Os fluxos agendados atuais continuam
-com seu contrato de relatórios; o scheduler específico de acompanhamento permanece
-em aberto. Guardar um resultado não autoriza executar candidatura ou responder teste.
+O acompanhamento de processos funciona manualmente pela CLI e pelo scheduler de
+e-mail, conforme `docs/candidaturas.md` e `fluxos/acompanhamento-email.md`. Consulte
+`v_candidaturas` para distinguir envios confirmados, desistências e desconhecidos.
+O checkpoint de e-mail só avança após conferir relatórios e acompanhamento.
+Busca ativa e referências mantêm seus escopos. Guardar um resultado não autoriza
+executar candidatura, responder mensagem ou realizar teste.
 
 operacao/estado-email.json e operacao/estado-busca-ativa.json guardam cobertura, não capacidades. A ausência de período concluído exige a janela inicial do fluxo. São controles separados; nunca avançar o outro fluxo.
 

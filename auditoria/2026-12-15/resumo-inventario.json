@@ -1,0 +1,29 @@
+{
+  "arquivos": 916,
+  "tipos": {
+    "coletas": 7,
+    "evidencias": 8,
+    "execucoes": 12,
+    "indice": 1,
+    "itens": 888
+  },
+  "fichas_sem_identidade": [],
+  "sem_manifesto": [
+    "oportunidades/evidencias/2026-12-10-busca-ativa.md",
+    "oportunidades/evidencias/2026-12-10-email.md",
+    "oportunidades/historico.md",
+    "oportunidades/itens/mail-1a1d451dd715e868.md",
+    "oportunidades/itens/mail-1a2165db20e2ad2c.md"
+  ],
+  "sha_sem_correspondencia": [
+    "oportunidades/evidencias/2026-12-10-busca-ativa.md",
+    "oportunidades/evidencias/2026-12-10-email.md",
+    "oportunidades/historico.md",
+    "oportunidades/itens/mail-1a1d451dd715e868.md",
+    "oportunidades/itens/mail-1a2165db20e2ad2c.md"
+  ],
+  "secoes": 4556,
+  "trechos": 3037,
+  "secoes_texto_integral": 118,
+  "candidaturas": 31
+}

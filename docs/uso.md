@@ -117,3 +117,6 @@ Após um erro de banco ocupado, repita a operação com sua chave original.
 
 A CLI não pesquisa fontes, avalia candidatos, envia mensagens ou altera schedulers.
 O [contrato de ingestão](ingestao.md) documenta as ferramentas de migração.
+
+
+Detalhes contextuais, pretensões e manutenção complementar: [guia](detalhes-candidaturas.md).

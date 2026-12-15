@@ -34,3 +34,15 @@ O exemplo completo de lote foi validado via CLI numa base temporária, inclusive
 retry idempotente e consulta da cobertura. Isso valida o caminho de gravação;
 a primeira execução automática com coleta real permanece por confirmar.
 O acervo legado e os PDFs continuam preservados; não houve descarte.
+
+## Andamento das candidaturas pelo e-mail — 14/12/2026
+
+O scheduler de e-mail foi ampliado para registrar acompanhamento na expansão pela
+CLI, conforme `fluxos/acompanhamento-email.md`. A identidade da mensagem é separada
+da identidade do fato: confirmações adicionais acrescentam fontes ao evento existente.
+Datas antigas e ambiguidades não substituem o estado atual por suposição.
+
+Horário diário às 09:00, estado ACTIVE, identificador e chat original são preservados.
+O scheduler de busca ativa e o de referências GitHub não recebem alterações.
+A adaptação não executa uma coleta real nem avança checkpoints; a primeira rodada
+automática com acompanhamento ainda depende da próxima execução.
