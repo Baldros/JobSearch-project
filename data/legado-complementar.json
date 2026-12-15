@@ -1,0 +1,1663 @@
+{
+  "format": "jobsearch.enrichment.v1",
+  "registros": [
+    {
+      "oportunidade": "greenhouse-enumerate-4471039009",
+      "entity": "pretensao_candidatura",
+      "data": {
+        "chave_registro": "pretensao-inicial",
+        "texto_original": "**ENVIADA**: Greenhouse exibiu Thank you for applying e Your application has been received. Pretensão USD 2.500–3.500/mês; [currículo específico](../../output/pdf/Andre_Amorim_Enumerate_EN.pdf). Formação técnica concluída 2009–2013 como Other/Other; graduação em andamento no PDF. Banco de talentos de 24 meses e atualizações futuras recusados. Usuário depois acessou MyGreenhouse para acompanhar. Testes de repositórios não executados.",
+        "minimo_minor": 250000,
+        "maximo_minor": 350000,
+        "moeda": "USD",
+        "periodicidade": "mes",
+        "vinculo": null,
+        "negociavel": null,
+        "natureza": "desconhecido",
+        "estado": "enviado"
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/greenhouse-enumerate-4471039009.md",
+        "localizador": "linha 25",
+        "trecho": "**ENVIADA**: Greenhouse exibiu Thank you for applying e Your application has been received. Pretensão USD 2.500–3.500/mês; [currículo específico](../../output/pdf/Andre_Amorim_Enumerate_EN.pdf). Formação técnica concluída 2009–2013 como Other/Other; graduação em andamento no PDF. Banco de talentos de 24 meses e atualizações futuras recusados. Usuário depois acessou MyGreenhouse para acompanhar. Testes de repositórios não executados."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4297221231",
+      "entity": "pretensao_candidatura",
+      "data": {
+        "chave_registro": "pretensao-inicial",
+        "texto_original": "Exige graduação, 5+ anos Python web, 3+ anos SQL, SaaS e framework Python, 2+ anos APIs, React/Vue, Docker e AWS profissionais, além de uso de agentes. CV em inglês; nível mínimo de idioma não especificado. Salário, moeda efetiva, fuso, jornada e prazo não informados. Não transferir a pretensão USD do possível formulário Lever como promessa salarial.",
+        "minimo_minor": 400000,
+        "maximo_minor": 400000,
+        "moeda": "USD",
+        "periodicidade": "mes",
+        "vinculo": null,
+        "negociavel": null,
+        "natureza": "desconhecido",
+        "estado": "enviado"
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4297221231.md",
+        "localizador": "linha 16",
+        "trecho": "Exige graduação, 5+ anos Python web, 3+ anos SQL, SaaS e framework Python, 2+ anos APIs, React/Vue, Docker e AWS profissionais, além de uso de agentes. CV em inglês; nível mínimo de idioma não especificado. Salário, moeda efetiva, fuso, jornada e prazo não informados. Não transferir a pretensão USD do possível formulário Lever como promessa salarial."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4484276094",
+      "entity": "pretensao_candidatura",
+      "data": {
+        "chave_registro": "pretensao-inicial",
+        "texto_original": "Nome completo, contato, LinkedIn, Brasil/Rio de Janeiro e pretensão CLT de R$ 9.000/mês preenchidos com informações confirmadas. Usuário autorizou especificamente compartilhar o CPF com Contabilizei e Deloitte; identificador não persistido nos registros. Diversidade: preferência de não responder, demais campos opcionais vazios; consentimento de processamento conforme política do formulário. Questionário adicional: graduação completa, área de vagas do LinkedIn e ausência de vínculo familiar ou afetivo com funcionários, confirmada diretamente pelo usuário.",
+        "minimo_minor": 900000,
+        "maximo_minor": 900000,
+        "moeda": "BRL",
+        "periodicidade": "mes",
+        "vinculo": "CLT",
+        "negociavel": null,
+        "natureza": "desconhecido",
+        "estado": "enviado"
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4484276094.md",
+        "localizador": "linha 27",
+        "trecho": "Nome completo, contato, LinkedIn, Brasil/Rio de Janeiro e pretensão CLT de R$ 9.000/mês preenchidos com informações confirmadas. Usuário autorizou especificamente compartilhar o CPF com Contabilizei e Deloitte; identificador não persistido nos registros. Diversidade: preferência de não responder, demais campos opcionais vazios; consentimento de processamento conforme política do formulário. Questionário adicional: graduação completa, área de vagas do LinkedIn e ausência de vínculo familiar ou afetivo com funcionários, confirmada diretamente pelo usuário."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4492655776",
+      "entity": "pretensao_candidatura",
+      "data": {
+        "chave_registro": "pretensao-inicial",
+        "texto_original": "- Pretensão enviada: **R$ 9.000,00 brutos mensais, CLT, negociáveis conforme benefícios e responsabilidades**. Valor aprovado pelo usuário no chat “Criar currículo profissional em PDF”, recuperado antes da gravação.",
+        "minimo_minor": 900000,
+        "maximo_minor": 900000,
+        "moeda": "BRL",
+        "periodicidade": "mes",
+        "vinculo": "CLT",
+        "negociavel": 1,
+        "natureza": "bruto",
+        "estado": "enviado"
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4492655776.md",
+        "localizador": "linha 53",
+        "trecho": "- Pretensão enviada: **R$ 9.000,00 brutos mensais, CLT, negociáveis conforme benefícios e responsabilidades**. Valor aprovado pelo usuário no chat “Criar currículo profissional em PDF”, recuperado antes da gravação."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4493232099",
+      "entity": "pretensao_candidatura",
+      "data": {
+        "chave_registro": "pretensao-inicial",
+        "texto_original": "- Indicação: não. Pretensão informada: BRL 9.000 brutos mensais, negociáveis, usando como referência o valor aprovado para a GRAN. Não corresponde a uma oferta da FullStack.",
+        "minimo_minor": 900000,
+        "maximo_minor": 900000,
+        "moeda": "BRL",
+        "periodicidade": "mes",
+        "vinculo": null,
+        "negociavel": 1,
+        "natureza": "bruto",
+        "estado": "enviado"
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4493232099.md",
+        "localizador": "linha 45",
+        "trecho": "- Indicação: não. Pretensão informada: BRL 9.000 brutos mensais, negociáveis, usando como referência o valor aprovado para a GRAN. Não corresponde a uma oferta da FullStack."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4498939253",
+      "entity": "pretensao_candidatura",
+      "data": {
+        "chave_registro": "pretensao-inicial",
+        "texto_original": "**ENVIADA**: Ashby exibiu Success e Your application was successfully submitted. Pretensão USD 3.000–4.000 brutos/mês negociáveis; [currículo específico](../../output/pdf/Andre_Amorim_SearchApi_EN.pdf). Resposta Gate explicitou limites, sem inventar custo total ou horas economizadas. Testes de repositórios não executados.",
+        "minimo_minor": 300000,
+        "maximo_minor": 400000,
+        "moeda": "USD",
+        "periodicidade": "mes",
+        "vinculo": null,
+        "negociavel": 1,
+        "natureza": "bruto",
+        "estado": "enviado"
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4498939253.md",
+        "localizador": "linha 25",
+        "trecho": "**ENVIADA**: Ashby exibiu Success e Your application was successfully submitted. Pretensão USD 3.000–4.000 brutos/mês negociáveis; [currículo específico](../../output/pdf/Andre_Amorim_SearchApi_EN.pdf). Resposta Gate explicitou limites, sem inventar custo total ou horas economizadas. Testes de repositórios não executados."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4499880981",
+      "entity": "pretensao_candidatura",
+      "data": {
+        "chave_registro": "pretensao-inicial",
+        "texto_original": "Pretensão R$ 9.000/mês CLT, currículo específico já registrado. Campos de gênero, orientação e raça preenchidos com “Prefiro não responder”; não foi solicitada participação como PCD, sem declaração sobre condição de saúde. Dados governamentais e endereço não são reproduzidos aqui.",
+        "minimo_minor": 900000,
+        "maximo_minor": 900000,
+        "moeda": "BRL",
+        "periodicidade": "mes",
+        "vinculo": "CLT",
+        "negociavel": null,
+        "natureza": "desconhecido",
+        "estado": "preenchido"
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4499880981.md",
+        "localizador": "linha 7",
+        "trecho": "Pretensão R$ 9.000/mês CLT, currículo específico já registrado. Campos de gênero, orientação e raça preenchidos com “Prefiro não responder”; não foi solicitada participação como PCD, sem declaração sobre condição de saúde. Dados governamentais e endereço não são reproduzidos aqui."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4500095205",
+      "entity": "pretensao_candidatura",
+      "data": {
+        "chave_registro": "pretensao-inicial",
+        "texto_original": "**Estado atual: conta criada; ativação pendente da gravação pessoal.** Não marcar como candidatura concluída ou perfil ativo. Disponibilidade imediata, histórico e pretensão USD 3.000 brutos/mês já salvos. Nenhum teste técnico iniciado.",
+        "minimo_minor": 300000,
+        "maximo_minor": 300000,
+        "moeda": "USD",
+        "periodicidade": "mes",
+        "vinculo": null,
+        "negociavel": null,
+        "natureza": "bruto",
+        "estado": "salvo"
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4500095205.md",
+        "localizador": "linha 11",
+        "trecho": "**Estado atual: conta criada; ativação pendente da gravação pessoal.** Não marcar como candidatura concluída ou perfil ativo. Disponibilidade imediata, histórico e pretensão USD 3.000 brutos/mês já salvos. Nenhum teste técnico iniciado."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4500229925",
+      "entity": "pretensao_candidatura",
+      "data": {
+        "chave_registro": "pretensao-inicial",
+        "texto_original": "Conta Catho encontrada autenticada durante a continuação; não foi mais necessário obter o token. O currículo estruturado existente estava desatualizado e foi corrigido antes do envio: graduação UFRJ com curso e datas 03/2019–09/2026, técnico em Eletrônica 01/2009–12/2013, inglês e português no nível Avançado (máximo disponível), pretensão a partir de R$ 9.000/mês conforme valor CLT previamente confirmado. Contatos e cidade Rio de Janeiro preservados.",
+        "minimo_minor": 900000,
+        "maximo_minor": null,
+        "moeda": "BRL",
+        "periodicidade": "mes",
+        "vinculo": "CLT",
+        "negociavel": null,
+        "natureza": "desconhecido",
+        "estado": "salvo"
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4500229925.md",
+        "localizador": "linha 35",
+        "trecho": "Conta Catho encontrada autenticada durante a continuação; não foi mais necessário obter o token. O currículo estruturado existente estava desatualizado e foi corrigido antes do envio: graduação UFRJ com curso e datas 03/2019–09/2026, técnico em Eletrônica 01/2009–12/2013, inglês e português no nível Avançado (máximo disponível), pretensão a partir de R$ 9.000/mês conforme valor CLT previamente confirmado. Contatos e cidade Rio de Janeiro preservados."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4500488724",
+      "entity": "pretensao_candidatura",
+      "data": {
+        "chave_registro": "pretensao-inicial",
+        "texto_original": "Nome completo, contato, LinkedIn, Brasil/Rio e pretensão CLT de R$ 9.000/mês preenchidos. CPF autorizado especificamente para Deloitte e Contabilizei; valor não persistido no projeto. Campos opcionais de diversidade sem declaração; consentimento do aviso de privacidade marcado. Questionário de idioma respondido com a declaração de fluência e trabalho em inglês confirmada pelo usuário.",
+        "minimo_minor": 900000,
+        "maximo_minor": 900000,
+        "moeda": "BRL",
+        "periodicidade": "mes",
+        "vinculo": "CLT",
+        "negociavel": null,
+        "natureza": "desconhecido",
+        "estado": "preenchido"
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4500488724.md",
+        "localizador": "linha 27",
+        "trecho": "Nome completo, contato, LinkedIn, Brasil/Rio e pretensão CLT de R$ 9.000/mês preenchidos. CPF autorizado especificamente para Deloitte e Contabilizei; valor não persistido no projeto. Campos opcionais de diversidade sem declaração; consentimento do aviso de privacidade marcado. Questionário de idioma respondido com a declaração de fluência e trabalho em inglês confirmada pelo usuário."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4501525590",
+      "entity": "pretensao_candidatura",
+      "data": {
+        "chave_registro": "pretensao-inicial",
+        "texto_original": "**Enviada e confirmada** por “Candidatura enviada! Obrigado pela candidatura.” no [Quickin oficial](https://jobs.quickin.io/iob/jobs/6b1afc66967e2f00125d7157/apply), código MOZ1595. Currículo recente de IA anexado, com graduação concluída; contato e pretensão autorizados especificamente pelo usuário. Pretensão R$ 9.000/mês negociáveis. Resposta de projeto limitada pelo portal a 60 caracteres, com referência ao RagSystem e ao currículo. Não reenviar. [Execução](../execucoes/2026-12-13-candidaturas.md).",
+        "minimo_minor": 900000,
+        "maximo_minor": 900000,
+        "moeda": "BRL",
+        "periodicidade": "mes",
+        "vinculo": null,
+        "negociavel": 1,
+        "natureza": "desconhecido",
+        "estado": "enviado"
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4501525590.md",
+        "localizador": "linha 32",
+        "trecho": "**Enviada e confirmada** por “Candidatura enviada! Obrigado pela candidatura.” no [Quickin oficial](https://jobs.quickin.io/iob/jobs/6b1afc66967e2f00125d7157/apply), código MOZ1595. Currículo recente de IA anexado, com graduação concluída; contato e pretensão autorizados especificamente pelo usuário. Pretensão R$ 9.000/mês negociáveis. Resposta de projeto limitada pelo portal a 60 caracteres, com referência ao RagSystem e ao currículo. Não reenviar. [Execução](../execucoes/2026-12-13-candidaturas.md)."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4501552099",
+      "entity": "pretensao_candidatura",
+      "data": {
+        "chave_registro": "pretensao-inicial",
+        "texto_original": "Formulário oficial JazzHR IlKazCzNEb acessível. Currículo EN completo inserido em texto, contato autorizado, fluência profissional conforme declaração anterior. Usuário confirmou disponibilidade CST e pretensão **USD 3.500 brutos/mês, negociáveis**; ambas preenchidas. Não foram afirmados cinco anos ou operação de dez agentes simultâneos. **Ainda não enviada:** reCAPTCHA aguardando confirmação específica para interação ou resolução manual. Fonte: https://improvado.applytojob.com/apply/IlKazCzNEb/AI-FullStack-Engineer-Platform-Team.",
+        "minimo_minor": 350000,
+        "maximo_minor": 350000,
+        "moeda": "USD",
+        "periodicidade": "mes",
+        "vinculo": null,
+        "negociavel": 1,
+        "natureza": "bruto",
+        "estado": "preenchido"
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4501552099.md",
+        "localizador": "linha 33",
+        "trecho": "Formulário oficial JazzHR IlKazCzNEb acessível. Currículo EN completo inserido em texto, contato autorizado, fluência profissional conforme declaração anterior. Usuário confirmou disponibilidade CST e pretensão **USD 3.500 brutos/mês, negociáveis**; ambas preenchidas. Não foram afirmados cinco anos ou operação de dez agentes simultâneos. **Ainda não enviada:** reCAPTCHA aguardando confirmação específica para interação ou resolução manual. Fonte: https://improvado.applytojob.com/apply/IlKazCzNEb/AI-FullStack-Engineer-Platform-Team."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4501562431",
+      "entity": "pretensao_candidatura",
+      "data": {
+        "chave_registro": "pretensao-inicial",
+        "texto_original": "Descrição específica consultada no LinkedIn e no [Greenhouse oficial, ID 8477224](https://job-boards.greenhouse.io/capco/jobs/8477224). Híbrido no centro do Rio. Exige Python, Django/DRF, PostgreSQL, Linux, Git e testes; SAP/BI/ML desejáveis. Não foi presumida experiência com Django ou SAP. **Candidatura enviada e confirmada** por “OBRIGADO PELA SUA CANDIDATURA! Sua inscrição foi recebida.” Currículo completo em texto, graduação concluída, início imediato, disponibilidade híbrida Rio e pretensão R$ 8.001–10.000. Não reenviar. [Execução](../execucoes/2026-12-13-candidaturas.md).",
+        "minimo_minor": 800100,
+        "maximo_minor": 1000000,
+        "moeda": "BRL",
+        "periodicidade": null,
+        "vinculo": null,
+        "negociavel": null,
+        "natureza": "desconhecido",
+        "estado": "enviado"
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4501562431.md",
+        "localizador": "linha 32",
+        "trecho": "Descrição específica consultada no LinkedIn e no [Greenhouse oficial, ID 8477224](https://job-boards.greenhouse.io/capco/jobs/8477224). Híbrido no centro do Rio. Exige Python, Django/DRF, PostgreSQL, Linux, Git e testes; SAP/BI/ML desejáveis. Não foi presumida experiência com Django ou SAP. **Candidatura enviada e confirmada** por “OBRIGADO PELA SUA CANDIDATURA! Sua inscrição foi recebida.” Currículo completo em texto, graduação concluída, início imediato, disponibilidade híbrida Rio e pretensão R$ 8.001–10.000. Não reenviar. [Execução](../execucoes/2026-12-13-candidaturas.md)."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4500488724",
+      "entity": "resposta_formulario",
+      "data": {
+        "chave_registro": "hibrido-sp",
+        "texto_original": "Usuário confirmou **somente Rio**; respondido **Não** à disponibilidade híbrida em São Paulo, sem alterar localização ou fingir disponibilidade. Currículo específico `output/pdf/Andre_Amorim_Deloitte_PT.pdf`, duas páginas renderizadas e revisadas visualmente, anexado. Enfatiza FDE (um ano informado pelo usuário), integração de IA a negócios, automação e projetos de agentes/RAG. Não foram inventadas experiências com workshops, implantação de Copilot corporativo ou certificação Claude. PDF mantém inglês avançado; no questionário posterior, sem opção avançado, usuário declarou expressamente fluência profissional em inglês e autorizou essa resposta.",
+        "pergunta": "Disponibilidade híbrida em São Paulo",
+        "resposta": "Não",
+        "estado": "enviado"
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4500488724.md",
+        "localizador": "linha 25",
+        "trecho": "Usuário confirmou **somente Rio**; respondido **Não** à disponibilidade híbrida em São Paulo, sem alterar localização ou fingir disponibilidade. Currículo específico `output/pdf/Andre_Amorim_Deloitte_PT.pdf`, duas páginas renderizadas e revisadas visualmente, anexado. Enfatiza FDE (um ano informado pelo usuário), integração de IA a negócios, automação e projetos de agentes/RAG. Não foram inventadas experiências com workshops, implantação de Copilot corporativo ou certificação Claude. PDF mantém inglês avançado; no questionário posterior, sem opção avançado, usuário declarou expressamente fluência profissional em inglês e autorizou essa resposta."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4493232099",
+      "entity": "resposta_formulario",
+      "data": {
+        "chave_registro": "fde-anos",
+        "texto_original": "- Experiência como FDE: **1 ano** e disponibilidade para viagens ocasionais: **sim**, ambas confirmadas diretamente pelo usuário antes do envio.",
+        "pergunta": "Experiência como FDE",
+        "resposta": "1 ano",
+        "estado": "enviado"
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4493232099.md",
+        "localizador": "linha 44",
+        "trecho": "- Experiência como FDE: **1 ano** e disponibilidade para viagens ocasionais: **sim**, ambas confirmadas diretamente pelo usuário antes do envio."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4493232099",
+      "entity": "resposta_formulario",
+      "data": {
+        "chave_registro": "viagens",
+        "texto_original": "- Experiência como FDE: **1 ano** e disponibilidade para viagens ocasionais: **sim**, ambas confirmadas diretamente pelo usuário antes do envio.",
+        "pergunta": "Viagens ocasionais",
+        "resposta": "Sim",
+        "estado": "enviado"
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4493232099.md",
+        "localizador": "linha 44",
+        "trecho": "- Experiência como FDE: **1 ano** e disponibilidade para viagens ocasionais: **sim**, ambas confirmadas diretamente pelo usuário antes do envio."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4501521853",
+      "entity": "resposta_formulario",
+      "data": {
+        "chave_registro": "saas",
+        "texto_original": "Atlas/MCPs ainda sem oferta comercial, apenas usuários de teste. Resposta Não para experiência em empresa HRIS/ATS/SaaS; Sim para português profissional. Cinco de dez perguntas concluídas. Pergunta 6 sobre espanhol nativo/profissional aguarda confirmação. Ainda não concluída.",
+        "pergunta": "Experiência em empresa HRIS/ATS/SaaS",
+        "resposta": "Não",
+        "estado": "preenchido"
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4501521853.md",
+        "localizador": "linha 37",
+        "trecho": "Atlas/MCPs ainda sem oferta comercial, apenas usuários de teste. Resposta Não para experiência em empresa HRIS/ATS/SaaS; Sim para português profissional. Cinco de dez perguntas concluídas. Pergunta 6 sobre espanhol nativo/profissional aguarda confirmação. Ainda não concluída."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4501521853",
+      "entity": "resposta_formulario",
+      "data": {
+        "chave_registro": "portugues",
+        "texto_original": "Atlas/MCPs ainda sem oferta comercial, apenas usuários de teste. Resposta Não para experiência em empresa HRIS/ATS/SaaS; Sim para português profissional. Cinco de dez perguntas concluídas. Pergunta 6 sobre espanhol nativo/profissional aguarda confirmação. Ainda não concluída.",
+        "pergunta": "Português profissional",
+        "resposta": "Sim",
+        "estado": "preenchido"
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4501521853.md",
+        "localizador": "linha 37",
+        "trecho": "Atlas/MCPs ainda sem oferta comercial, apenas usuários de teste. Resposta Não para experiência em empresa HRIS/ATS/SaaS; Sim para português profissional. Cinco de dez perguntas concluídas. Pergunta 6 sobre espanhol nativo/profissional aguarda confirmação. Ainda não concluída."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4501521853",
+      "entity": "resposta_formulario",
+      "data": {
+        "chave_registro": "espanhol",
+        "texto_original": "Atlas/MCPs ainda sem oferta comercial, apenas usuários de teste. Resposta Não para experiência em empresa HRIS/ATS/SaaS; Sim para português profissional. Cinco de dez perguntas concluídas. Pergunta 6 sobre espanhol nativo/profissional aguarda confirmação. Ainda não concluída.",
+        "pergunta": "Espanhol nativo/profissional",
+        "resposta": null,
+        "estado": "pendente"
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4501521853.md",
+        "localizador": "linha 37",
+        "trecho": "Atlas/MCPs ainda sem oferta comercial, apenas usuários de teste. Resposta Não para experiência em empresa HRIS/ATS/SaaS; Sim para português profissional. Cinco de dez perguntas concluídas. Pergunta 6 sobre espanhol nativo/profissional aguarda confirmação. Ainda não concluída."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4501562431",
+      "entity": "resposta_formulario",
+      "data": {
+        "chave_registro": "inicio",
+        "texto_original": "Descrição específica consultada no LinkedIn e no [Greenhouse oficial, ID 8477224](https://job-boards.greenhouse.io/capco/jobs/8477224). Híbrido no centro do Rio. Exige Python, Django/DRF, PostgreSQL, Linux, Git e testes; SAP/BI/ML desejáveis. Não foi presumida experiência com Django ou SAP. **Candidatura enviada e confirmada** por “OBRIGADO PELA SUA CANDIDATURA! Sua inscrição foi recebida.” Currículo completo em texto, graduação concluída, início imediato, disponibilidade híbrida Rio e pretensão R$ 8.001–10.000. Não reenviar. [Execução](../execucoes/2026-12-13-candidaturas.md).",
+        "pergunta": "Disponibilidade de início",
+        "resposta": "Imediato",
+        "estado": "enviado"
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4501562431.md",
+        "localizador": "linha 32",
+        "trecho": "Descrição específica consultada no LinkedIn e no [Greenhouse oficial, ID 8477224](https://job-boards.greenhouse.io/capco/jobs/8477224). Híbrido no centro do Rio. Exige Python, Django/DRF, PostgreSQL, Linux, Git e testes; SAP/BI/ML desejáveis. Não foi presumida experiência com Django ou SAP. **Candidatura enviada e confirmada** por “OBRIGADO PELA SUA CANDIDATURA! Sua inscrição foi recebida.” Currículo completo em texto, graduação concluída, início imediato, disponibilidade híbrida Rio e pretensão R$ 8.001–10.000. Não reenviar. [Execução](../execucoes/2026-12-13-candidaturas.md)."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4501552099",
+      "entity": "resposta_formulario",
+      "data": {
+        "chave_registro": "cst",
+        "texto_original": "Formulário oficial JazzHR IlKazCzNEb acessível. Currículo EN completo inserido em texto, contato autorizado, fluência profissional conforme declaração anterior. Usuário confirmou disponibilidade CST e pretensão **USD 3.500 brutos/mês, negociáveis**; ambas preenchidas. Não foram afirmados cinco anos ou operação de dez agentes simultâneos. **Ainda não enviada:** reCAPTCHA aguardando confirmação específica para interação ou resolução manual. Fonte: https://improvado.applytojob.com/apply/IlKazCzNEb/AI-FullStack-Engineer-Platform-Team.",
+        "pergunta": "Disponibilidade CST",
+        "resposta": "Confirmada pelo usuário",
+        "estado": "preenchido"
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4501552099.md",
+        "localizador": "linha 33",
+        "trecho": "Formulário oficial JazzHR IlKazCzNEb acessível. Currículo EN completo inserido em texto, contato autorizado, fluência profissional conforme declaração anterior. Usuário confirmou disponibilidade CST e pretensão **USD 3.500 brutos/mês, negociáveis**; ambas preenchidas. Não foram afirmados cinco anos ou operação de dez agentes simultâneos. **Ainda não enviada:** reCAPTCHA aguardando confirmação específica para interação ou resolução manual. Fonte: https://improvado.applytojob.com/apply/IlKazCzNEb/AI-FullStack-Engineer-Platform-Team."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4501525590",
+      "entity": "resposta_formulario",
+      "data": {
+        "chave_registro": "projeto",
+        "texto_original": "**Enviada e confirmada** por “Candidatura enviada! Obrigado pela candidatura.” no [Quickin oficial](https://jobs.quickin.io/iob/jobs/6b1afc66967e2f00125d7157/apply), código MOZ1595. Currículo recente de IA anexado, com graduação concluída; contato e pretensão autorizados especificamente pelo usuário. Pretensão R$ 9.000/mês negociáveis. Resposta de projeto limitada pelo portal a 60 caracteres, com referência ao RagSystem e ao currículo. Não reenviar. [Execução](../execucoes/2026-12-13-candidaturas.md).",
+        "pergunta": "Projeto (limite 60 caracteres)",
+        "resposta": "RagSystem: Python, pgvector e RAG. Detalhes no currículo.",
+        "estado": "enviado"
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4501525590.md",
+        "localizador": "linha 32",
+        "trecho": "**Enviada e confirmada** por “Candidatura enviada! Obrigado pela candidatura.” no [Quickin oficial](https://jobs.quickin.io/iob/jobs/6b1afc66967e2f00125d7157/apply), código MOZ1595. Currículo recente de IA anexado, com graduação concluída; contato e pretensão autorizados especificamente pelo usuário. Pretensão R$ 9.000/mês negociáveis. Resposta de projeto limitada pelo portal a 60 caracteres, com referência ao RagSystem e ao currículo. Não reenviar. [Execução](../execucoes/2026-12-13-candidaturas.md)."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4501027657",
+      "entity": "pendencia_candidatura",
+      "data": {
+        "chave_registro": "pendencia-atual-legada",
+        "texto_original": "## Pausa para revisão do usuário - 2026-12-12",
+        "descricao": "Processo em pausa na etapa 7/13",
+        "motivo": "Pausa expressamente solicitada pelo usuário",
+        "responsavel": "usuario",
+        "estado": "aberto"
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4501027657.md",
+        "localizador": "linha 47",
+        "trecho": "## Pausa para revisão do usuário - 2026-12-12"
+      }
+    },
+    {
+      "oportunidade": "linkedin-4501521853",
+      "entity": "pendencia_candidatura",
+      "data": {
+        "chave_registro": "pendencia-atual-legada",
+        "texto_original": "Atlas/MCPs ainda sem oferta comercial, apenas usuários de teste. Resposta Não para experiência em empresa HRIS/ATS/SaaS; Sim para português profissional. Cinco de dez perguntas concluídas. Pergunta 6 sobre espanhol nativo/profissional aguarda confirmação. Ainda não concluída.",
+        "descricao": "Confirmar espanhol profissional",
+        "motivo": "Pergunta 6 pendente",
+        "responsavel": "usuario",
+        "estado": "aberto"
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4501521853.md",
+        "localizador": "linha 37",
+        "trecho": "Atlas/MCPs ainda sem oferta comercial, apenas usuários de teste. Resposta Não para experiência em empresa HRIS/ATS/SaaS; Sim para português profissional. Cinco de dez perguntas concluídas. Pergunta 6 sobre espanhol nativo/profissional aguarda confirmação. Ainda não concluída."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4501552099",
+      "entity": "pendencia_candidatura",
+      "data": {
+        "chave_registro": "pendencia-atual-legada",
+        "texto_original": "Formulário oficial JazzHR IlKazCzNEb acessível. Currículo EN completo inserido em texto, contato autorizado, fluência profissional conforme declaração anterior. Usuário confirmou disponibilidade CST e pretensão **USD 3.500 brutos/mês, negociáveis**; ambas preenchidas. Não foram afirmados cinco anos ou operação de dez agentes simultâneos. **Ainda não enviada:** reCAPTCHA aguardando confirmação específica para interação ou resolução manual. Fonte: https://improvado.applytojob.com/apply/IlKazCzNEb/AI-FullStack-Engineer-Platform-Team.",
+        "descricao": "Resolver CAPTCHA antes do envio",
+        "motivo": "Intervenção manual pendente",
+        "responsavel": "usuario",
+        "estado": "aberto"
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4501552099.md",
+        "localizador": "linha 33",
+        "trecho": "Formulário oficial JazzHR IlKazCzNEb acessível. Currículo EN completo inserido em texto, contato autorizado, fluência profissional conforme declaração anterior. Usuário confirmou disponibilidade CST e pretensão **USD 3.500 brutos/mês, negociáveis**; ambas preenchidas. Não foram afirmados cinco anos ou operação de dez agentes simultâneos. **Ainda não enviada:** reCAPTCHA aguardando confirmação específica para interação ou resolução manual. Fonte: https://improvado.applytojob.com/apply/IlKazCzNEb/AI-FullStack-Engineer-Platform-Team."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4498355211",
+      "entity": "pendencia_candidatura",
+      "data": {
+        "chave_registro": "pendencia-atual-legada",
+        "texto_original": "**Perfil ainda não concluído e candidatura não confirmada.** Primeira etapa exige gênero (apenas Female, Male ou Other, sem opção de não informar) e data de nascimento. Não inferidos; solicitados ao usuário com autorização específica para compartilhamento à Alignerr. Etapa posterior de telefone listada no formulário; autorização para número de contato também solicitada, sem ainda preenchê-lo. Localização/aceitação do Rio continuam pendentes de verificação nas próximas etapas. Aba preservada.",
+        "descricao": "Completar dados de perfil",
+        "motivo": "Dados pessoais pendentes",
+        "responsavel": "usuario",
+        "estado": "aberto"
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4498355211.md",
+        "localizador": "linha 52",
+        "trecho": "**Perfil ainda não concluído e candidatura não confirmada.** Primeira etapa exige gênero (apenas Female, Male ou Other, sem opção de não informar) e data de nascimento. Não inferidos; solicitados ao usuário com autorização específica para compartilhamento à Alignerr. Etapa posterior de telefone listada no formulário; autorização para número de contato também solicitada, sem ainda preenchê-lo. Localização/aceitação do Rio continuam pendentes de verificação nas próximas etapas. Aba preservada."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4501335385",
+      "entity": "pendencia_candidatura",
+      "data": {
+        "chave_registro": "pendencia-atual-legada",
+        "texto_original": "Destino oficial InfoJobs **12298710**, título Analista de TI, identifica anunciante **Digital Hunters — Boutique de Recrutamento**, home office, CLT, R$ 4.500 brutos/mês. Descrição de suporte a usuários, equipamentos, redes e servidores. A conta existente exige senha. **Não enviada**, sem redefinição de senha. Usuário autorizou currículo e telefone. Retomar https://www.infojobs.com.br/vaga-de-analista-ti-em-sao-paulo__12298710.aspx.",
+        "descricao": "Acessar conta InfoJobs",
+        "motivo": "Conta existente requer senha",
+        "responsavel": "usuario",
+        "estado": "aberto"
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4501335385.md",
+        "localizador": "linha 33",
+        "trecho": "Destino oficial InfoJobs **12298710**, título Analista de TI, identifica anunciante **Digital Hunters — Boutique de Recrutamento**, home office, CLT, R$ 4.500 brutos/mês. Descrição de suporte a usuários, equipamentos, redes e servidores. A conta existente exige senha. **Não enviada**, sem redefinição de senha. Usuário autorizou currículo e telefone. Retomar https://www.infojobs.com.br/vaga-de-analista-ti-em-sao-paulo__12298710.aspx."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4500095205",
+      "entity": "pendencia_candidatura",
+      "data": {
+        "chave_registro": "pendencia-atual-legada",
+        "texto_original": "O [Gmail 1a265688f42d0155](https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a265688f42d0155) anterior solicitava ativação. Não foram preservados códigos ou links de acesso. O último portal observado em 11/12 ainda exigia gravação pessoal em inglês. **Estado atual: ativo segundo e-mail; conclusão da gravação/onboarding e dos testes não verificada.** O aviso automático não comprova conclusão de todas as etapas nem envio final a cada vaga BairesDev. Associado ao cadastro iniciado pelo REF312374, sem atribuir confirmação a todas as outras vagas.",
+        "descricao": "Conferir gravação e testes",
+        "motivo": "Cadastro ativo por e-mail; conclusão não verificada",
+        "responsavel": "usuario",
+        "estado": "aberto"
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4500095205.md",
+        "localizador": "linha 81",
+        "trecho": "O [Gmail 1a265688f42d0155](https://mail.google.com/mail/u/?authuser=amorimandre2012%40gmail.com#all/1a265688f42d0155) anterior solicitava ativação. Não foram preservados códigos ou links de acesso. O último portal observado em 11/12 ainda exigia gravação pessoal em inglês. **Estado atual: ativo segundo e-mail; conclusão da gravação/onboarding e dos testes não verificada.** O aviso automático não comprova conclusão de todas as etapas nem envio final a cada vaga BairesDev. Associado ao cadastro iniciado pelo REF312374, sem atribuir confirmação a todas as outras vagas."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4501310161",
+      "entity": "pendencia_candidatura",
+      "data": {
+        "chave_registro": "pendencia-atual-legada",
+        "texto_original": "Formulário Jobbol aberto em https://www.jobbol.com.br/candidatura/230903/3243, nome, e-mail e WhatsApp preenchidos. Upload confirmado pelo status “✓ Andre_Amorim_Miner_PT.pdf (PDF, 78 KB)”; botão Enviar candidatura habilitado. Alertas opcionais por e-mail desmarcados e verificados no DOM. Ainda sem envio confirmado. O envio também cria conta gratuita Jobbol e envolve Termos de Uso e Política de Privacidade; aguardando confirmação específica antes do botão final. Nenhuma senha criada. Aba preservada para continuação.",
+        "descricao": "Confirmar aceite/cadastro antes do envio",
+        "motivo": "Sem envio confirmado",
+        "responsavel": "usuario",
+        "estado": "aberto"
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4501310161.md",
+        "localizador": "linha 20",
+        "trecho": "Formulário Jobbol aberto em https://www.jobbol.com.br/candidatura/230903/3243, nome, e-mail e WhatsApp preenchidos. Upload confirmado pelo status “✓ Andre_Amorim_Miner_PT.pdf (PDF, 78 KB)”; botão Enviar candidatura habilitado. Alertas opcionais por e-mail desmarcados e verificados no DOM. Ainda sem envio confirmado. O envio também cria conta gratuita Jobbol e envolve Termos de Uso e Política de Privacidade; aguardando confirmação específica antes do botão final. Nenhuma senha criada. Aba preservada para continuação."
+      }
+    },
+    {
+      "oportunidade": "greenhouse-enumerate-4471039009",
+      "entity": "consentimento_cadastro",
+      "data": {
+        "chave_registro": "consentimento-Banco de talentos e atualizações",
+        "texto_original": "**ENVIADA**: Greenhouse exibiu Thank you for applying e Your application has been received. Pretensão USD 2.500–3.500/mês; [currículo específico](../../output/pdf/Andre_Amorim_Enumerate_EN.pdf). Formação técnica concluída 2009–2013 como Other/Other; graduação em andamento no PDF. Banco de talentos de 24 meses e atualizações futuras recusados. Usuário depois acessou MyGreenhouse para acompanhar. Testes de repositórios não executados.",
+        "finalidade": "Banco de talentos e atualizações",
+        "decisao": "recusado",
+        "execucao": "observado",
+        "retencao_meses": 24
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/greenhouse-enumerate-4471039009.md",
+        "localizador": "linha 25",
+        "trecho": "**ENVIADA**: Greenhouse exibiu Thank you for applying e Your application has been received. Pretensão USD 2.500–3.500/mês; [currículo específico](../../output/pdf/Andre_Amorim_Enumerate_EN.pdf). Formação técnica concluída 2009–2013 como Other/Other; graduação em andamento no PDF. Banco de talentos de 24 meses e atualizações futuras recusados. Usuário depois acessou MyGreenhouse para acompanhar. Testes de repositórios não executados."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4466580963",
+      "entity": "consentimento_cadastro",
+      "data": {
+        "chave_registro": "consentimento-Retenção opcional",
+        "texto_original": "Perfil preenchido pela alternativa Manual Entry e **persistência conferida na página do perfil**: nome e contato autorizados, Rio de Janeiro, gênero “Prefer not to answer”, preferência pelo escritório do Rio e sem mudança de região. Português (Brasil) e inglês registrados na categoria de domínio total; inclusão de inglês expressamente confirmada pelo usuário diante da definição do portal. Quatro experiências profissionais e duas pesquisas acadêmicas, com datas e descrições do currículo aprovado; estágio e meio período explicitados. Bacharelado UFRJ março/2019–setembro/2026 e técnico em eletrônica janeiro/2009–dezembro/2013. A confirmação de formação usa as categorias oferecidas Mathematics e BSc; o registro completo preserva Mathematical and Earth Sciences e o nome original do curso. Data de conclusão 30/09/2026, já registrada com base na colação em rodadas anteriores. Retenção opcional de dados por cinco anos desmarcada.",
+        "finalidade": "Retenção opcional",
+        "decisao": "recusado",
+        "execucao": "observado",
+        "retencao_meses": 60
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4466580963.md",
+        "localizador": "linha 40",
+        "trecho": "Perfil preenchido pela alternativa Manual Entry e **persistência conferida na página do perfil**: nome e contato autorizados, Rio de Janeiro, gênero “Prefer not to answer”, preferência pelo escritório do Rio e sem mudança de região. Português (Brasil) e inglês registrados na categoria de domínio total; inclusão de inglês expressamente confirmada pelo usuário diante da definição do portal. Quatro experiências profissionais e duas pesquisas acadêmicas, com datas e descrições do currículo aprovado; estágio e meio período explicitados. Bacharelado UFRJ março/2019–setembro/2026 e técnico em eletrônica janeiro/2009–dezembro/2013. A confirmação de formação usa as categorias oferecidas Mathematics e BSc; o registro completo preserva Mathematical and Earth Sciences e o nome original do curso. Data de conclusão 30/09/2026, já registrada com base na colação em rodadas anteriores. Retenção opcional de dados por cinco anos desmarcada."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4501095856",
+      "entity": "consentimento_cadastro",
+      "data": {
+        "chave_registro": "consentimento-Alertas de vagas",
+        "texto_original": "Empregador identificado como **Assurance IT** no anúncio oficial Jobbol 230929 / vaga 244901. Remoto, efetivo, salário/jornada a combinar; foco em administração Azure, Entra ID/RBAC, troubleshooting e automação. Não foi afirmada experiência com Azure. Usuário autorizou termos, conta gratuita e currículo curto; a tentativa de envio foi interrompida pelo login exigido após a criação da conta na candidatura Suporte. **Ainda não enviada.** Solicitado link de acesso por e-mail. Retomar https://www.jobbol.com.br/candidatura/230929/3243; desmarcar alertas de vagas novamente antes do envio, pois a tela restaurada os marcou.",
+        "finalidade": "Alertas de vagas",
+        "decisao": "recusado",
+        "execucao": "observado",
+        "retencao_meses": null
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4501095856.md",
+        "localizador": "linha 33",
+        "trecho": "Empregador identificado como **Assurance IT** no anúncio oficial Jobbol 230929 / vaga 244901. Remoto, efetivo, salário/jornada a combinar; foco em administração Azure, Entra ID/RBAC, troubleshooting e automação. Não foi afirmada experiência com Azure. Usuário autorizou termos, conta gratuita e currículo curto; a tentativa de envio foi interrompida pelo login exigido após a criação da conta na candidatura Suporte. **Ainda não enviada.** Solicitado link de acesso por e-mail. Retomar https://www.jobbol.com.br/candidatura/230929/3243; desmarcar alertas de vagas novamente antes do envio, pois a tela restaurada os marcou."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4501521853",
+      "entity": "consentimento_cadastro",
+      "data": {
+        "chave_registro": "consentimento-Atualizações por e-mail",
+        "texto_original": "LinkedIn específico não carregou; vaga correspondente localizada no site oficial Talkpush e fluxo https://talkpush.talkpush.com/careers/4646/apply. Contato autorizado, apenas e-mail mantido como canal de atualizações. Três perguntas respondidas: Rio de Janeiro/Brasil, LATAM e URL LinkedIn. **Não concluída:** pergunta 4 sobre experiência em empresas HRIS/ATS ou SaaS aguarda esclarecimento; usuário mencionou Atlas/MCPs, sem confirmação ainda de serviço hospedado para clientes ou atuação empresarial SaaS. Protocolo MCP e aplicativo local não bastam para afirmar esse modelo. Fluxo posterior inclui perguntas, configuração e entrevista pessoal de cerca de 20 minutos.",
+        "finalidade": "Atualizações por e-mail",
+        "decisao": "aceito",
+        "execucao": "observado",
+        "retencao_meses": null
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4501521853.md",
+        "localizador": "linha 33",
+        "trecho": "LinkedIn específico não carregou; vaga correspondente localizada no site oficial Talkpush e fluxo https://talkpush.talkpush.com/careers/4646/apply. Contato autorizado, apenas e-mail mantido como canal de atualizações. Três perguntas respondidas: Rio de Janeiro/Brasil, LATAM e URL LinkedIn. **Não concluída:** pergunta 4 sobre experiência em empresas HRIS/ATS ou SaaS aguarda esclarecimento; usuário mencionou Atlas/MCPs, sem confirmação ainda de serviço hospedado para clientes ou atuação empresarial SaaS. Protocolo MCP e aplicativo local não bastam para afirmar esse modelo. Fluxo posterior inclui perguntas, configuração e entrevista pessoal de cerca de 20 minutos."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4484276094",
+      "entity": "consentimento_cadastro",
+      "data": {
+        "chave_registro": "consentimento-Processamento no processo seletivo",
+        "texto_original": "Nome completo, contato, LinkedIn, Brasil/Rio de Janeiro e pretensão CLT de R$ 9.000/mês preenchidos com informações confirmadas. Usuário autorizou especificamente compartilhar o CPF com Contabilizei e Deloitte; identificador não persistido nos registros. Diversidade: preferência de não responder, demais campos opcionais vazios; consentimento de processamento conforme política do formulário. Questionário adicional: graduação completa, área de vagas do LinkedIn e ausência de vínculo familiar ou afetivo com funcionários, confirmada diretamente pelo usuário.",
+        "finalidade": "Processamento no processo seletivo",
+        "decisao": "aceito",
+        "execucao": "observado",
+        "retencao_meses": null
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4484276094.md",
+        "localizador": "linha 27",
+        "trecho": "Nome completo, contato, LinkedIn, Brasil/Rio de Janeiro e pretensão CLT de R$ 9.000/mês preenchidos com informações confirmadas. Usuário autorizou especificamente compartilhar o CPF com Contabilizei e Deloitte; identificador não persistido nos registros. Diversidade: preferência de não responder, demais campos opcionais vazios; consentimento de processamento conforme política do formulário. Questionário adicional: graduação completa, área de vagas do LinkedIn e ausência de vínculo familiar ou afetivo com funcionários, confirmada diretamente pelo usuário."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4500488724",
+      "entity": "consentimento_cadastro",
+      "data": {
+        "chave_registro": "consentimento-Aviso de privacidade do processo",
+        "texto_original": "Nome completo, contato, LinkedIn, Brasil/Rio e pretensão CLT de R$ 9.000/mês preenchidos. CPF autorizado especificamente para Deloitte e Contabilizei; valor não persistido no projeto. Campos opcionais de diversidade sem declaração; consentimento do aviso de privacidade marcado. Questionário de idioma respondido com a declaração de fluência e trabalho em inglês confirmada pelo usuário.",
+        "finalidade": "Aviso de privacidade do processo",
+        "decisao": "aceito",
+        "execucao": "observado",
+        "retencao_meses": null
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4500488724.md",
+        "localizador": "linha 27",
+        "trecho": "Nome completo, contato, LinkedIn, Brasil/Rio e pretensão CLT de R$ 9.000/mês preenchidos. CPF autorizado especificamente para Deloitte e Contabilizei; valor não persistido no projeto. Campos opcionais de diversidade sem declaração; consentimento do aviso de privacidade marcado. Questionário de idioma respondido com a declaração de fluência e trabalho em inglês confirmada pelo usuário."
+      }
+    },
+    {
+      "oportunidade": "catho-38616088",
+      "entity": "link_candidatura",
+      "data": {
+        "chave_registro": "https://www.catho.com.br/vagas/engenheiroa-de-ia/38616088/",
+        "url": "https://www.catho.com.br/vagas/engenheiroa-de-ia/38616088/",
+        "finalidade": "anuncio",
+        "texto_original": "- URL canônica: https://www.catho.com.br/vagas/engenheiroa-de-ia/38616088/"
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/catho-38616088.md",
+        "localizador": "linha 5",
+        "trecho": "- URL canônica: https://www.catho.com.br/vagas/engenheiroa-de-ia/38616088/"
+      }
+    },
+    {
+      "oportunidade": "greenhouse-enumerate-4471039009",
+      "entity": "link_candidatura",
+      "data": {
+        "chave_registro": "https://job-boards.greenhouse.io/enumerate/jobs/4471039009",
+        "url": "https://job-boards.greenhouse.io/enumerate/jobs/4471039009",
+        "finalidade": "anuncio",
+        "texto_original": "- Fonte: [Greenhouse oficial](https://job-boards.greenhouse.io/enumerate/jobs/4471039009)."
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/greenhouse-enumerate-4471039009.md",
+        "localizador": "linha 5",
+        "trecho": "- Fonte: [Greenhouse oficial](https://job-boards.greenhouse.io/enumerate/jobs/4471039009)."
+      }
+    },
+    {
+      "oportunidade": "greenhouse-enumerate-4471039009",
+      "entity": "documento_candidatura",
+      "data": {
+        "chave_registro": "output/pdf/Andre_Amorim_Enumerate_EN.pdf",
+        "finalidade": "curriculo",
+        "tipo": "pdf",
+        "idioma": "EN",
+        "caminho": "output/pdf/Andre_Amorim_Enumerate_EN.pdf",
+        "operacao": "nao_confirmado",
+        "resultado": "Referência ao documento no legado; operação deve ser conciliada com o contexto do formulário.",
+        "texto_original": "**ENVIADA**: Greenhouse exibiu Thank you for applying e Your application has been received. Pretensão USD 2.500–3.500/mês; [currículo específico](../../output/pdf/Andre_Amorim_Enumerate_EN.pdf). Formação técnica concluída 2009–2013 como Other/Other; graduação em andamento no PDF. Banco de talentos de 24 meses e atualizações futuras recusados. Usuário depois acessou MyGreenhouse para acompanhar. Testes de repositórios não executados."
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/greenhouse-enumerate-4471039009.md",
+        "localizador": "linha 25",
+        "trecho": "**ENVIADA**: Greenhouse exibiu Thank you for applying e Your application has been received. Pretensão USD 2.500–3.500/mês; [currículo específico](../../output/pdf/Andre_Amorim_Enumerate_EN.pdf). Formação técnica concluída 2009–2013 como Other/Other; graduação em andamento no PDF. Banco de talentos de 24 meses e atualizações futuras recusados. Usuário depois acessou MyGreenhouse para acompanhar. Testes de repositórios não executados."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4297221231",
+      "entity": "link_candidatura",
+      "data": {
+        "chave_registro": "https://www.linkedin.com/jobs/view/4297221231/",
+        "url": "https://www.linkedin.com/jobs/view/4297221231/",
+        "finalidade": "anuncio",
+        "texto_original": "- Fonte primária confirmada na sessão autenticada: [LinkedIn](https://www.linkedin.com/jobs/view/4297221231/)."
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4297221231.md",
+        "localizador": "linha 8",
+        "trecho": "- Fonte primária confirmada na sessão autenticada: [LinkedIn](https://www.linkedin.com/jobs/view/4297221231/)."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4297221231",
+      "entity": "documento_candidatura",
+      "data": {
+        "chave_registro": "output/pdf/Andre_Amorim_BriteCore_EN.pdf",
+        "finalidade": "curriculo",
+        "tipo": "pdf",
+        "idioma": "EN",
+        "caminho": "output/pdf/Andre_Amorim_BriteCore_EN.pdf",
+        "operacao": "nao_confirmado",
+        "resultado": "Referência ao documento no legado; operação deve ser conciliada com o contexto do formulário.",
+        "texto_original": "**ENVIADA**: LinkedIn exibiu Sua candidatura foi enviada para BriteCore. Pretensão USD 4.000/mês; [currículo específico](../../output/pdf/Andre_Amorim_BriteCore_EN.pdf). Graduação concluída = não, inglês avançado, residência Brasil, vaga São Paulo e localização atual Rio de Janeiro. Opção de seguir empresa desmarcada. Testes de repositórios não executados."
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4297221231.md",
+        "localizador": "linha 28",
+        "trecho": "**ENVIADA**: LinkedIn exibiu Sua candidatura foi enviada para BriteCore. Pretensão USD 4.000/mês; [currículo específico](../../output/pdf/Andre_Amorim_BriteCore_EN.pdf). Graduação concluída = não, inglês avançado, residência Brasil, vaga São Paulo e localização atual Rio de Janeiro. Opção de seguir empresa desmarcada. Testes de repositórios não executados."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4466580963",
+      "entity": "link_candidatura",
+      "data": {
+        "chave_registro": "https://www.linkedin.com/jobs/view/4466580963/",
+        "url": "https://www.linkedin.com/jobs/view/4466580963/",
+        "finalidade": "anuncio",
+        "texto_original": "- URL canônica: https://www.linkedin.com/jobs/view/4466580963/"
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4466580963.md",
+        "localizador": "linha 5",
+        "trecho": "- URL canônica: https://www.linkedin.com/jobs/view/4466580963/"
+      }
+    },
+    {
+      "oportunidade": "linkedin-4466580963",
+      "entity": "documento_candidatura",
+      "data": {
+        "chave_registro": "output/pdf/Andre_Amorim_BCG_EN.pdf",
+        "finalidade": "curriculo",
+        "tipo": "pdf",
+        "idioma": "EN",
+        "caminho": "output/pdf/Andre_Amorim_BCG_EN.pdf",
+        "operacao": "nao_confirmado",
+        "resultado": "Referência ao documento no legado; operação deve ser conciliada com o contexto do formulário.",
+        "texto_original": "**Ainda não enviada:** vaga correta 790315804297 mostra “Ineligible to Apply” com motivo específico **“User profile missing resume”**. Isso indica falta do arquivo, não rejeição por experiência ou formação. Perfil manual não dispensa o PDF obrigatório. Aberta a seção Edit Resumes and Other Documents, botão Upload New, para anexo manual pelo usuário. Arquivo preparado: output/pdf/Andre_Amorim_BCG_EN.pdf, cópia byte a byte do currículo EN recente aprovado, duas páginas visualmente conferidas; SHA-256 7cba9c9bd4ad5acf42d11c9c5777d2f0ddd586db748074ec10b940252e037501. Nenhum envio de Improvado efetuado nesta continuação."
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4466580963.md",
+        "localizador": "linha 42",
+        "trecho": "**Ainda não enviada:** vaga correta 790315804297 mostra “Ineligible to Apply” com motivo específico **“User profile missing resume”**. Isso indica falta do arquivo, não rejeição por experiência ou formação. Perfil manual não dispensa o PDF obrigatório. Aberta a seção Edit Resumes and Other Documents, botão Upload New, para anexo manual pelo usuário. Arquivo preparado: output/pdf/Andre_Amorim_BCG_EN.pdf, cópia byte a byte do currículo EN recente aprovado, duas páginas visualmente conferidas; SHA-256 7cba9c9bd4ad5acf42d11c9c5777d2f0ddd586db748074ec10b940252e037501. Nenhum envio de Improvado efetuado nesta continuação."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4484276094",
+      "entity": "link_candidatura",
+      "data": {
+        "chave_registro": "https://www.linkedin.com/jobs/view/4484276094/",
+        "url": "https://www.linkedin.com/jobs/view/4484276094/",
+        "finalidade": "anuncio",
+        "texto_original": "- URL canônica: https://www.linkedin.com/jobs/view/4484276094/"
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4484276094.md",
+        "localizador": "linha 5",
+        "trecho": "- URL canônica: https://www.linkedin.com/jobs/view/4484276094/"
+      }
+    },
+    {
+      "oportunidade": "linkedin-4484276094",
+      "entity": "link_candidatura",
+      "data": {
+        "chave_registro": "https://contabilizei.inhire.app/vagas/2528ced3-5a05-496c-a007-181eb5f0a83e/tecnologia-especialista-de-tecnologia-ia",
+        "url": "https://contabilizei.inhire.app/vagas/2528ced3-5a05-496c-a007-181eb5f0a83e/tecnologia-especialista-de-tecnologia-ia",
+        "finalidade": "anuncio",
+        "texto_original": "Autorização expressa do usuário para THS, Deloitte e Contabilizei nesta conversa. O LinkedIn autenticado e o [portal oficial InHire](https://contabilizei.inhire.app/vagas/2528ced3-5a05-496c-a007-181eb5f0a83e/tecnologia-especialista-de-tecnologia-ia) confirmaram remoto Brasil. Alias ATS `2528ced3-5a05-496c-a007-181eb5f0a83e`. O endereço sem o slug retornou página inválida; o endereço completo fornecido pelo LinkedIn abriu corretamente."
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4484276094.md",
+        "localizador": "linha 23",
+        "trecho": "Autorização expressa do usuário para THS, Deloitte e Contabilizei nesta conversa. O LinkedIn autenticado e o [portal oficial InHire](https://contabilizei.inhire.app/vagas/2528ced3-5a05-496c-a007-181eb5f0a83e/tecnologia-especialista-de-tecnologia-ia) confirmaram remoto Brasil. Alias ATS `2528ced3-5a05-496c-a007-181eb5f0a83e`. O endereço sem o slug retornou página inválida; o endereço completo fornecido pelo LinkedIn abriu corretamente."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4484276094",
+      "entity": "documento_candidatura",
+      "data": {
+        "chave_registro": "output/pdf/Andre_Amorim_Contabilizei_PT.pdf",
+        "finalidade": "curriculo",
+        "tipo": "pdf",
+        "idioma": "PT",
+        "caminho": "output/pdf/Andre_Amorim_Contabilizei_PT.pdf",
+        "operacao": "nao_confirmado",
+        "resultado": "Referência ao documento no legado; operação deve ser conciliada com o contexto do formulário.",
+        "texto_original": "Currículo específico `output/pdf/Andre_Amorim_Contabilizei_PT.pdf`, duas páginas renderizadas e revisadas visualmente, anexado com sucesso. Destaques: software, agentes, contratos MCP, RAG, integração contínua, SQL/MySQL e MinIO compatível com API S3. Não foram adicionadas alegações de GCP profissional, liderança formal ou escala produtiva sem confirmação. Primeira tentativa de anexação perdeu a conexão e o formulário; dados restaurados e segundo envio do arquivo confirmado antes de avançar."
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4484276094.md",
+        "localizador": "linha 25",
+        "trecho": "Currículo específico `output/pdf/Andre_Amorim_Contabilizei_PT.pdf`, duas páginas renderizadas e revisadas visualmente, anexado com sucesso. Destaques: software, agentes, contratos MCP, RAG, integração contínua, SQL/MySQL e MinIO compatível com API S3. Não foram adicionadas alegações de GCP profissional, liderança formal ou escala produtiva sem confirmação. Primeira tentativa de anexação perdeu a conexão e o formulário; dados restaurados e segundo envio do arquivo confirmado antes de avançar."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4492655776",
+      "entity": "link_candidatura",
+      "data": {
+        "chave_registro": "https://www.linkedin.com/jobs/view/4492655776/",
+        "url": "https://www.linkedin.com/jobs/view/4492655776/",
+        "finalidade": "anuncio",
+        "texto_original": "- URL: https://www.linkedin.com/jobs/view/4492655776/"
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4492655776.md",
+        "localizador": "linha 5",
+        "trecho": "- URL: https://www.linkedin.com/jobs/view/4492655776/"
+      }
+    },
+    {
+      "oportunidade": "linkedin-4492655776",
+      "entity": "link_candidatura",
+      "data": {
+        "chave_registro": "https://vemsergran.gupy.io/jobs/12879290",
+        "url": "https://vemsergran.gupy.io/jobs/12879290",
+        "finalidade": "anuncio",
+        "texto_original": "Descrição consultada: [fonte](https://vemsergran.gupy.io/jobs/12879290). Relação de IDs entre ATS e LinkedIn ainda não confirmada; não tratar como alias definitivo."
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4492655776.md",
+        "localizador": "linha 35",
+        "trecho": "Descrição consultada: [fonte](https://vemsergran.gupy.io/jobs/12879290). Relação de IDs entre ATS e LinkedIn ainda não confirmada; não tratar como alias definitivo."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4492655776",
+      "entity": "link_candidatura",
+      "data": {
+        "chave_registro": "https://vemsergran.gupy.io/candidates/applications/784460120/steps/4441874540/curriculum",
+        "url": "https://vemsergran.gupy.io/candidates/applications/784460120/steps/4441874540/curriculum",
+        "finalidade": "acompanhamento",
+        "texto_original": "- [Acompanhamento na Gupy](https://vemsergran.gupy.io/candidates/applications/784460120/steps/4441874540/curriculum)."
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4492655776.md",
+        "localizador": "linha 52",
+        "trecho": "- [Acompanhamento na Gupy](https://vemsergran.gupy.io/candidates/applications/784460120/steps/4441874540/curriculum)."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4492655776",
+      "entity": "documento_candidatura",
+      "data": {
+        "chave_registro": "output/pdf/Andre_Amorim_GRAN_PT.pdf",
+        "finalidade": "curriculo",
+        "tipo": "pdf",
+        "idioma": "PT",
+        "caminho": "output/pdf/Andre_Amorim_GRAN_PT.pdf",
+        "operacao": "nao_confirmado",
+        "resultado": "Referência ao documento no legado; operação deve ser conciliada com o contexto do formulário.",
+        "texto_original": "- Versão local direcionada: [PDF GRAN em português](../../output/pdf/Andre_Amorim_GRAN_PT.pdf). Não afirmar que esse PDF foi anexado à Gupy: esta etapa utilizou o cadastro estruturado."
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4492655776.md",
+        "localizador": "linha 57",
+        "trecho": "- Versão local direcionada: [PDF GRAN em português](../../output/pdf/Andre_Amorim_GRAN_PT.pdf). Não afirmar que esse PDF foi anexado à Gupy: esta etapa utilizou o cadastro estruturado."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4493232099",
+      "entity": "link_candidatura",
+      "data": {
+        "chave_registro": "https://www.linkedin.com/jobs/view/4493232099/",
+        "url": "https://www.linkedin.com/jobs/view/4493232099/",
+        "finalidade": "anuncio",
+        "texto_original": "- URL: https://www.linkedin.com/jobs/view/4493232099/"
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4493232099.md",
+        "localizador": "linha 5",
+        "trecho": "- URL: https://www.linkedin.com/jobs/view/4493232099/"
+      }
+    },
+    {
+      "oportunidade": "linkedin-4493232099",
+      "entity": "link_candidatura",
+      "data": {
+        "chave_registro": "https://talent.fullstack.com/jobs/7925ae46-c53b-4ba2-9590-47deccf85a1e/apply",
+        "url": "https://talent.fullstack.com/jobs/7925ae46-c53b-4ba2-9590-47deccf85a1e/apply",
+        "finalidade": "formulario",
+        "texto_original": "- [Formulário e confirmação da FullStack](https://talent.fullstack.com/jobs/7925ae46-c53b-4ba2-9590-47deccf85a1e/apply)."
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4493232099.md",
+        "localizador": "linha 40",
+        "trecho": "- [Formulário e confirmação da FullStack](https://talent.fullstack.com/jobs/7925ae46-c53b-4ba2-9590-47deccf85a1e/apply)."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4493232099",
+      "entity": "documento_candidatura",
+      "data": {
+        "chave_registro": "output/pdf/Andre_Amorim_FullStack_EN.pdf",
+        "finalidade": "curriculo",
+        "tipo": "pdf",
+        "idioma": "EN",
+        "caminho": "output/pdf/Andre_Amorim_FullStack_EN.pdf",
+        "operacao": "nao_confirmado",
+        "resultado": "Referência ao documento no legado; operação deve ser conciliada com o contexto do formulário.",
+        "texto_original": "- [Currículo específico em inglês](../../output/pdf/Andre_Amorim_FullStack_EN.pdf) selecionado e nome conferido visualmente antes do envio."
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4493232099.md",
+        "localizador": "linha 41",
+        "trecho": "- [Currículo específico em inglês](../../output/pdf/Andre_Amorim_FullStack_EN.pdf) selecionado e nome conferido visualmente antes do envio."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4494696802",
+      "entity": "link_candidatura",
+      "data": {
+        "chave_registro": "https://carreiras.btgpactual.com/vagas/client-services/analista-de-automacao-e-ia-innovation-asset-servicing/6271353004",
+        "url": "https://carreiras.btgpactual.com/vagas/client-services/analista-de-automacao-e-ia-innovation-asset-servicing/6271353004",
+        "finalidade": "anuncio",
+        "texto_original": "Usuário confirmou disponibilidade para presencial no Rio e pediu currículo específico e candidatura. Descrição integral conferida no LinkedIn e [portal oficial](https://carreiras.btgpactual.com/vagas/client-services/analista-de-automacao-e-ia-innovation-asset-servicing/6271353004). Alias ATS: 6271353004. Remuneração e vínculo não informados no anúncio; lista PLR e benefícios."
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4494696802.md",
+        "localizador": "linha 11",
+        "trecho": "Usuário confirmou disponibilidade para presencial no Rio e pediu currículo específico e candidatura. Descrição integral conferida no LinkedIn e [portal oficial](https://carreiras.btgpactual.com/vagas/client-services/analista-de-automacao-e-ia-innovation-asset-servicing/6271353004). Alias ATS: 6271353004. Remuneração e vínculo não informados no anúncio; lista PLR e benefícios."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4494696802",
+      "entity": "documento_candidatura",
+      "data": {
+        "chave_registro": "output/pdf/Andre_Amorim_BTG_PT.pdf",
+        "finalidade": "curriculo",
+        "tipo": "pdf",
+        "idioma": "PT",
+        "caminho": "output/pdf/Andre_Amorim_BTG_PT.pdf",
+        "operacao": "nao_confirmado",
+        "resultado": "Referência ao documento no legado; operação deve ser conciliada com o contexto do formulário.",
+        "texto_original": "[Currículo específico](../../output/pdf/Andre_Amorim_BTG_PT.pdf): duas páginas em português, com automação, Python, IA aplicada, RAG e integração contínua; bacharelado Mar/2019 - Set/2026. Renderizado e ambas as páginas revisadas visualmente."
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4494696802.md",
+        "localizador": "linha 15",
+        "trecho": "[Currículo específico](../../output/pdf/Andre_Amorim_BTG_PT.pdf): duas páginas em português, com automação, Python, IA aplicada, RAG e integração contínua; bacharelado Mar/2019 - Set/2026. Renderizado e ambas as páginas revisadas visualmente."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4494696802",
+      "entity": "link_candidatura",
+      "data": {
+        "chave_registro": "https://www.linkedin.com/jobs/view/4494696802/",
+        "url": "https://www.linkedin.com/jobs/view/4494696802/",
+        "finalidade": "anuncio",
+        "texto_original": "- URL: https://www.linkedin.com/jobs/view/4494696802/"
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4494696802.md",
+        "localizador": "linha 33",
+        "trecho": "- URL: https://www.linkedin.com/jobs/view/4494696802/"
+      }
+    },
+    {
+      "oportunidade": "linkedin-4498355211",
+      "entity": "link_candidatura",
+      "data": {
+        "chave_registro": "https://www.linkedin.com/jobs/view/4498355211/",
+        "url": "https://www.linkedin.com/jobs/view/4498355211/",
+        "finalidade": "anuncio",
+        "texto_original": "- URL canônica: https://www.linkedin.com/jobs/view/4498355211/"
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4498355211.md",
+        "localizador": "linha 5",
+        "trecho": "- URL canônica: https://www.linkedin.com/jobs/view/4498355211/"
+      }
+    },
+    {
+      "oportunidade": "linkedin-4498355211",
+      "entity": "link_candidatura",
+      "data": {
+        "chave_registro": "https://www.alignerr.com/jobs/e3e8930e-e268-4b71-8dff-ed0b359dffb5",
+        "url": "https://www.alignerr.com/jobs/e3e8930e-e268-4b71-8dff-ed0b359dffb5",
+        "finalidade": "anuncio",
+        "texto_original": "LinkedIn autenticado e [página oficial](https://www.alignerr.com/jobs/e3e8930e-e268-4b71-8dff-ed0b359dffb5) confirmam a mesma vaga. Alias oficial `e3e8930e-e268-4b71-8dff-ed0b359dffb5`. Faixa USD 20-100/h, remoto freelancer, 10-40h/semana; a descrição oficial mantém “em São Paulo”. Elegibilidade de residente do Rio continua incerta; não há garantia de tarefas nem tarifa individual."
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4498355211.md",
+        "localizador": "linha 39",
+        "trecho": "LinkedIn autenticado e [página oficial](https://www.alignerr.com/jobs/e3e8930e-e268-4b71-8dff-ed0b359dffb5) confirmam a mesma vaga. Alias oficial `e3e8930e-e268-4b71-8dff-ed0b359dffb5`. Faixa USD 20-100/h, remoto freelancer, 10-40h/semana; a descrição oficial mantém “em São Paulo”. Elegibilidade de residente do Rio continua incerta; não há garantia de tarefas nem tarifa individual."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4498355211",
+      "entity": "documento_candidatura",
+      "data": {
+        "chave_registro": "output/pdf/Andre_Amorim_Alignerr_EN.pdf",
+        "finalidade": "curriculo",
+        "tipo": "pdf",
+        "idioma": "EN",
+        "caminho": "output/pdf/Andre_Amorim_Alignerr_EN.pdf",
+        "operacao": "nao_confirmado",
+        "resultado": "Referência ao documento no legado; operação deve ser conciliada com o contexto do formulário.",
+        "texto_original": "Preparado `output/pdf/Andre_Amorim_Alignerr_EN.pdf`, duas páginas, renderizadas e revisadas visualmente, foco em Python/TypeScript, validação, testes e qualidade de código; sem alegar experiência de avaliação profissional de IA que ainda não foi confirmada. Arquivo local, **ainda não anexado**. Releitura MCP dos testes mcp-bacen (`d71695dab5e1a723d11a2fb1089366d29570192a`) confirma cenários de erro, cache, overflow, paginação e contratos MCP; apenas inspeção, sem execução."
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4498355211.md",
+        "localizador": "linha 41",
+        "trecho": "Preparado `output/pdf/Andre_Amorim_Alignerr_EN.pdf`, duas páginas, renderizadas e revisadas visualmente, foco em Python/TypeScript, validação, testes e qualidade de código; sem alegar experiência de avaliação profissional de IA que ainda não foi confirmada. Arquivo local, **ainda não anexado**. Releitura MCP dos testes mcp-bacen (`d71695dab5e1a723d11a2fb1089366d29570192a`) confirma cenários de erro, cache, overflow, paginação e contratos MCP; apenas inspeção, sem execução."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4498939253",
+      "entity": "link_candidatura",
+      "data": {
+        "chave_registro": "https://www.linkedin.com/jobs/view/4498939253/",
+        "url": "https://www.linkedin.com/jobs/view/4498939253/",
+        "finalidade": "anuncio",
+        "texto_original": "- Fonte primária: [LinkedIn](https://www.linkedin.com/jobs/view/4498939253/)."
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4498939253.md",
+        "localizador": "linha 5",
+        "trecho": "- Fonte primária: [LinkedIn](https://www.linkedin.com/jobs/view/4498939253/)."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4498939253",
+      "entity": "documento_candidatura",
+      "data": {
+        "chave_registro": "output/pdf/Andre_Amorim_SearchApi_EN.pdf",
+        "finalidade": "curriculo",
+        "tipo": "pdf",
+        "idioma": "EN",
+        "caminho": "output/pdf/Andre_Amorim_SearchApi_EN.pdf",
+        "operacao": "nao_confirmado",
+        "resultado": "Referência ao documento no legado; operação deve ser conciliada com o contexto do formulário.",
+        "texto_original": "**ENVIADA**: Ashby exibiu Success e Your application was successfully submitted. Pretensão USD 3.000–4.000 brutos/mês negociáveis; [currículo específico](../../output/pdf/Andre_Amorim_SearchApi_EN.pdf). Resposta Gate explicitou limites, sem inventar custo total ou horas economizadas. Testes de repositórios não executados."
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4498939253.md",
+        "localizador": "linha 25",
+        "trecho": "**ENVIADA**: Ashby exibiu Success e Your application was successfully submitted. Pretensão USD 3.000–4.000 brutos/mês negociáveis; [currículo específico](../../output/pdf/Andre_Amorim_SearchApi_EN.pdf). Resposta Gate explicitou limites, sem inventar custo total ou horas economizadas. Testes de repositórios não executados."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4499880981",
+      "entity": "documento_candidatura",
+      "data": {
+        "chave_registro": "output/pdf/Andre_Amorim_nstech_PT.pdf",
+        "finalidade": "curriculo",
+        "tipo": "pdf",
+        "idioma": "PT",
+        "caminho": "output/pdf/Andre_Amorim_nstech_PT.pdf",
+        "operacao": "nao_confirmado",
+        "resultado": "Referência ao documento no legado; operação deve ser conciliada com o contexto do formulário.",
+        "texto_original": "**Em andamento, sem confirmação de envio.** Dados profissionais preenchidos, pretensão R$ 9.000/mês CLT e [currículo específico](../../output/pdf/Andre_Amorim_nstech_PT.pdf). CPF e CEP autorizados diretamente pelo usuário, sem reprodução neste registro. Upload voltou a solicitar verificação humana. Testes de repositórios não executados."
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4499880981.md",
+        "localizador": "linha 13",
+        "trecho": "**Em andamento, sem confirmação de envio.** Dados profissionais preenchidos, pretensão R$ 9.000/mês CLT e [currículo específico](../../output/pdf/Andre_Amorim_nstech_PT.pdf). CPF e CEP autorizados diretamente pelo usuário, sem reprodução neste registro. Upload voltou a solicitar verificação humana. Testes de repositórios não executados."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4499880981",
+      "entity": "link_candidatura",
+      "data": {
+        "chave_registro": "https://nstech.inhire.app/vagas/0fbdc090-6971-4c8d-ab6f-ae666cd67f99/ai-engineer-or-remoto",
+        "url": "https://nstech.inhire.app/vagas/0fbdc090-6971-4c8d-ab6f-ae666cd67f99/ai-engineer-or-remoto",
+        "finalidade": "anuncio",
+        "texto_original": "Alias ATS confirmado pela descrição integral: `inhire-0fbdc090-6971-4c8d-ab6f-ae666cd67f99`, [formulário oficial](https://nstech.inhire.app/vagas/0fbdc090-6971-4c8d-ab6f-ae666cd67f99/ai-engineer-or-remoto)."
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4499880981.md",
+        "localizador": "linha 15",
+        "trecho": "Alias ATS confirmado pela descrição integral: `inhire-0fbdc090-6971-4c8d-ab6f-ae666cd67f99`, [formulário oficial](https://nstech.inhire.app/vagas/0fbdc090-6971-4c8d-ab6f-ae666cd67f99/ai-engineer-or-remoto)."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4499880981",
+      "entity": "link_candidatura",
+      "data": {
+        "chave_registro": "https://www.linkedin.com/jobs/view/4499880981/",
+        "url": "https://www.linkedin.com/jobs/view/4499880981/",
+        "finalidade": "anuncio",
+        "texto_original": "- URL canônica: https://www.linkedin.com/jobs/view/4499880981/"
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4499880981.md",
+        "localizador": "linha 18",
+        "trecho": "- URL canônica: https://www.linkedin.com/jobs/view/4499880981/"
+      }
+    },
+    {
+      "oportunidade": "linkedin-4500095205",
+      "entity": "documento_candidatura",
+      "data": {
+        "chave_registro": "output/pdf/Andre_Amorim_BairesDev_EN.pdf",
+        "finalidade": "curriculo",
+        "tipo": "pdf",
+        "idioma": "EN",
+        "caminho": "output/pdf/Andre_Amorim_BairesDev_EN.pdf",
+        "operacao": "nao_confirmado",
+        "resultado": "Referência ao documento no legado; operação deve ser conciliada com o contexto do formulário.",
+        "texto_original": "**Em andamento, sem candidatura confirmada.** Usuário liberou verificação, fez acesso LinkedIn e completou campos pessoais/aceite. Cadastro preparado com área Data, Analytics & AI, função AI Engineer, opção Júnior e Python 2+ anos; [currículo em inglês anexado](../../output/pdf/Andre_Amorim_BairesDev_EN.pdf). Etapa final Criar conta aguardando confirmação específica para conclusão com termos. Internet e origem opcionais não inventadas. Testes de repositórios não executados."
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4500095205.md",
+        "localizador": "linha 31",
+        "trecho": "**Em andamento, sem candidatura confirmada.** Usuário liberou verificação, fez acesso LinkedIn e completou campos pessoais/aceite. Cadastro preparado com área Data, Analytics & AI, função AI Engineer, opção Júnior e Python 2+ anos; [currículo em inglês anexado](../../output/pdf/Andre_Amorim_BairesDev_EN.pdf). Etapa final Criar conta aguardando confirmação específica para conclusão com termos. Internet e origem opcionais não inventadas. Testes de repositórios não executados."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4500095205",
+      "entity": "link_candidatura",
+      "data": {
+        "chave_registro": "https://applicants.bairesdev.com/job/545/312374/apply",
+        "url": "https://applicants.bairesdev.com/job/545/312374/apply",
+        "finalidade": "formulario",
+        "texto_original": "Alias confirmado pelo link externo LinkedIn e descrição no ATS: `bairesdev-job545-ref312374`, [candidatura](https://applicants.bairesdev.com/job/545/312374/apply)."
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4500095205.md",
+        "localizador": "linha 33",
+        "trecho": "Alias confirmado pelo link externo LinkedIn e descrição no ATS: `bairesdev-job545-ref312374`, [candidatura](https://applicants.bairesdev.com/job/545/312374/apply)."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4500095205",
+      "entity": "link_candidatura",
+      "data": {
+        "chave_registro": "https://www.linkedin.com/jobs/view/4500095205/",
+        "url": "https://www.linkedin.com/jobs/view/4500095205/",
+        "finalidade": "anuncio",
+        "texto_original": "- URL canônica: https://www.linkedin.com/jobs/view/4500095205/"
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4500095205.md",
+        "localizador": "linha 36",
+        "trecho": "- URL canônica: https://www.linkedin.com/jobs/view/4500095205/"
+      }
+    },
+    {
+      "oportunidade": "linkedin-4500229925",
+      "entity": "link_candidatura",
+      "data": {
+        "chave_registro": "https://www.linkedin.com/jobs/view/4500229925/",
+        "url": "https://www.linkedin.com/jobs/view/4500229925/",
+        "finalidade": "anuncio",
+        "texto_original": "- URL canônica: https://www.linkedin.com/jobs/view/4500229925/"
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4500229925.md",
+        "localizador": "linha 5",
+        "trecho": "- URL canônica: https://www.linkedin.com/jobs/view/4500229925/"
+      }
+    },
+    {
+      "oportunidade": "linkedin-4500229925",
+      "entity": "link_candidatura",
+      "data": {
+        "chave_registro": "https://www.catho.com.br/vagas/cientista-de-dados-junior-100-home-office/39601255/",
+        "url": "https://www.catho.com.br/vagas/cientista-de-dados-junior-100-home-office/39601255/",
+        "finalidade": "anuncio",
+        "texto_original": "Anúncio autenticado do LinkedIn aberto: remoto, tempo integral, candidatura externa. O link oficial aponta para a Catho, vaga `39601255`, confirmando a correspondência com [este anúncio](https://www.catho.com.br/vagas/cientista-de-dados-junior-100-home-office/39601255/). Na Catho: CLT efetivo, segunda a sexta-feira das 8h às 17h, remuneração a partir de R$ 10.000/mês, seguro saúde, assistência odontológica e tíquete refeição. O LinkedIn informa R$ 10.001–15.000/mês. A descrição não explicita restrição de residência a Brasília; localização real Rio de Janeiro será mantida."
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4500229925.md",
+        "localizador": "linha 27",
+        "trecho": "Anúncio autenticado do LinkedIn aberto: remoto, tempo integral, candidatura externa. O link oficial aponta para a Catho, vaga `39601255`, confirmando a correspondência com [este anúncio](https://www.catho.com.br/vagas/cientista-de-dados-junior-100-home-office/39601255/). Na Catho: CLT efetivo, segunda a sexta-feira das 8h às 17h, remuneração a partir de R$ 10.000/mês, seguro saúde, assistência odontológica e tíquete refeição. O LinkedIn informa R$ 10.001–15.000/mês. A descrição não explicita restrição de residência a Brasília; localização real Rio de Janeiro será mantida."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4500229925",
+      "entity": "documento_candidatura",
+      "data": {
+        "chave_registro": "output/pdf/Andre_Amorim_THS_PT.pdf",
+        "finalidade": "curriculo",
+        "tipo": "pdf",
+        "idioma": "PT",
+        "caminho": "output/pdf/Andre_Amorim_THS_PT.pdf",
+        "operacao": "nao_confirmado",
+        "resultado": "Referência ao documento no legado; operação deve ser conciliada com o contexto do formulário.",
+        "texto_original": "Currículo específico: `output/pdf/Andre_Amorim_THS_PT.pdf`, duas páginas, renderizado e revisado visualmente. Enfatiza formação concluída em setembro/2026, pesquisa LASA/LACPEX, Python/NumPy/Pandas, SQL/MySQL, análise estatística, CALIPSO e monitoring-system. R descrito como atividade acadêmica de regressão/ANOVA; não foi inventada experiência profissional em R ou clusterização. Notebook Laboratório4 consultado novamente pelo MCP GitHub, SHA `c086dbe6af7ba31e918eda902e329c40fd066a30`; leitura estática, sem execução."
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4500229925.md",
+        "localizador": "linha 29",
+        "trecho": "Currículo específico: `output/pdf/Andre_Amorim_THS_PT.pdf`, duas páginas, renderizado e revisado visualmente. Enfatiza formação concluída em setembro/2026, pesquisa LASA/LACPEX, Python/NumPy/Pandas, SQL/MySQL, análise estatística, CALIPSO e monitoring-system. R descrito como atividade acadêmica de regressão/ANOVA; não foi inventada experiência profissional em R ou clusterização. Notebook Laboratório4 consultado novamente pelo MCP GitHub, SHA `c086dbe6af7ba31e918eda902e329c40fd066a30`; leitura estática, sem execução."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4500488724",
+      "entity": "link_candidatura",
+      "data": {
+        "chave_registro": "https://www.linkedin.com/jobs/view/4500488724/",
+        "url": "https://www.linkedin.com/jobs/view/4500488724/",
+        "finalidade": "anuncio",
+        "texto_original": "- URL canônica: https://www.linkedin.com/jobs/view/4500488724/"
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4500488724.md",
+        "localizador": "linha 5",
+        "trecho": "- URL canônica: https://www.linkedin.com/jobs/view/4500488724/"
+      }
+    },
+    {
+      "oportunidade": "linkedin-4500488724",
+      "entity": "link_candidatura",
+      "data": {
+        "chave_registro": "https://deloitte.inhire.app/vagas/cd5c24e9-51ac-4d98-b8d7-43ebc5cd0f3f/especialista-em-implantacao-e-adocao-de-ia-generativa-claude-ai-or-sao-paulo-ou-rio-de-janeiro",
+        "url": "https://deloitte.inhire.app/vagas/cd5c24e9-51ac-4d98-b8d7-43ebc5cd0f3f/especialista-em-implantacao-e-adocao-de-ia-generativa-claude-ai-or-sao-paulo-ou-rio-de-janeiro",
+        "finalidade": "anuncio",
+        "texto_original": "Autorização expressa do usuário para THS, Deloitte e Contabilizei nesta conversa. LinkedIn autenticado direcionou ao [portal oficial InHire](https://deloitte.inhire.app/vagas/cd5c24e9-51ac-4d98-b8d7-43ebc5cd0f3f/especialista-em-implantacao-e-adocao-de-ia-generativa-claude-ai-or-sao-paulo-ou-rio-de-janeiro), alias ATS `cd5c24e9-51ac-4d98-b8d7-43ebc5cd0f3f`. Anúncio aceita acesso a São Paulo ou Rio; cabeçalho e pergunta de disponibilidade do formulário especificam São Paulo."
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4500488724.md",
+        "localizador": "linha 23",
+        "trecho": "Autorização expressa do usuário para THS, Deloitte e Contabilizei nesta conversa. LinkedIn autenticado direcionou ao [portal oficial InHire](https://deloitte.inhire.app/vagas/cd5c24e9-51ac-4d98-b8d7-43ebc5cd0f3f/especialista-em-implantacao-e-adocao-de-ia-generativa-claude-ai-or-sao-paulo-ou-rio-de-janeiro), alias ATS `cd5c24e9-51ac-4d98-b8d7-43ebc5cd0f3f`. Anúncio aceita acesso a São Paulo ou Rio; cabeçalho e pergunta de disponibilidade do formulário especificam São Paulo."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4500488724",
+      "entity": "documento_candidatura",
+      "data": {
+        "chave_registro": "output/pdf/Andre_Amorim_Deloitte_PT.pdf",
+        "finalidade": "curriculo",
+        "tipo": "pdf",
+        "idioma": "PT",
+        "caminho": "output/pdf/Andre_Amorim_Deloitte_PT.pdf",
+        "operacao": "nao_confirmado",
+        "resultado": "Referência ao documento no legado; operação deve ser conciliada com o contexto do formulário.",
+        "texto_original": "Usuário confirmou **somente Rio**; respondido **Não** à disponibilidade híbrida em São Paulo, sem alterar localização ou fingir disponibilidade. Currículo específico `output/pdf/Andre_Amorim_Deloitte_PT.pdf`, duas páginas renderizadas e revisadas visualmente, anexado. Enfatiza FDE (um ano informado pelo usuário), integração de IA a negócios, automação e projetos de agentes/RAG. Não foram inventadas experiências com workshops, implantação de Copilot corporativo ou certificação Claude. PDF mantém inglês avançado; no questionário posterior, sem opção avançado, usuário declarou expressamente fluência profissional em inglês e autorizou essa resposta."
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4500488724.md",
+        "localizador": "linha 25",
+        "trecho": "Usuário confirmou **somente Rio**; respondido **Não** à disponibilidade híbrida em São Paulo, sem alterar localização ou fingir disponibilidade. Currículo específico `output/pdf/Andre_Amorim_Deloitte_PT.pdf`, duas páginas renderizadas e revisadas visualmente, anexado. Enfatiza FDE (um ano informado pelo usuário), integração de IA a negócios, automação e projetos de agentes/RAG. Não foram inventadas experiências com workshops, implantação de Copilot corporativo ou certificação Claude. PDF mantém inglês avançado; no questionário posterior, sem opção avançado, usuário declarou expressamente fluência profissional em inglês e autorizou essa resposta."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4501027657",
+      "entity": "link_candidatura",
+      "data": {
+        "chave_registro": "https://www.linkedin.com/jobs/view/4501027657/",
+        "url": "https://www.linkedin.com/jobs/view/4501027657/",
+        "finalidade": "anuncio",
+        "texto_original": "- URL canônica: https://www.linkedin.com/jobs/view/4501027657/"
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4501027657.md",
+        "localizador": "linha 5",
+        "trecho": "- URL canônica: https://www.linkedin.com/jobs/view/4501027657/"
+      }
+    },
+    {
+      "oportunidade": "linkedin-4501027657",
+      "entity": "documento_candidatura",
+      "data": {
+        "chave_registro": "output/pdf/Andre_Amorim_CIT_PT.pdf",
+        "finalidade": "curriculo",
+        "tipo": "pdf",
+        "idioma": "PT",
+        "caminho": "output/pdf/Andre_Amorim_CIT_PT.pdf",
+        "operacao": "nao_confirmado",
+        "resultado": "Referência ao documento no legado; operação deve ser conciliada com o contexto do formulário.",
+        "texto_original": "Preparado `output/pdf/Andre_Amorim_CIT_PT.pdf`, duas páginas, renderizadas e revisadas visualmente. Destaques: agentes, RAG híbrido, MCP, TypeScript, contratos, testes e CI/CD. Graduação concluída em setembro/2026 e fluência profissional previamente confirmadas. Não adicionados NestJS, evals de LLM, red teaming nem operação em escala sem comprovação."
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4501027657.md",
+        "localizador": "linha 38",
+        "trecho": "Preparado `output/pdf/Andre_Amorim_CIT_PT.pdf`, duas páginas, renderizadas e revisadas visualmente. Destaques: agentes, RAG híbrido, MCP, TypeScript, contratos, testes e CI/CD. Graduação concluída em setembro/2026 e fluência profissional previamente confirmadas. Não adicionados NestJS, evals de LLM, red teaming nem operação em escala sem comprovação."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4501057368",
+      "entity": "link_candidatura",
+      "data": {
+        "chave_registro": "https://www.linkedin.com/jobs/view/4501057368/",
+        "url": "https://www.linkedin.com/jobs/view/4501057368/",
+        "finalidade": "anuncio",
+        "texto_original": "- URL canônica: https://www.linkedin.com/jobs/view/4501057368/"
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4501057368.md",
+        "localizador": "linha 5",
+        "trecho": "- URL canônica: https://www.linkedin.com/jobs/view/4501057368/"
+      }
+    },
+    {
+      "oportunidade": "linkedin-4501095856",
+      "entity": "link_candidatura",
+      "data": {
+        "chave_registro": "https://www.linkedin.com/jobs/view/4501095856/",
+        "url": "https://www.linkedin.com/jobs/view/4501095856/",
+        "finalidade": "anuncio",
+        "texto_original": "- URL canônica: https://www.linkedin.com/jobs/view/4501095856/"
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4501095856.md",
+        "localizador": "linha 5",
+        "trecho": "- URL canônica: https://www.linkedin.com/jobs/view/4501095856/"
+      }
+    },
+    {
+      "oportunidade": "linkedin-4501095856",
+      "entity": "link_candidatura",
+      "data": {
+        "chave_registro": "https://www.jobbol.com.br/candidatura/230929/3243",
+        "url": "https://www.jobbol.com.br/candidatura/230929/3243",
+        "finalidade": "formulario",
+        "texto_original": "Empregador identificado como **Assurance IT** no anúncio oficial Jobbol 230929 / vaga 244901. Remoto, efetivo, salário/jornada a combinar; foco em administração Azure, Entra ID/RBAC, troubleshooting e automação. Não foi afirmada experiência com Azure. Usuário autorizou termos, conta gratuita e currículo curto; a tentativa de envio foi interrompida pelo login exigido após a criação da conta na candidatura Suporte. **Ainda não enviada.** Solicitado link de acesso por e-mail. Retomar https://www.jobbol.com.br/candidatura/230929/3243; desmarcar alertas de vagas novamente antes do envio, pois a tela restaurada os marcou."
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4501095856.md",
+        "localizador": "linha 33",
+        "trecho": "Empregador identificado como **Assurance IT** no anúncio oficial Jobbol 230929 / vaga 244901. Remoto, efetivo, salário/jornada a combinar; foco em administração Azure, Entra ID/RBAC, troubleshooting e automação. Não foi afirmada experiência com Azure. Usuário autorizou termos, conta gratuita e currículo curto; a tentativa de envio foi interrompida pelo login exigido após a criação da conta na candidatura Suporte. **Ainda não enviada.** Solicitado link de acesso por e-mail. Retomar https://www.jobbol.com.br/candidatura/230929/3243; desmarcar alertas de vagas novamente antes do envio, pois a tela restaurada os marcou."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4501310161",
+      "entity": "link_candidatura",
+      "data": {
+        "chave_registro": "https://www.linkedin.com/jobs/view/4501310161/",
+        "url": "https://www.linkedin.com/jobs/view/4501310161/",
+        "finalidade": "anuncio",
+        "texto_original": "- LinkedIn: https://www.linkedin.com/jobs/view/4501310161/"
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4501310161.md",
+        "localizador": "linha 5",
+        "trecho": "- LinkedIn: https://www.linkedin.com/jobs/view/4501310161/"
+      }
+    },
+    {
+      "oportunidade": "linkedin-4501310161",
+      "entity": "documento_candidatura",
+      "data": {
+        "chave_registro": "output/pdf/Andre_Amorim_Miner_PT.pdf",
+        "finalidade": "curriculo",
+        "tipo": "pdf",
+        "idioma": "PT",
+        "caminho": "output/pdf/Andre_Amorim_Miner_PT.pdf",
+        "operacao": "nao_confirmado",
+        "resultado": "Referência ao documento no legado; operação deve ser conciliada com o contexto do formulário.",
+        "texto_original": "- Currículo específico: [PDF em português](../../output/pdf/Andre_Amorim_Miner_PT.pdf), duas páginas, com pesquisa acadêmica, estatística, IA/ML e projetos de dados. PDF renderizado e ambas as páginas inspecionadas visualmente."
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4501310161.md",
+        "localizador": "linha 15",
+        "trecho": "- Currículo específico: [PDF em português](../../output/pdf/Andre_Amorim_Miner_PT.pdf), duas páginas, com pesquisa acadêmica, estatística, IA/ML e projetos de dados. PDF renderizado e ambas as páginas inspecionadas visualmente."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4501310161",
+      "entity": "link_candidatura",
+      "data": {
+        "chave_registro": "https://www.jobbol.com.br/candidatura/230903/3243",
+        "url": "https://www.jobbol.com.br/candidatura/230903/3243",
+        "finalidade": "formulario",
+        "texto_original": "Formulário Jobbol aberto em https://www.jobbol.com.br/candidatura/230903/3243, nome, e-mail e WhatsApp preenchidos. Upload confirmado pelo status “✓ Andre_Amorim_Miner_PT.pdf (PDF, 78 KB)”; botão Enviar candidatura habilitado. Alertas opcionais por e-mail desmarcados e verificados no DOM. Ainda sem envio confirmado. O envio também cria conta gratuita Jobbol e envolve Termos de Uso e Política de Privacidade; aguardando confirmação específica antes do botão final. Nenhuma senha criada. Aba preservada para continuação."
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4501310161.md",
+        "localizador": "linha 20",
+        "trecho": "Formulário Jobbol aberto em https://www.jobbol.com.br/candidatura/230903/3243, nome, e-mail e WhatsApp preenchidos. Upload confirmado pelo status “✓ Andre_Amorim_Miner_PT.pdf (PDF, 78 KB)”; botão Enviar candidatura habilitado. Alertas opcionais por e-mail desmarcados e verificados no DOM. Ainda sem envio confirmado. O envio também cria conta gratuita Jobbol e envolve Termos de Uso e Política de Privacidade; aguardando confirmação específica antes do botão final. Nenhuma senha criada. Aba preservada para continuação."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4501335385",
+      "entity": "link_candidatura",
+      "data": {
+        "chave_registro": "https://www.linkedin.com/jobs/view/4501335385/",
+        "url": "https://www.linkedin.com/jobs/view/4501335385/",
+        "finalidade": "anuncio",
+        "texto_original": "- URL canônica: https://www.linkedin.com/jobs/view/4501335385/"
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4501335385.md",
+        "localizador": "linha 5",
+        "trecho": "- URL canônica: https://www.linkedin.com/jobs/view/4501335385/"
+      }
+    },
+    {
+      "oportunidade": "linkedin-4501335385",
+      "entity": "link_candidatura",
+      "data": {
+        "chave_registro": "https://www.infojobs.com.br/vaga-de-analista-ti-em-sao-paulo__12298710.aspx",
+        "url": "https://www.infojobs.com.br/vaga-de-analista-ti-em-sao-paulo__12298710.aspx",
+        "finalidade": "anuncio",
+        "texto_original": "Destino oficial InfoJobs **12298710**, título Analista de TI, identifica anunciante **Digital Hunters — Boutique de Recrutamento**, home office, CLT, R$ 4.500 brutos/mês. Descrição de suporte a usuários, equipamentos, redes e servidores. A conta existente exige senha. **Não enviada**, sem redefinição de senha. Usuário autorizou currículo e telefone. Retomar https://www.infojobs.com.br/vaga-de-analista-ti-em-sao-paulo__12298710.aspx."
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4501335385.md",
+        "localizador": "linha 33",
+        "trecho": "Destino oficial InfoJobs **12298710**, título Analista de TI, identifica anunciante **Digital Hunters — Boutique de Recrutamento**, home office, CLT, R$ 4.500 brutos/mês. Descrição de suporte a usuários, equipamentos, redes e servidores. A conta existente exige senha. **Não enviada**, sem redefinição de senha. Usuário autorizou currículo e telefone. Retomar https://www.infojobs.com.br/vaga-de-analista-ti-em-sao-paulo__12298710.aspx."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4501365470",
+      "entity": "link_candidatura",
+      "data": {
+        "chave_registro": "https://www.linkedin.com/jobs/view/4501365470/",
+        "url": "https://www.linkedin.com/jobs/view/4501365470/",
+        "finalidade": "anuncio",
+        "texto_original": "- URL canônica: https://www.linkedin.com/jobs/view/4501365470/"
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4501365470.md",
+        "localizador": "linha 5",
+        "trecho": "- URL canônica: https://www.linkedin.com/jobs/view/4501365470/"
+      }
+    },
+    {
+      "oportunidade": "linkedin-4501384832",
+      "entity": "link_candidatura",
+      "data": {
+        "chave_registro": "https://www.linkedin.com/jobs/view/4501384832/",
+        "url": "https://www.linkedin.com/jobs/view/4501384832/",
+        "finalidade": "anuncio",
+        "texto_original": "- URL canônica: https://www.linkedin.com/jobs/view/4501384832/"
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4501384832.md",
+        "localizador": "linha 5",
+        "trecho": "- URL canônica: https://www.linkedin.com/jobs/view/4501384832/"
+      }
+    },
+    {
+      "oportunidade": "linkedin-4501384832",
+      "entity": "link_candidatura",
+      "data": {
+        "chave_registro": "https://prio.gupy.io/jobs/13020406",
+        "url": "https://prio.gupy.io/jobs/13020406",
+        "finalidade": "anuncio",
+        "texto_original": "**Candidatura enviada e confirmada por “Candidatura finalizada!” na Gupy**, candidatura 785087844, vaga oficial 13020406. Usado o currículo estruturado existente; formação corrigida de em andamento para completo, com fim em setembro de 2026. A atualização da Gupy replica-se às candidaturas ativas. Apresentação específica de 1.102 caracteres descreve experiência real em software, IA, integrações e engenharia; destacados Python, SQL e Power BI. Não foram afirmadas certificações offshore, domínio de FlexLM ou experiência em administração Windows/AD. Não reenviar. Fonte: https://prio.gupy.io/jobs/13020406."
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4501384832.md",
+        "localizador": "linha 33",
+        "trecho": "**Candidatura enviada e confirmada por “Candidatura finalizada!” na Gupy**, candidatura 785087844, vaga oficial 13020406. Usado o currículo estruturado existente; formação corrigida de em andamento para completo, com fim em setembro de 2026. A atualização da Gupy replica-se às candidaturas ativas. Apresentação específica de 1.102 caracteres descreve experiência real em software, IA, integrações e engenharia; destacados Python, SQL e Power BI. Não foram afirmadas certificações offshore, domínio de FlexLM ou experiência em administração Windows/AD. Não reenviar. Fonte: https://prio.gupy.io/jobs/13020406."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4501521853",
+      "entity": "link_candidatura",
+      "data": {
+        "chave_registro": "https://www.linkedin.com/jobs/view/4501521853/",
+        "url": "https://www.linkedin.com/jobs/view/4501521853/",
+        "finalidade": "anuncio",
+        "texto_original": "- URL canônica: https://www.linkedin.com/jobs/view/4501521853/"
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4501521853.md",
+        "localizador": "linha 5",
+        "trecho": "- URL canônica: https://www.linkedin.com/jobs/view/4501521853/"
+      }
+    },
+    {
+      "oportunidade": "linkedin-4501521853",
+      "entity": "link_candidatura",
+      "data": {
+        "chave_registro": "https://talkpush.talkpush.com/careers/4646/apply",
+        "url": "https://talkpush.talkpush.com/careers/4646/apply",
+        "finalidade": "formulario",
+        "texto_original": "LinkedIn específico não carregou; vaga correspondente localizada no site oficial Talkpush e fluxo https://talkpush.talkpush.com/careers/4646/apply. Contato autorizado, apenas e-mail mantido como canal de atualizações. Três perguntas respondidas: Rio de Janeiro/Brasil, LATAM e URL LinkedIn. **Não concluída:** pergunta 4 sobre experiência em empresas HRIS/ATS ou SaaS aguarda esclarecimento; usuário mencionou Atlas/MCPs, sem confirmação ainda de serviço hospedado para clientes ou atuação empresarial SaaS. Protocolo MCP e aplicativo local não bastam para afirmar esse modelo. Fluxo posterior inclui perguntas, configuração e entrevista pessoal de cerca de 20 minutos."
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4501521853.md",
+        "localizador": "linha 33",
+        "trecho": "LinkedIn específico não carregou; vaga correspondente localizada no site oficial Talkpush e fluxo https://talkpush.talkpush.com/careers/4646/apply. Contato autorizado, apenas e-mail mantido como canal de atualizações. Três perguntas respondidas: Rio de Janeiro/Brasil, LATAM e URL LinkedIn. **Não concluída:** pergunta 4 sobre experiência em empresas HRIS/ATS ou SaaS aguarda esclarecimento; usuário mencionou Atlas/MCPs, sem confirmação ainda de serviço hospedado para clientes ou atuação empresarial SaaS. Protocolo MCP e aplicativo local não bastam para afirmar esse modelo. Fluxo posterior inclui perguntas, configuração e entrevista pessoal de cerca de 20 minutos."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4501525590",
+      "entity": "link_candidatura",
+      "data": {
+        "chave_registro": "https://www.linkedin.com/jobs/view/4501525590/",
+        "url": "https://www.linkedin.com/jobs/view/4501525590/",
+        "finalidade": "anuncio",
+        "texto_original": "- URL canônica: https://www.linkedin.com/jobs/view/4501525590/"
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4501525590.md",
+        "localizador": "linha 5",
+        "trecho": "- URL canônica: https://www.linkedin.com/jobs/view/4501525590/"
+      }
+    },
+    {
+      "oportunidade": "linkedin-4501525590",
+      "entity": "link_candidatura",
+      "data": {
+        "chave_registro": "https://jobs.quickin.io/iob/jobs/6b1afc66967e2f00125d7157/apply",
+        "url": "https://jobs.quickin.io/iob/jobs/6b1afc66967e2f00125d7157/apply",
+        "finalidade": "formulario",
+        "texto_original": "**Enviada e confirmada** por “Candidatura enviada! Obrigado pela candidatura.” no [Quickin oficial](https://jobs.quickin.io/iob/jobs/6b1afc66967e2f00125d7157/apply), código MOZ1595. Currículo recente de IA anexado, com graduação concluída; contato e pretensão autorizados especificamente pelo usuário. Pretensão R$ 9.000/mês negociáveis. Resposta de projeto limitada pelo portal a 60 caracteres, com referência ao RagSystem e ao currículo. Não reenviar. [Execução](../execucoes/2026-12-13-candidaturas.md)."
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4501525590.md",
+        "localizador": "linha 32",
+        "trecho": "**Enviada e confirmada** por “Candidatura enviada! Obrigado pela candidatura.” no [Quickin oficial](https://jobs.quickin.io/iob/jobs/6b1afc66967e2f00125d7157/apply), código MOZ1595. Currículo recente de IA anexado, com graduação concluída; contato e pretensão autorizados especificamente pelo usuário. Pretensão R$ 9.000/mês negociáveis. Resposta de projeto limitada pelo portal a 60 caracteres, com referência ao RagSystem e ao currículo. Não reenviar. [Execução](../execucoes/2026-12-13-candidaturas.md)."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4501552099",
+      "entity": "link_candidatura",
+      "data": {
+        "chave_registro": "https://www.linkedin.com/jobs/view/4501552099/",
+        "url": "https://www.linkedin.com/jobs/view/4501552099/",
+        "finalidade": "anuncio",
+        "texto_original": "- URL canônica: https://www.linkedin.com/jobs/view/4501552099/"
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4501552099.md",
+        "localizador": "linha 5",
+        "trecho": "- URL canônica: https://www.linkedin.com/jobs/view/4501552099/"
+      }
+    },
+    {
+      "oportunidade": "linkedin-4501552099",
+      "entity": "link_candidatura",
+      "data": {
+        "chave_registro": "https://improvado.applytojob.com/apply/IlKazCzNEb/AI-FullStack-Engineer-Platform-Team",
+        "url": "https://improvado.applytojob.com/apply/IlKazCzNEb/AI-FullStack-Engineer-Platform-Team",
+        "finalidade": "formulario",
+        "texto_original": "Formulário oficial JazzHR IlKazCzNEb acessível. Currículo EN completo inserido em texto, contato autorizado, fluência profissional conforme declaração anterior. Usuário confirmou disponibilidade CST e pretensão **USD 3.500 brutos/mês, negociáveis**; ambas preenchidas. Não foram afirmados cinco anos ou operação de dez agentes simultâneos. **Ainda não enviada:** reCAPTCHA aguardando confirmação específica para interação ou resolução manual. Fonte: https://improvado.applytojob.com/apply/IlKazCzNEb/AI-FullStack-Engineer-Platform-Team."
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4501552099.md",
+        "localizador": "linha 33",
+        "trecho": "Formulário oficial JazzHR IlKazCzNEb acessível. Currículo EN completo inserido em texto, contato autorizado, fluência profissional conforme declaração anterior. Usuário confirmou disponibilidade CST e pretensão **USD 3.500 brutos/mês, negociáveis**; ambas preenchidas. Não foram afirmados cinco anos ou operação de dez agentes simultâneos. **Ainda não enviada:** reCAPTCHA aguardando confirmação específica para interação ou resolução manual. Fonte: https://improvado.applytojob.com/apply/IlKazCzNEb/AI-FullStack-Engineer-Platform-Team."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4501562431",
+      "entity": "link_candidatura",
+      "data": {
+        "chave_registro": "https://www.linkedin.com/jobs/view/4501562431/",
+        "url": "https://www.linkedin.com/jobs/view/4501562431/",
+        "finalidade": "anuncio",
+        "texto_original": "- URL canônica: https://www.linkedin.com/jobs/view/4501562431/"
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4501562431.md",
+        "localizador": "linha 5",
+        "trecho": "- URL canônica: https://www.linkedin.com/jobs/view/4501562431/"
+      }
+    },
+    {
+      "oportunidade": "linkedin-4501562431",
+      "entity": "link_candidatura",
+      "data": {
+        "chave_registro": "https://job-boards.greenhouse.io/capco/jobs/8477224",
+        "url": "https://job-boards.greenhouse.io/capco/jobs/8477224",
+        "finalidade": "anuncio",
+        "texto_original": "Descrição específica consultada no LinkedIn e no [Greenhouse oficial, ID 8477224](https://job-boards.greenhouse.io/capco/jobs/8477224). Híbrido no centro do Rio. Exige Python, Django/DRF, PostgreSQL, Linux, Git e testes; SAP/BI/ML desejáveis. Não foi presumida experiência com Django ou SAP. **Candidatura enviada e confirmada** por “OBRIGADO PELA SUA CANDIDATURA! Sua inscrição foi recebida.” Currículo completo em texto, graduação concluída, início imediato, disponibilidade híbrida Rio e pretensão R$ 8.001–10.000. Não reenviar. [Execução](../execucoes/2026-12-13-candidaturas.md)."
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4501562431.md",
+        "localizador": "linha 32",
+        "trecho": "Descrição específica consultada no LinkedIn e no [Greenhouse oficial, ID 8477224](https://job-boards.greenhouse.io/capco/jobs/8477224). Híbrido no centro do Rio. Exige Python, Django/DRF, PostgreSQL, Linux, Git e testes; SAP/BI/ML desejáveis. Não foi presumida experiência com Django ou SAP. **Candidatura enviada e confirmada** por “OBRIGADO PELA SUA CANDIDATURA! Sua inscrição foi recebida.” Currículo completo em texto, graduação concluída, início imediato, disponibilidade híbrida Rio e pretensão R$ 8.001–10.000. Não reenviar. [Execução](../execucoes/2026-12-13-candidaturas.md)."
+      }
+    },
+    {
+      "oportunidade": "linkedin-4501549254",
+      "entity": "link_candidatura",
+      "data": {
+        "chave_registro": "https://www.linkedin.com/jobs/view/4501549254/",
+        "url": "https://www.linkedin.com/jobs/view/4501549254/",
+        "finalidade": "anuncio",
+        "texto_original": "- URL canônica: https://www.linkedin.com/jobs/view/4501549254/"
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4501549254.md",
+        "localizador": "linha 5",
+        "trecho": "- URL canônica: https://www.linkedin.com/jobs/view/4501549254/"
+      }
+    },
+    {
+      "oportunidade": "linkedin-4501570258",
+      "entity": "link_candidatura",
+      "data": {
+        "chave_registro": "https://www.linkedin.com/jobs/view/4501570258/",
+        "url": "https://www.linkedin.com/jobs/view/4501570258/",
+        "finalidade": "anuncio",
+        "texto_original": "- URL canônica: https://www.linkedin.com/jobs/view/4501570258/"
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4501570258.md",
+        "localizador": "linha 5",
+        "trecho": "- URL canônica: https://www.linkedin.com/jobs/view/4501570258/"
+      }
+    },
+    {
+      "oportunidade": "linkedin-4500576754",
+      "entity": "link_candidatura",
+      "data": {
+        "chave_registro": "https://www.linkedin.com/jobs/view/4500576754/",
+        "url": "https://www.linkedin.com/jobs/view/4500576754/",
+        "finalidade": "anuncio",
+        "texto_original": "- URL canônica: https://www.linkedin.com/jobs/view/4500576754/"
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4500576754.md",
+        "localizador": "linha 5",
+        "trecho": "- URL canônica: https://www.linkedin.com/jobs/view/4500576754/"
+      }
+    },
+    {
+      "oportunidade": "linkedin-4491921015",
+      "entity": "link_candidatura",
+      "data": {
+        "chave_registro": "https://www.linkedin.com/jobs/view/4491921015/",
+        "url": "https://www.linkedin.com/jobs/view/4491921015/",
+        "finalidade": "anuncio",
+        "texto_original": "- URL canônica: https://www.linkedin.com/jobs/view/4491921015/"
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4491921015.md",
+        "localizador": "linha 5",
+        "trecho": "- URL canônica: https://www.linkedin.com/jobs/view/4491921015/"
+      }
+    },
+    {
+      "oportunidade": "linkedin-4501398264",
+      "entity": "link_candidatura",
+      "data": {
+        "chave_registro": "https://www.linkedin.com/jobs/view/4501398264/",
+        "url": "https://www.linkedin.com/jobs/view/4501398264/",
+        "finalidade": "anuncio",
+        "texto_original": "- URL canônica: https://www.linkedin.com/jobs/view/4501398264/"
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4501398264.md",
+        "localizador": "linha 5",
+        "trecho": "- URL canônica: https://www.linkedin.com/jobs/view/4501398264/"
+      }
+    },
+    {
+      "oportunidade": "linkedin-4499178504",
+      "entity": "link_candidatura",
+      "data": {
+        "chave_registro": "https://www.linkedin.com/jobs/view/4499178504/",
+        "url": "https://www.linkedin.com/jobs/view/4499178504/",
+        "finalidade": "anuncio",
+        "texto_original": "- URL canônica: https://www.linkedin.com/jobs/view/4499178504/"
+      },
+      "fonte": {
+        "arquivo": "oportunidades/itens/linkedin-4499178504.md",
+        "localizador": "linha 5",
+        "trecho": "- URL canônica: https://www.linkedin.com/jobs/view/4499178504/"
+      }
+    }
+  ]
+}

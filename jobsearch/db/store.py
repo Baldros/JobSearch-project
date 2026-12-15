@@ -48,6 +48,13 @@ NATURAL.update(application_rules.NATURAL)
 VERSION_GROUP['proposta'] = ('candidatura_id','chave_proposta')
 
 
+from jobsearch import details
+TABLES = TABLES | details.TABLES
+VIEWS = VIEWS | details.VIEWS
+NATURAL.update(details.NATURAL)
+VERSION_GROUP.update(details.VERSION_GROUP)
+
+
 class Store:
     def __init__(self, connection: sqlite3.Connection):
         self.con = connection
@@ -105,7 +112,7 @@ class Store:
     def _prepare(self, entity: str, incoming: dict[str, Any]) -> dict[str, Any]:
         if not isinstance(incoming, dict):
             raise InvalidInput("data deve ser um objeto JSON.")
-        data = application_rules.prepare(entity,canonical(incoming))
+        data = details.prepare(entity, application_rules.prepare(entity,canonical(incoming)))
         content = data.pop('_conteudo', None)
         columns = {r['name']: r for r in self.spec(entity, write=True)}
         if not set(data) <= columns.keys():
@@ -198,7 +205,7 @@ class Store:
         if not incoming:
             return {'action':'unchanged','row':row}
         # Hashes of snapshots are never silently changed in place.
-        data = application_rules.prepare(entity,canonical(incoming))
+        data = details.prepare(entity, application_rules.prepare(entity,canonical(incoming)))
         columns = {r['name'] for r in self.spec(entity)}
         if not set(data) <= columns:
             raise InvalidInput("Campo desconhecido na atualização.")
@@ -219,6 +226,9 @@ class Store:
         return {'action':'updated','row':self.get(entity,key)}
 
     def validate(self) -> None:
+        for field,parent in [('etapa_id','etapa_candidatura'),('evento_abertura_id','evento_candidatura'),('evento_resolucao_id','evento_candidatura')]:
+            if self.con.execute(f'SELECT 1 FROM pendencia_candidatura p JOIN {parent} r ON r.id=p.{field} WHERE p.candidatura_id<>r.candidatura_id LIMIT 1').fetchone():
+                raise IntegrityError('Pendência referencia etapa/evento de outra candidatura.')
         if self.con.execute('SELECT 1 FROM candidatura c JOIN evento_candidatura r ON r.retifica_evento_id=c.evento_atual_id WHERE r.consolidado=1 LIMIT 1').fetchone():
             raise IntegrityError('Retificação do estado atual exige adotar um estado consistente no mesmo lote.')
         if self.con.execute("SELECT 1 FROM observacao_candidatura o WHERE o.situacao_associacao='resolvido' AND NOT EXISTS(SELECT 1 FROM evento_observacao v WHERE v.observacao_id=o.id) LIMIT 1").fetchone():

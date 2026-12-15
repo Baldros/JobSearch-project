@@ -145,7 +145,7 @@ def classify(text: str,status: str='') -> dict[str,Any]:
     intro=fold(status+' '+text[:600])
     state='inconclusiva' if re.search(r'inconclusiv|somente.indexad',intro) else 'preliminar' if 'preliminar' in intro else 'completa'
     eligibility='condicional' if 'condicional' in intro else 'incompativel' if re.search(r'incompativ|fora (?:da busca|do ranking)|job not found|nao encontrad|encerrad|prazo.{0,20}vencid',intro) else 'desconhecida'
-    priority=re.search(r'prioridade\s*\*?\*?\s*:?\s*\*?\*?\s*(media.alta|media.baixa|alta|media|baixa)',fold(text))
+    priority=re.search(r'prioridade(?: nesta rodada)?\s*\*?\*?\s*:?\s*\*?\*?\s*(media.alta|media.baixa|alta|media|baixa)',fold(text))
     confidence=re.search(r'confianca\s*\*?\*?\s*:?\s*\*?\*?\s*(alta|media|baixa)',fold(text))
     return {'estado':state,'elegibilidade':eligibility,
             'prioridade':re.sub(r'[^a-z]+','_',priority[1]) if priority else None,
@@ -187,19 +187,25 @@ def citations(text: str) -> list[dict[str,Any]]:
 
 def conditions(text: str) -> dict[str,Any]:
     """Extract explicit condition labels only; avoid treating commentary as an offer."""
-    value=labeled(text,'Condições')
+    value=labeled(text,'Condições') or text
     if not value:
         return {}
     normalized=fold(value)
     result: dict[str,Any]={}
     if re.search(r'\bhibrid[oa]\b',normalized):
         result['modalidade']='hibrido'
-    elif re.search(r'\bpresencial\b',normalized):
-        result['modalidade']='presencial'
-    elif re.search(r'\bremot[oa]\b',normalized):
+    elif re.search(r'\bremot[oa]\b',normalized) and not re.search(r'nao (?:e |ha |constitui |confirma(?:cao de )?)(?:[^.;]{0,25})remot',normalized):
         result['modalidade']='remoto'
+    elif re.search(r'\bpresencial\b',normalized) and not re.search(r'nao.{0,15}presencial',normalized):
+        result['modalidade']='presencial'
     if re.search(r'(?:exclusiv[oa]|residentes?|incluindo|aceita|somente).{0,35}brasil',normalized):
         result['restricoes_geograficas']=[{'regra':'inclusao','pais_iso':'BR','texto_fonte':value}]
+    for pattern,field in [(r'\b(?:CLT|PJ|contractor|freelancer)\b','vinculo'), (r'\b\d+(?:[–-]\d+)?\s*h/(?:semana|dia)|\btempo integral\b','jornada'), (r'\b(?:Eastern Time|CST|CET|Pacific)\b','sobreposicao_fuso')]:
+        found=re.search(pattern,value,re.I)
+        if found and not re.search(r'nao.{0,12}$',fold(value[max(0,found.start()-15):found.start()])):
+            result[field]=found[0]
+    deadline=re.search(r'prazo\s*:?\s*(\d{2})/(\d{2})/(\d{4})',value,re.I)
+    if deadline:result['prazo']=f'{deadline[3]}-{deadline[2]}-{deadline[1]}'
     wages=[]
     # Values without an explicit currency or contextual certainty remain in the text.
     if not re.search(r'indexad|agregador|pretensao|formulario|nao e oferta',normalized):
@@ -210,9 +216,10 @@ def conditions(text: str) -> dict[str,Any]:
             low=minor(match[2]); high=minor(match[3]) if match[3] else low
             tail=fold(value[match.end():match.end()+20])
             period='mes' if re.match(r'\s*(?:/mes|mensal)',tail) else 'ano' if re.match(r'\s*(?:/ano|anual)',tail) else 'hora' if re.match(r'\s*(?:/h\b|/hora|por hora)',tail) else None
+            floor=bool(re.search(r'a partir de\s*$',fold(value[max(0,match.start()-15):match.start()])))
             ceiling=bool(re.search(r'ate\s*$',fold(value[max(0,match.start()-6):match.start()])))
             wages.append({'moeda':'BRL' if match[1]=='R$' else match[1],'periodicidade':period,
-                          'minimo_minor':None if ceiling else low,'maximo_minor':high,'escala':2,'texto_fonte':value})
+                          'minimo_minor':None if ceiling else low,'maximo_minor':None if floor else high,'escala':2,'natureza':'piso_base' if floor else 'auxilio_internet' if re.search(r'internet\s*$',fold(value[max(0,match.start()-15):match.start()])) else 'bolsa' if re.search(r'bolsa\s*$',fold(value[max(0,match.start()-15):match.start()])) else None,'texto_fonte':value})
     if wages:
         result['remuneracoes']=wages
     return result
