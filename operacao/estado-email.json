@@ -4,37 +4,40 @@
   "timezone": "America/Sao_Paulo",
   "initial_lookback_days": 30,
   "overlap_hours": 48,
-  "last_completed_window_end": "2026-12-14T12:05:23.000Z",
+  "last_completed_window_end": "2026-12-15T13:32:22.000Z",
   "pending_window": null,
   "last_sample_test_date": "2026-12-09",
-  "note": "Coleta completa para seis consultas documentadas, com48h de sobreposição; não cobre toda a caixa.50 mensagens,20 novas,14 fichas novas. HTML BriteCore trouxe negativa e cinco sugestões ausentes no texto simples. Oito descrições avaliadas, duas falhas pendentes.796 IDs na avaliação e quatro fontes específicas. Nove filas obsoletas e Nevada encerrada reconciliadas com fichas atuais. PRIO solicitou teste obrigatório, conclusão não verificada. Sem cadastro permanente de capacidades/níveis; busca ativa e mapa compartilhado independentes.",
-  "last_completed_collection_started_at": "2026-12-11T13:10:07.000Z",
-  "last_run_finished_at": "2026-12-14T12:18:22Z",
+  "note": "Primeira rodada real de e-mail pelo CRUD SQLite confirmada. Janela de 12/12 12:05:23Z a 15/12 13:32:22Z, seis consultas esgotadas, 71 mensagens. 95 participantes (92 anúncios, duas pendências e uma abordagem), 38 novos; 6 avaliações completas, 2 preliminares, 80 participantes pendentes e 7 avaliações históricas reutilizadas. 828 IDs na fila de avaliação. Acompanhamento separado confirmado antes deste avanço; busca ativa, mapa, scheduler GitHub e legado preservados. Referências Markdown antigas são históricas.",
+  "last_completed_collection_started_at": "2026-12-15T13:32:22.553Z",
+  "last_run_finished_at": "2026-12-15T13:51:18Z",
   "last_run_report": "oportunidades/execucoes/2026-12-14-email.md",
   "last_collection_file": "oportunidades/coletas/2026-12-14-email.json",
   "last_collection_status": "complete_for_documented_queries",
   "last_assessment_status": "partial_with_persistent_backlog",
   "last_run_counts": {
-    "messages": 50,
-    "new_messages": 20,
-    "overlap_messages": 30,
-    "unique_linkedin_ids": 51,
-    "unique_linkedin_job_ids": 50,
-    "new_records": 14,
-    "new_linkedin_records": 13,
-    "new_catho_records": 1,
-    "other_provisional_records": 0,
-    "assessments": 8,
-    "inconclusive_assessments": 0,
-    "failed_description_attempts": 2,
-    "application_rejections": 1,
-    "mandatory_test_requests": 1,
-    "application_confirmations": 2,
-    "generic_application_notices": 1,
-    "recruitment_or_application_messages": 6,
-    "pending_evaluation_records": 796,
-    "pending_source_validation_records": 4,
-    "index_records": 875
+    "messages": 71,
+    "new_messages_after_previous_window": 36,
+    "overlap_messages": 35,
+    "context_messages_outside_window": 1,
+    "queries_completed": 6,
+    "email_ad_identities": 92,
+    "participants": 95,
+    "new_records": 38,
+    "existing_participants": 57,
+    "complete_assessments": 6,
+    "preliminary_assessments": 2,
+    "referenced_historical_assessments": 7,
+    "participants_pending": 80,
+    "requirement_results": 35,
+    "suggestions": 8,
+    "description_pages_available": 7,
+    "descriptions_unavailable": 3,
+    "pending_evaluation_records": 828,
+    "new_application_events": 3,
+    "corroborated_existing_events": 5,
+    "pending_tracking_observations": 2,
+    "github_files_read": 10,
+    "github_repositories_read": 4
   },
   "pending_evaluation_ids": [
     "linkedin-4480187153",
@@ -832,16 +835,50 @@
     "linkedin-4449302552",
     "linkedin-4501704299",
     "linkedin-4499159607",
-    "catho-38408206"
+    "catho-38408206",
+    "linkedin-4499985390",
+    "linkedin-4499995015",
+    "linkedin-4499991005",
+    "linkedin-4500330963",
+    "linkedin-4502249972",
+    "linkedin-4502222295",
+    "linkedin-4501249074",
+    "jobbol-244152",
+    "jobbol-244153",
+    "jobbol-244154",
+    "linkedin-4437703293",
+    "linkedin-4501750677",
+    "linkedin-4501770839",
+    "linkedin-4485116460",
+    "linkedin-4500932814",
+    "linkedin-4432029045",
+    "linkedin-4501788768",
+    "linkedin-4500912991",
+    "catho-39018261",
+    "linkedin-4468002092",
+    "linkedin-4501765554",
+    "linkedin-4478004678",
+    "linkedin-4476266127",
+    "linkedin-4491457280",
+    "linkedin-4500958343",
+    "linkedin-4500932271",
+    "linkedin-4500936028",
+    "linkedin-4498308075",
+    "jobbol-244147",
+    "jobbol-244148",
+    "jobbol-244149",
+    "catho-38468583"
   ],
   "suggested_next_description_reads": [
-    "linkedin-4498768391",
-    "linkedin-4444367572",
     "linkedin-4500612811",
     "linkedin-4480187153",
     "linkedin-4501704299",
     "catho-38408206",
-    "linkedin-4449302552"
+    "linkedin-4449302552",
+    "linkedin-4501770839",
+    "linkedin-4491457280",
+    "linkedin-4485116460",
+    "catho-39018261"
   ],
   "additional_sender_domains": [
     "gupy.com.br",
@@ -855,7 +892,8 @@
     "btgpactual.com",
     "talent.acquisition.bcg.com",
     "mailquickin.com",
-    "jobbol.com.br"
+    "jobbol.com.br",
+    "mg.mindsight.com.br"
   ],
   "additional_search_terms": [
     "opportunity",
@@ -869,7 +907,10 @@
     "linkedin-4498846367",
     "mail-1a25e8f1ba45f201",
     "linkedin-4488442328",
-    "mail-1a23d4a3b3ce21bb"
+    "mail-1a23d4a3b3ce21bb",
+    "catho-38468583",
+    "catho-39018261",
+    "linkedin-4498768391"
   ],
   "failed_description_attempts": [
     {
@@ -901,6 +942,24 @@
       "attempted_at": "2026-12-14T12:18:22Z",
       "result": "direct_source_inaccessible",
       "note": "Página e slug do mesmo ID não recuperaram descrição; continuar pendente sem concluir encerramento."
+    },
+    {
+      "id": "catho-38468583",
+      "attempted_at": "2026-12-15T13:45:04Z",
+      "result": "direct_source_inaccessible",
+      "note": "Descrição pendente; não concluir encerramento. Fonte observada no relatório SQLite 11."
+    },
+    {
+      "id": "catho-39018261",
+      "attempted_at": "2026-12-15T13:45:04Z",
+      "result": "direct_source_inaccessible",
+      "note": "Descrição pendente; não concluir encerramento. Fonte observada no relatório SQLite 11."
+    },
+    {
+      "id": "linkedin-4498768391",
+      "attempted_at": "2026-12-15T13:45:04Z",
+      "result": "direct_source_inaccessible",
+      "note": "Descrição pendente; não concluir encerramento. Fonte observada no relatório SQLite 11."
     }
   ],
   "last_backlog_reconciliation": {
@@ -948,6 +1007,28 @@
       "status": "completion_needs_portal_verification",
       "deadline": null,
       "note": "Pedido recebido; nenhum teste iniciado/concluído nos registros locais consultados. Automação não responde ao teste. Não re-alertar sem mudança material."
+    },
+    {
+      "id": "linkedin-4501525590",
+      "database_opportunity_id": 854,
+      "candidatura_id": 23,
+      "event_id": 39,
+      "source_message_id": "1a2750221ab6273f",
+      "kind": "questionario_tecnico",
+      "status": "response_not_confirmed",
+      "deadline": null,
+      "note": "Questionário recebido; nenhuma resposta enviada pela automação."
+    },
+    {
+      "id": "linkedin-4483598572",
+      "database_opportunity_id": 192,
+      "candidatura_id": 32,
+      "event_id": 40,
+      "source_message_id": "1a275d55fb78836a",
+      "kind": "mandatory_test",
+      "status": "completion_not_confirmed",
+      "deadline": null,
+      "note": "PRIO processo da vaga12783635, diferente de Consultor13020406. Reaproveitamento Mindsight não foi atribuído por proximidade de horário."
     }
   ],
   "last_application_events": [
@@ -971,6 +1052,203 @@
       "id": "linkedin-4501525590",
       "kind": "previous_submission_corroborated",
       "message_id": "1a26fdb4b59f41c2"
+    },
+    {
+      "id": "linkedin-4500488724",
+      "kind": "rejected_salary_mismatch",
+      "message_id": "1a279cb8ed0d4dec",
+      "candidatura_id": 14,
+      "event_id": 38,
+      "reason": "Faixa salarial incompatível com expectativa; valores não informados."
+    },
+    {
+      "id": "linkedin-4501525590",
+      "kind": "questionnaire_requested",
+      "message_id": "1a2750221ab6273f",
+      "candidatura_id": 23,
+      "event_id": 39
+    },
+    {
+      "id": "linkedin-4483598572",
+      "kind": "mandatory_test_requested",
+      "message_id": "1a275d55fb78836a",
+      "candidatura_id": 32,
+      "event_id": 40
     }
-  ]
+  ],
+  "report_storage": "sqlite",
+  "last_database_report": {
+    "database": "E:\\Bancos\\JobSearch\\jobsearch.sqlite3",
+    "rodada_id": 11,
+    "relatorio_id": 11,
+    "versao": 1,
+    "operation_keys": [
+      "scheduled:c5a5c8d9-8272-45fc-9ec8-73a0de427d44:2026-12-15T13:32:22.553Z:relatorio:001"
+    ],
+    "request_file": "E:\\Bancos\\JobSearch\\operacoes\\email\\2026-12-15T133222553Z\\002-relatorio.json",
+    "receipt_file": "E:\\Bancos\\JobSearch\\operacoes\\email\\2026-12-15T133222553Z\\002-relatorio-recibo.json"
+  },
+  "last_application_tracking": {
+    "operation_keys": [
+      "scheduled:c5a5c8d9-8272-45fc-9ec8-73a0de427d44:2026-12-15T13:32:22.553Z:acompanhamento:001"
+    ],
+    "request_file": "E:\\Bancos\\JobSearch\\operacoes\\email\\2026-12-15T133222553Z\\001-acompanhamento.json",
+    "receipt_file": "E:\\Bancos\\JobSearch\\operacoes\\email\\2026-12-15T133222553Z\\001-acompanhamento-recibo.json",
+    "verified_at": "2026-12-15T13:51:18Z",
+    "candidatura_ids": [
+      14,
+      23,
+      32
+    ],
+    "new_event_ids": [
+      38,
+      39,
+      40
+    ],
+    "observacao_ids": [
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51
+    ],
+    "corroborated_event_ids": [
+      6,
+      31,
+      29,
+      4,
+      27
+    ],
+    "pending_observacao_ids": [
+      45,
+      46
+    ],
+    "proposta_ids": [],
+    "note": "Deloitte encerrada por divergência salarial; IOB questionário solicitado; PRIO Dados Junior teste solicitado. Não inferir testes concluídos, envio da nova candidatura ou associação Mindsight/BairesDev a vaga específica."
+  },
+  "last_collection_coverage": {
+    "window_start": "2026-12-12T12:05:23.000Z",
+    "window_end": "2026-12-15T13:32:22.000Z",
+    "queries": [
+      {
+        "query": "-in:spam -in:trash -in:sent -in:drafts after:1797077123 before:1797341542 {vaga vagas oportunidade oportunidades recrutador recrutamento recruiter recruitment hiring interview entrevista careers \"job alert\" \"job opportunity\" \"processo seletivo\"}",
+        "messages": 49,
+        "next_page_token": null,
+        "complete": true
+      },
+      {
+        "query": "-in:spam -in:trash -in:sent -in:drafts after:1797077123 before:1797341542 {from:linkedin.com from:indeed.com from:catho.com.br from:vagas.com.br}",
+        "messages": 28,
+        "next_page_token": null,
+        "complete": true
+      },
+      {
+        "query": "-in:spam -in:trash -in:sent -in:drafts after:1797077123 before:1797341542 {from:gupy.com.br from:empregos.com.br from:ada.tech from:notify.rhawk.pro from:ashbyhq.com from:bairesdev.com from:joinbairesdev.com from:inhire.app from:btgpactual.com from:talent.acquisition.bcg.com from:mailquickin.com from:jobbol.com.br}",
+        "messages": 15,
+        "next_page_token": null,
+        "complete": true
+      },
+      {
+        "query": "-in:spam -in:trash -in:sent -in:drafts after:1797077123 before:1797341542 {\"opportunity\" \"opportunities\" \"job offer\" \"interview invitation\" \"offre d'emploi\" \"opportunité professionnelle\"}",
+        "messages": 3,
+        "next_page_token": null,
+        "complete": true
+      },
+      {
+        "query": "-in:spam -in:trash -in:sent -in:drafts after:1797077123 before:1797341542 {\"candidatura\" \"inscrição\" \"application\" \"teste\" \"assessment\" \"interview\" \"proposta\" \"reprovado\" \"processo\"}",
+        "messages": 52,
+        "next_page_token": null,
+        "complete": true
+      },
+      {
+        "query": "-in:spam -in:trash -in:sent -in:drafts after:1797077123 before:1797341542 {from:prio3.com.br from:greenhouse.io from:myworkday.com from:recruitee.com from:breezy.hr from:workablemail.com from:manatal.com}",
+        "messages": 0,
+        "next_page_token": null,
+        "complete": true
+      }
+    ],
+    "processed_message_ids": [
+      "1a279cb8ed0d4dec",
+      "1a279c549d6b49f9",
+      "1a279c298ddb6eb8",
+      "1a279b6099534acf",
+      "1a2792e3939ce47d",
+      "1a278f5211914c55",
+      "1a27833a1165c861",
+      "1a2779ff08bdb957",
+      "1a277321c0484337",
+      "1a276ca505e20365",
+      "1a276c433ab5bd84",
+      "1a276ac6473495da",
+      "1a276aba94334340",
+      "1a276a9ae432f8c2",
+      "1a27683cdfec0525",
+      "1a276565c2e368c1",
+      "1a27640d56c66e01",
+      "1a276369d1683bbc",
+      "1a2762564f3c16ae",
+      "1a27608c9e11cacd",
+      "1a275e8801c517c8",
+      "1a275d8b071bdca0",
+      "1a275d6233007a23",
+      "1a275d55fb78836a",
+      "1a275cc615dde41b",
+      "1a27593026f54fc2",
+      "1a2757aa0c31a3a3",
+      "1a275685bc55da13",
+      "1a275632ea19ed06",
+      "1a2751d8f4198ea0",
+      "1a2750cc42760a01",
+      "1a2750221ab6273f",
+      "1a274ec59bdf33b2",
+      "1a2749ee741b8894",
+      "1a2748b543708a1a",
+      "1a274825315acf75",
+      "1a274702b138d3c0",
+      "1a27467c06003b2a",
+      "1a2746167414b3e1",
+      "1a27460368e97dda",
+      "1a27436dc4244bf6",
+      "1a2740ad0ce27f5f",
+      "1a27407d7fde6ff3",
+      "1a2731008f4236d5",
+      "1a270f88ccddb3c7",
+      "1a270a79346d2f0e",
+      "1a270544d954b751",
+      "1a27022b75b66426",
+      "1a26ffd38a2cd7e4",
+      "1a26fe668129d5b4",
+      "1a26fe2c4ee1e7a0",
+      "1a26fe1ab321e22d",
+      "1a26fe185dd530cc",
+      "1a26fe058ccd9e38",
+      "1a26fdb4b59f41c2",
+      "1a26fdaf3687f1f4",
+      "1a26fda8cc944fd9",
+      "1a26fd1da78db214",
+      "1a26fcd23c8d6e25",
+      "1a26f8574bcb61d0",
+      "1a26f788fcdaf51d",
+      "1a26ee180d160010",
+      "1a26e00a54b4673c",
+      "1a26c777f23bab31",
+      "1a26c62d3db311d0",
+      "1a26c45eb54cfc13",
+      "1a26ae30e9f44382",
+      "1a26ac0132412a42",
+      "1a26a9c8a0073b56",
+      "1a26a59812af71ea",
+      "1a26a5232bb40cce"
+    ],
+    "unread_message_ids": [],
+    "next_page_token": null,
+    "context_message_ids": [
+      "1a25100428462134"
+    ]
+  }
 }

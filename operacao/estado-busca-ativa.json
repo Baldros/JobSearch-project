@@ -2,35 +2,41 @@
   "version": 1,
   "timezone": "America/Sao_Paulo",
   "prefer_posted_within_days": 14,
-  "last_completed_run_at": "2026-12-14T13:09:16Z",
+  "last_completed_run_at": "2026-12-15T13:30:40Z",
   "last_sample_test_date": "2026-12-09",
-  "note": "Busca ativa de 14/12 registrada e validada antes deste avanço. Recuperada referência à rodada persistida de 11/12, cujo checkpoint não fora avançado. Recomendações dependem de evidências datadas da vaga; notificar somente novidades materiais.",
+  "note": "Rodada real de 15/12 gravada e selada pelo CRUD SQLite; relatório, oito participantes, 23 resultados, sugestões e cobertura relidos e confirmados antes deste checkpoint. Referências Markdown anteriores são históricas. Notificar novidades ou mudanças materiais, sem perfil pessoal permanente.",
   "last_run_report": "oportunidades/execucoes/2026-12-14-busca-ativa.md",
   "last_run": {
     "automation_id": "5fb09260-eb82-4fa6-aeb6-3875e64dc0bf",
-    "started_at": "2026-12-14T12:59:54.751Z",
-    "completed_at": "2026-12-14T13:09:16Z",
+    "started_at": "2026-12-15T13:19:22.373Z",
+    "completed_at": "2026-12-15T13:30:40Z",
     "coverage_status": "completed_with_documented_source_limits",
-    "candidates_recorded": 13,
-    "new_records": 13,
-    "existing_records_updated": 0,
-    "conditional_evaluations": 5,
-    "geography_modality_compatible": 4,
-    "geography_uncertain": 1,
-    "pending_primary_validation": 6,
-    "excluded_from_open_compatible_ranking": 2,
-    "indexed_records_after_run": 888,
-    "github_repositories_read": 5,
-    "github_files_read": 10,
-    "browser_pages_read": 0,
-    "evidence_file": "oportunidades/evidencias/2026-12-14-busca-ativa.md",
-    "discoveries_file": "referencias/descobertas/2026-12-14-busca-ativa.md",
-    "coverage_file": "oportunidades/coletas/2026-12-14-busca-ativa.json",
-    "local_validation": {
-      "candidate_files": 13,
-      "markdown_files": 16,
-      "links_checked": 36,
-      "email_state_and_shared_map_sha256_unchanged": true
+    "report_storage": "sqlite",
+    "rodada_id": 10,
+    "relatorio_id": 10,
+    "report_version": 1,
+    "candidates_recorded": 8,
+    "new_records": 7,
+    "existing_opportunities_revisited": 1,
+    "complete_assessments": 3,
+    "preliminary_assessments": 3,
+    "pending_primary_validation": 2,
+    "excluded_from_open_ranking_by_redirection": 3,
+    "github_repositories_read": 4,
+    "github_files_read": 8,
+    "queries": 16,
+    "source_pages_specific": 3,
+    "requirement_results": 23,
+    "suggestions": 3,
+    "discoveries_file": "referencias/descobertas/2026-12-15-busca-ativa.md",
+    "verification": {
+      "report_sealed": true,
+      "participants": 8,
+      "new_opportunities": 7,
+      "resumed_opportunities": 1,
+      "coverage_view_confirmed": true,
+      "all_six_assessments_sealed": true,
+      "operation_receipt_confirmed": true
     }
   },
   "pending_followups": [
@@ -90,8 +96,9 @@
     },
     {
       "id": "greenhouse-nortal-5286444007",
-      "reason": "Checar cloud, autenticação e escopo de entrevistas antes de priorizar candidatura.",
-      "last_evaluated_date": "2026-12-14"
+      "reason": "Mudança em 15/12: URL redireciona ao quadro genérico e não confirma vaga aberta. Retomar somente com anúncio específico atual; relatório SQLite 10, oportunidade 864.",
+      "last_evaluated_date": "2026-12-15",
+      "database_opportunity_id": 864
     },
     {
       "id": "greenhouse-admios-5751446002",
@@ -132,16 +139,75 @@
       "id": "workable-weekday-0B1CB53100",
       "reason": "Confirmar fonte primária, abertura e condições antes de avaliar requisitos.",
       "last_evaluated_date": "2026-12-14"
+    },
+    {
+      "id": "motum-backend-RY77X46R",
+      "database_opportunity_id": 887,
+      "identificadores": [
+        {
+          "provedor": "manatal",
+          "escopo": "motum",
+          "valor": "RY77X46R"
+        }
+      ],
+      "reason": "Checar período real de Python/produção, disponibilidade PST e moeda; preparar exemplos API/ETL/RAG.",
+      "last_evaluated_date": "2026-12-15"
+    },
+    {
+      "id": "motum-ops-Y66666X9",
+      "database_opportunity_id": 888,
+      "identificadores": [
+        {
+          "provedor": "manatal",
+          "escopo": "motum",
+          "valor": "Y66666X9"
+        }
+      ],
+      "reason": "Confirmar remuneração e janela EST; avaliar interesse por revisão manual de dados e demonstrar precisão com exemplos reais.",
+      "last_evaluated_date": "2026-12-15"
+    },
+    {
+      "id": "vtenterprise-743999936762196",
+      "database_opportunity_id": 889,
+      "identificadores": [
+        {
+          "provedor": "smartrecruiters",
+          "escopo": "vtenterprise",
+          "valor": "743999936762196"
+        }
+      ],
+      "reason": "Confirmar contratação Brasil, período Python e SQLAlchemy/WSGI antes de aprofundar; definir pretensão apenas se houver autorização para candidatura.",
+      "last_evaluated_date": "2026-12-15"
+    },
+    {
+      "id": "thinkbridge-40078000014383487",
+      "database_opportunity_id": 890,
+      "identificadores": [
+        {
+          "provedor": "zoho",
+          "escopo": "thinkbridge",
+          "valor": "40078000014383487"
+        }
+      ],
+      "reason": "Revalidar página individual e país/modalidade antes de avaliar ou recomendar.",
+      "last_evaluated_date": "2026-12-15"
+    },
+    {
+      "id": "99xbrazil-360A6E1E89",
+      "database_opportunity_id": 891,
+      "identificadores": [
+        {
+          "provedor": "workable",
+          "escopo": "99xbrazil",
+          "valor": "360A6E1E89"
+        }
+      ],
+      "reason": "Confirmar fonte primária e abertura antes de parear requisitos.",
+      "last_evaluated_date": "2026-12-15"
     }
   ],
   "source_limits": [
-    "Ashby original URLs for Superhuman, Global Talent Co, LatamCent and Empirical inaccessible via web tool; not declared closed or open",
-    "Workana and Weekday official Workable pages returned no readable lines; no opening confirmation",
-    "Primary dates mostly unavailable; crawl dates are not publication dates",
-    "Skillbourg absolute eJobs dates are secondary; official relative publication not converted to an absolute date",
-    "No authenticated browser, LinkedIn profile or application form interaction used",
-    "LinkedIn people-search connector exposed; no supplemental personal-profile inspection necessary/performed",
-    "Not exhaustive internet, ATS, job-board or repository coverage"
+    "Recorte de 16 consultas e oito candidatos retidos; sem cobertura integral da internet, ATS ou todos os repositórios. Três páginas específicas acessíveis; três redirecionamentos genéricos e duas fontes sem descrição legível. Publicação original não informada nos anúncios recomendados; datas recentes de agregadores não usadas como prova de novidade temporal. Contradições secundárias de datas e faixa Motum não prevalecem sobre texto primário. Símbolo $ da vaga backend não convertido em USD por suposição. GitHub: oito arquivos em quatro repositórios; leitura estática, sem testes executados ou atribuição individual comprovada. Social Media: catálogo local de capacidades lido, operações de perfil sem access_validated; nenhuma extração de perfil ou validação de idioma. Sem candidaturas, mensagens, Gmail, login, Git, publicação ou alteração do scheduler/mapa."
   ],
   "checkpoint_recovery": {
     "detected_at": "2026-12-14T13:09:16Z",
@@ -156,5 +222,17 @@
       "linkedin-4297221231"
     ],
     "reason": "FullStack, SearchApi e Enumerate já enviadas; BriteCore teve negativa por e-mail."
+  },
+  "report_storage": "sqlite",
+  "last_database_report": {
+    "database": "E:\\Bancos\\JobSearch\\jobsearch.sqlite3",
+    "rodada_id": 10,
+    "relatorio_id": 10,
+    "versao": 1,
+    "operation_keys": [
+      "scheduled:5fb09260-eb82-4fa6-aeb6-3875e64dc0bf:2026-12-15T13:19:22.373Z:batch:001"
+    ],
+    "request_file": "E:\\Bancos\\JobSearch\\operacoes\\busca-ativa\\2026-12-15T131922373Z\\001-batch.json",
+    "receipt_file": "E:\\Bancos\\JobSearch\\operacoes\\busca-ativa\\2026-12-15T131922373Z\\001-receipt.json"
   }
 }
